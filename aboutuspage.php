@@ -143,7 +143,7 @@
               Why Choose Twinkle Media Hub?
             </h2>
             <p class="text-[#474d54] text-[13px] md:text-[14px] leading-relaxed mt-8 max-w-md">
-              With over 10 years of experience, we provide expert SEO, social media marketing, creative design, and web development services that deliver real results.
+              With 10+ years of experience, we provide expert SEO, social media marketing, creative design, and web development services that deliver real results.
             </p>
           </div>
 

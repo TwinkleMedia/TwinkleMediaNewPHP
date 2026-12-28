@@ -161,7 +161,7 @@
             </svg>
 
             <div>
-              <div class="text-lg font-semibold text-[#15171a]">5+</div>
+              <div class="text-lg font-semibold text-[#15171a]">10+</div>
               <div class="text-[9px] text-[#5f666d]">Years of Experience</div>
             </div>
           </div>
