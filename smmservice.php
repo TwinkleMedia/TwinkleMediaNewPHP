@@ -4,8 +4,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Commercial Ad Production in Mumbai | Twinkle Media Hub</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Social Media Marketing Agency in Navi Mumbai | Twinkle Media Hub</title>
+  <meta name="description" content="Content, reels, ad campaigns and community management on Instagram, Facebook, LinkedIn and YouTube from a Navi Mumbai social media agency.">
+  <link rel="canonical" href="https://www.twinklemediahub.com/smmservice.php">
+  <link rel="icon" type="image/png" href="./assets/favicon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Social Media Marketing Agency in Navi Mumbai | Twinkle Media Hub">
+  <meta property="og:description" content="Content, reels, ad campaigns and community management on Instagram, Facebook, LinkedIn and YouTube from a Navi Mumbai social media agency.">
+  <meta property="og:url" content="https://www.twinklemediahub.com/smmservice.php">
+  <meta property="og:image" content="https://www.twinklemediahub.com/assets/og-image.jpg">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <style>
@@ -65,7 +72,7 @@
     <!-- =========================================================
        HERO — SOCIAL MEDIA MARKETING <section class="w-full overflow-hidden bg-[#0a0a0f] pt-10 text-[#f5f1eb] sm:pt-0">
   ========================================================= -->
-    <section class="w-full overflow-hidden bg-[#0a0a0f] pt-10 text-[#f5f1eb] sm:pt-0">
+    <section class="w-full overflow-hidden bg-[#ffffff] pt-10 text-[#15171a] sm:pt-0">
 
         <div class="mx-auto flex w-full max-w-[1320px] flex-col items-center gap-14 px-5 py-20 sm:px-8 sm:py-24 lg:flex-row lg:px-10 lg:py-32">
 
@@ -73,37 +80,37 @@
             <div class="w-full max-w-[760px] lg:w-[56%]">
 
                 <p
-                    class="reveal mb-5 text-[9px] font-medium uppercase tracking-[0.22em] text-[#f28a24] sm:mb-6 sm:text-[10px]">
+                    class="reveal mb-5 text-[9px] font-medium uppercase tracking-[0.22em] text-[#b4500b] sm:mb-6 sm:text-[10px]">
                     Service · Social Media Marketing
                 </p>
 
                 <h1
-                    class="reveal mt-2 font-['Playfair_Display'] text-[32px] font-normal leading-[1.05] tracking-[-0.03em] text-[#f5f1eb] sm:text-[40px] md:text-[46px] lg:text-[50px] xl:text-[54px]">
+                    class="reveal mt-2 font-['Playfair_Display'] text-[32px] font-normal leading-[1.05] tracking-[-0.03em] text-[#15171a] sm:text-[40px] md:text-[46px] lg:text-[50px] xl:text-[54px]">
                     Social Media Marketing Agency in Navi Mumbai
                 </h1>
 
                 <p
-                    class="reveal mt-6 max-w-[560px] text-[12px] font-normal leading-[1.75] text-[#aeb3b7] sm:mt-7 sm:text-[13px] md:text-[14px]">
+                    class="reveal mt-6 max-w-[560px] text-[12px] font-normal leading-[1.75] text-[#474d54] sm:mt-7 sm:text-[13px] md:text-[14px]">
                     Partner with
-                    <span class="font-semibold text-[#f5f1eb]">
+                    <span class="font-semibold text-[#15171a]">
                         Twinkle Media Hub Pvt Ltd
                     </span>
                     and elevate your digital presence today.
                 </p>
 
                 <p
-                    class="reveal mt-5 max-w-[600px] text-[12px] font-normal leading-[1.75] text-[#aeb3b7] sm:text-[13px] md:text-[14px]">
+                    class="reveal mt-5 max-w-[600px] text-[12px] font-normal leading-[1.75] text-[#474d54] sm:text-[13px] md:text-[14px]">
                     As a premier social media marketing agency, we craft impactful digital
                     strategies that boost engagement and drive conversions. Our mission is
                     to transform your brand's presence with
-                    <span class="font-semibold text-[#f5f1eb]">
+                    <span class="font-semibold text-[#15171a]">
                         measurable results.
                     </span>
                 </p>
 
                 <a
-                    href="#contact"
-                    class="reveal mt-9 inline-flex items-center justify-center rounded-full bg-[#f28a24] px-8 py-3 text-[13px] font-semibold tracking-wide text-[#0a0a0f] transition duration-300 hover:bg-[#f5f1eb] sm:mt-10">
+                    href="./contactus.php"
+                    class="reveal mt-9 inline-flex items-center justify-center rounded-full bg-[#f28a24] px-8 py-3 text-[13px] font-semibold tracking-wide text-[#0a0a0f] transition duration-300 hover:bg-[#d9761a] sm:mt-10">
                     Get Quote
                 </a>
 
@@ -113,10 +120,12 @@
             <!-- Right Image -->
             <div class="reveal flex w-full items-center justify-center lg:w-[44%] lg:justify-end">
 
-                <img
-                    src="./assets/smm-gif.gif"
-                    alt="Social Media Marketing Agency in Navi Mumbai"
-                    class="h-auto w-[75%] max-w-[500px] object-contain lg:w-[100%]">
+                <video
+                    src="./assets/smm.mp4"
+                    poster="./assets/smm-poster.jpg"
+                    aria-label="Social Media Marketing Agency in Navi Mumbai"
+                    autoplay muted loop playsinline
+                    class="h-auto w-[75%] max-w-[500px] object-contain lg:w-[100%]"></video>
 
             </div>
 
@@ -125,10 +134,10 @@
 <!-- =========================================================
      WHY CHOOSE US
 ========================================================= -->
-<section class="w-full bg-[#0b0c0e]">
+<section class="w-full bg-[#ffffff]">
 
   <div
-    class="mx-auto max-w-[1320px] border-t border-[#2a2d30] px-5 py-16 sm:px-8 sm:py-20 lg:px-10 lg:py-24"
+    class="mx-auto max-w-[1320px] border-t border-[#e2e2dd] px-5 py-16 sm:px-8 sm:py-20 lg:px-10 lg:py-24"
   >
 
     <!-- Heading + Image -->
@@ -138,19 +147,19 @@
       <div class="reveal max-w-2xl">
 
         <span
-          class="text-[10px] font-medium uppercase tracking-[0.22em] text-[#f28a24]"
+          class="text-[10px] font-medium uppercase tracking-[0.22em] text-[#b4500b]"
         >
           Why Choose Us
         </span>
 
         <h2
-          class="mt-4 font-['Playfair_Display'] text-3xl leading-tight text-[#f5f1eb] sm:text-4xl md:text-5xl"
+          class="mt-4 font-['Playfair_Display'] text-3xl leading-tight text-[#15171a] sm:text-4xl md:text-5xl"
         >
           Build a stronger social presence that drives growth
         </h2>
 
         <p
-          class="mt-6 max-w-lg text-[13px] leading-relaxed text-[#aeb3b7] md:text-[14px]"
+          class="mt-6 max-w-lg text-[13px] leading-relaxed text-[#474d54] md:text-[14px]"
         >
           Social media is more than posting content. It is about creating
           meaningful connections, building trust, and turning engagement into
@@ -177,14 +186,14 @@
 
     <!-- Feature Grid -->
     <div
-      class="mt-14 grid grid-cols-1 gap-x-10 gap-y-10 border-t border-[#2a2d30] pt-12 sm:grid-cols-2 lg:grid-cols-4"
+      class="mt-14 grid grid-cols-1 gap-x-10 gap-y-10 border-t border-[#e2e2dd] pt-12 sm:grid-cols-2 lg:grid-cols-4"
     >
 
       <!-- Feature 1 -->
-      <div class="reveal border-l border-[#2a2d30] pl-6">
+      <div class="reveal border-l border-[#e2e2dd] pl-6">
 
         <div
-          class="mb-4 flex h-11 w-11 items-center justify-center rounded-full border border-[#f28a24]/30 text-[#f28a24]"
+          class="mb-4 flex h-11 w-11 items-center justify-center rounded-full border border-[#f28a24]/30 text-[#b4500b]"
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -203,12 +212,12 @@
         </div>
 
         <h3
-          class="mb-3 font-['Playfair_Display'] text-xl text-[#f5f1eb]"
+          class="mb-3 font-['Playfair_Display'] text-xl text-[#15171a]"
         >
           Strategic Approach
         </h3>
 
-        <p class="text-[13px] leading-relaxed text-[#aeb3b7]">
+        <p class="text-[13px] leading-relaxed text-[#474d54]">
           Customized social media strategies built around your business goals.
         </p>
 
@@ -216,10 +225,10 @@
 
 
       <!-- Feature 2 -->
-      <div class="reveal border-l border-[#2a2d30] pl-6">
+      <div class="reveal border-l border-[#e2e2dd] pl-6">
 
         <div
-          class="mb-4 flex h-11 w-11 items-center justify-center rounded-full border border-[#f28a24]/30 text-[#f28a24]"
+          class="mb-4 flex h-11 w-11 items-center justify-center rounded-full border border-[#f28a24]/30 text-[#b4500b]"
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -243,12 +252,12 @@
         </div>
 
         <h3
-          class="mb-3 font-['Playfair_Display'] text-xl text-[#f5f1eb]"
+          class="mb-3 font-['Playfair_Display'] text-xl text-[#15171a]"
         >
           Platform Expertise
         </h3>
 
-        <p class="text-[13px] leading-relaxed text-[#aeb3b7]">
+        <p class="text-[13px] leading-relaxed text-[#474d54]">
           Expert marketing across Instagram, Facebook, LinkedIn, YouTube and more.
         </p>
 
@@ -256,10 +265,10 @@
 
 
       <!-- Feature 3 -->
-      <div class="reveal border-l border-[#2a2d30] pl-6">
+      <div class="reveal border-l border-[#e2e2dd] pl-6">
 
         <div
-          class="mb-4 flex h-11 w-11 items-center justify-center rounded-full border border-[#f28a24]/30 text-[#f28a24]"
+          class="mb-4 flex h-11 w-11 items-center justify-center rounded-full border border-[#f28a24]/30 text-[#b4500b]"
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -283,12 +292,12 @@
         </div>
 
         <h3
-          class="mb-3 font-['Playfair_Display'] text-xl text-[#f5f1eb]"
+          class="mb-3 font-['Playfair_Display'] text-xl text-[#15171a]"
         >
           Creative Content
         </h3>
 
-        <p class="text-[13px] leading-relaxed text-[#aeb3b7]">
+        <p class="text-[13px] leading-relaxed text-[#474d54]">
           Engaging visuals, videos, reels and campaigns designed to capture attention.
         </p>
 
@@ -296,10 +305,10 @@
 
 
       <!-- Feature 4 -->
-      <div class="reveal border-l border-[#2a2d30] pl-6">
+      <div class="reveal border-l border-[#e2e2dd] pl-6">
 
         <div
-          class="mb-4 flex h-11 w-11 items-center justify-center rounded-full border border-[#f28a24]/30 text-[#f28a24]"
+          class="mb-4 flex h-11 w-11 items-center justify-center rounded-full border border-[#f28a24]/30 text-[#b4500b]"
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -318,12 +327,12 @@
         </div>
 
         <h3
-          class="mb-3 font-['Playfair_Display'] text-xl text-[#f5f1eb]"
+          class="mb-3 font-['Playfair_Display'] text-xl text-[#15171a]"
         >
           Measurable Growth
         </h3>
 
-        <p class="text-[13px] leading-relaxed text-[#aeb3b7]">
+        <p class="text-[13px] leading-relaxed text-[#474d54]">
           Data-driven campaigns focused on engagement, conversions and ROI.
         </p>
 
@@ -338,7 +347,7 @@
     <!-- =========================================================
        HOW OUR SOCIAL TEAM CAN HELP
   ========================================================= -->
-    <section class="w-full bg-[#171a1d]">
+    <section class="w-full bg-[#f7f7f4]">
 
         <div
             class="mx-auto max-w-[1320px] px-5 py-16 sm:px-8 sm:py-20 lg:px-10 lg:py-24">
@@ -348,7 +357,7 @@
                 class="mb-14 grid grid-cols-1 gap-8 md:grid-cols-2 md:items-end">
 
                 <h2
-                    class="reveal font-['Playfair_Display'] text-[38px] leading-none tracking-[-1.5px] text-[#f5f3ef] sm:text-[46px] md:text-[52px]">
+                    class="reveal font-['Playfair_Display'] text-[38px] leading-none tracking-[-1.5px] text-[#15171a] sm:text-[46px] md:text-[52px]">
                     How Our Social<br>
                     Team Can Help
                 </h2>
@@ -356,7 +365,7 @@
                 <div class="reveal max-w-md md:ml-auto">
 
                     <p
-                        class="font-['Montserrat'] text-[13px] leading-[1.65] text-[#8ea5c4]">
+                        class="font-['Montserrat'] text-[13px] leading-[1.65] text-[#4a5a70]">
                         At Twinkle Media Hub Pvt Ltd, we specialize in driving digital
                         success through tailored social media marketing strategies that
                         help brands connect, engage, and grow.
@@ -369,24 +378,24 @@
 
             <!-- Services Grid -->
             <div
-                class="grid grid-cols-1 border-l border-t border-white/10 sm:grid-cols-2 lg:grid-cols-4">
+                class="grid grid-cols-1 border-l border-t border-[#e2e2dd] sm:grid-cols-2 lg:grid-cols-4">
 
 
                 <!-- Service 01 -->
-                <div class="reveal border-b border-r border-white/10 p-6 sm:p-7">
+                <div class="reveal border-b border-r border-[#e2e2dd] p-6 sm:p-7">
 
                     <span
-                        class="font-['Playfair_Display'] text-[16px] text-[#ed963c]">
+                        class="font-['Playfair_Display'] text-[16px] text-[#b4500b]">
                         01
                     </span>
 
                     <h3
-                        class="mt-6 font-['Playfair_Display'] text-2xl leading-tight text-[#f5f3ef]">
+                        class="mt-6 font-['Playfair_Display'] text-2xl leading-tight text-[#15171a]">
                         Strategy Development
                     </h3>
 
                     <p
-                        class="mt-4 font-['Montserrat'] text-[12px] leading-[1.65] text-white/55">
+                        class="mt-4 font-['Montserrat'] text-[12px] leading-[1.65] text-[#474d54]">
                         We kick off with a thorough analysis of your current social media
                         presence and competitor landscape.
                     </p>
@@ -395,20 +404,20 @@
 
 
                 <!-- Service 02 -->
-                <div class="reveal border-b border-r border-white/10 p-6 sm:p-7">
+                <div class="reveal border-b border-r border-[#e2e2dd] p-6 sm:p-7">
 
                     <span
-                        class="font-['Playfair_Display'] text-[16px] text-[#ed963c]">
+                        class="font-['Playfair_Display'] text-[16px] text-[#b4500b]">
                         02
                     </span>
 
                     <h3
-                        class="mt-6 font-['Playfair_Display'] text-2xl leading-tight text-[#f5f3ef]">
+                        class="mt-6 font-['Playfair_Display'] text-2xl leading-tight text-[#15171a]">
                         Content Creation
                     </h3>
 
                     <p
-                        class="mt-4 font-['Montserrat'] text-[12px] leading-[1.65] text-white/55">
+                        class="mt-4 font-['Montserrat'] text-[12px] leading-[1.65] text-[#474d54]">
                         Our creative team crafts engaging content that resonates with your
                         audience across platforms.
                     </p>
@@ -417,20 +426,20 @@
 
 
                 <!-- Service 03 -->
-                <div class="reveal border-b border-r border-white/10 p-6 sm:p-7">
+                <div class="reveal border-b border-r border-[#e2e2dd] p-6 sm:p-7">
 
                     <span
-                        class="font-['Playfair_Display'] text-[16px] text-[#ed963c]">
+                        class="font-['Playfair_Display'] text-[16px] text-[#b4500b]">
                         03
                     </span>
 
                     <h3
-                        class="mt-6 font-['Playfair_Display'] text-2xl leading-tight text-[#f5f3ef]">
+                        class="mt-6 font-['Playfair_Display'] text-2xl leading-tight text-[#15171a]">
                         Campaign Management
                     </h3>
 
                     <p
-                        class="mt-4 font-['Montserrat'] text-[12px] leading-[1.65] text-white/55">
+                        class="mt-4 font-['Montserrat'] text-[12px] leading-[1.65] text-[#474d54]">
                         We implement targeted ad campaigns that drive traffic, increase
                         conversions, and maximize ROI.
                     </p>
@@ -439,20 +448,20 @@
 
 
                 <!-- Service 04 -->
-                <div class="reveal border-b border-r border-white/10 p-6 sm:p-7">
+                <div class="reveal border-b border-r border-[#e2e2dd] p-6 sm:p-7">
 
                     <span
-                        class="font-['Playfair_Display'] text-[16px] text-[#ed963c]">
+                        class="font-['Playfair_Display'] text-[16px] text-[#b4500b]">
                         04
                     </span>
 
                     <h3
-                        class="mt-6 font-['Playfair_Display'] text-2xl leading-tight text-[#f5f3ef]">
+                        class="mt-6 font-['Playfair_Display'] text-2xl leading-tight text-[#15171a]">
                         Community Engagement
                     </h3>
 
                     <p
-                        class="mt-4 font-['Montserrat'] text-[12px] leading-[1.65] text-white/55">
+                        class="mt-4 font-['Montserrat'] text-[12px] leading-[1.65] text-[#474d54]">
                         Building meaningful relationships with your audience is key to
                         sustained growth and long-term brand loyalty.
                     </p>
@@ -469,7 +478,7 @@
     <!-- =========================================================
        ABOUT SOCIAL MEDIA MARKETING
   ========================================================= -->
-    <section class="w-full bg-[#0a0a0f]">
+    <section class="w-full bg-[#ffffff]">
 
         <div
             class="mx-auto grid max-w-[1320px] grid-cols-1 gap-12 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-2 lg:gap-20 lg:px-10 lg:py-24">
@@ -478,12 +487,12 @@
             <div class="reveal">
 
                 <p
-                    class="mb-4 text-[10px] font-medium uppercase tracking-[0.22em] text-[#f28a24]">
+                    class="mb-4 text-[10px] font-medium uppercase tracking-[0.22em] text-[#b4500b]">
                     Social Media That Connects
                 </p>
 
                 <h2
-                    class="font-['Playfair_Display'] text-[32px] leading-[1.1] text-[#f5f1eb] sm:text-[40px] md:text-[48px]">
+                    class="font-['Playfair_Display'] text-[32px] leading-[1.1] text-[#15171a] sm:text-[40px] md:text-[48px]">
                     Turn followers into meaningful relationships
                 </h2>
 
@@ -494,9 +503,9 @@
             <div class="reveal">
 
                 <p
-                    class="text-[13px] leading-[1.8] text-[#aeb3b7] md:text-[14px]">
+                    class="text-[13px] leading-[1.8] text-[#474d54] md:text-[14px]">
                     As a premier
-                    <span class="font-semibold text-[#f5f1eb]">
+                    <span class="font-semibold text-[#15171a]">
                         social media marketing agency in Navi Mumbai,
                     </span>
                     we understand the nuances of digital engagement across platforms like
@@ -504,7 +513,7 @@
                 </p>
 
                 <p
-                    class="mt-5 text-[13px] leading-[1.8] text-[#aeb3b7] md:text-[14px]">
+                    class="mt-5 text-[13px] leading-[1.8] text-[#474d54] md:text-[14px]">
                     Our mission is to humanize your brand's online presence, creating
                     meaningful connections that drive growth and foster lasting
                     relationships. We begin by understanding your business objectives,
@@ -513,7 +522,7 @@
                 </p>
 
                 <p
-                    class="mt-5 text-[13px] leading-[1.8] text-[#aeb3b7] md:text-[14px]">
+                    class="mt-5 text-[13px] leading-[1.8] text-[#474d54] md:text-[14px]">
                     From compelling content creation to strategic ad campaigns and
                     community management, we ensure every aspect of your social presence
                     is optimized for success.

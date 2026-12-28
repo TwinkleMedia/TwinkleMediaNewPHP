@@ -1,0 +1,41 @@
+DirectoryIndex index.php
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # One address for the whole site: https + www
+  RewriteCond %{HTTP_HOST} ^twinklemediahub\.com$ [NC]
+  RewriteRule ^(.*)$ https://www.twinklemediahub.com/$1 [R=301,L,NE]
+  RewriteCond %{HTTP_HOST} ^www\.twinklemediahub\.com$ [NC]
+  RewriteCond %{HTTPS} off
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https
+  RewriteRule ^(.*)$ https://www.twinklemediahub.com/$1 [R=301,L,NE]
+
+  # Addresses of the old React website -> new pages
+  RewriteRule ^about/?$ /aboutuspage.php [R=301,L,NC]
+  RewriteRule ^services/?$ /serviecpage.php [R=301,L,NC]
+  RewriteRule ^socialmediamarketing/?$ /smmservice.php [R=301,L,NC]
+  RewriteRule ^websitedevlopment/?$ /webdevelopmentService.php [R=301,L,NC]
+  RewriteRule ^bulkWhatsapp/?$ /serviecpage.php [R=301,L,NC]
+  RewriteRule ^directmarketing/?$ /serviecpage.php [R=301,L,NC]
+  RewriteRule ^model-marketing/?$ /serviecpage.php [R=301,L,NC]
+  RewriteRule ^model-infuencer/?$ /serviecpage.php [R=301,L,NC]
+  RewriteRule ^Influencers/?$ /serviecpage.php [R=301,L,NC]
+  RewriteRule ^commercialAds/?$ /servicecommerial.php [R=301,L,NC]
+  RewriteRule ^graphicsDesigning/?$ /creative\&branding.php [R=301,L,NC]
+  RewriteRule ^payPerClick/?$ /performancemarketing.php [R=301,L,NC]
+  RewriteRule ^seo/?$ /seoservice.php [R=301,L,NC]
+  RewriteRule ^mediaProduction/?$ /video\&mediaservice.php [R=301,L,NC]
+  RewriteRule ^contact/?$ /contactus.php [R=301,L,NC]
+  RewriteRule ^career/?$ /careerpage.php [R=301,L,NC]
+  RewriteRule ^team/?$ /team.php [R=301,L,NC]
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/webp "access plus 1 month"
+  ExpiresByType image/png "access plus 1 month"
+  ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType video/mp4 "access plus 1 month"
+</IfModule>

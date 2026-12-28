@@ -3,8 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Animated videos</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Animated Video Production in Navi Mumbai | Twinkle Media Hub</title>
+  <meta name="description" content="2D animation, motion graphics and explainer videos for brands, made by Twinkle Media Hub in Navi Mumbai.">
+  <link rel="canonical" href="https://www.twinklemediahub.com/animationvideo.php">
+  <link rel="icon" type="image/png" href="./assets/favicon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Animated Video Production in Navi Mumbai | Twinkle Media Hub">
+  <meta property="og:description" content="2D animation, motion graphics and explainer videos for brands, made by Twinkle Media Hub in Navi Mumbai.">
+  <meta property="og:url" content="https://www.twinklemediahub.com/animationvideo.php">
+  <meta property="og:image" content="https://www.twinklemediahub.com/assets/og-image.jpg">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
@@ -14,10 +21,10 @@
    <!-- =========================================================
      ANIMATED VIDEOS SERVICE SECTION
 ========================================================= -->
-<section class="w-full bg-[#0b0c0e]">
+<section class="w-full bg-[#ffffff]">
 
     <div
-        class="mx-auto max-w-[1320px] border-t border-[#2a2d30] px-5 py-16 sm:px-8 sm:py-20 lg:px-10 lg:py-24">
+        class="mx-auto max-w-[1320px] border-t border-[#e2e2dd] px-5 py-16 sm:px-8 sm:py-20 lg:px-10 lg:py-24">
 
         <div class="grid grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-20">
 
@@ -36,17 +43,17 @@
             <div class="reveal">
 
                 <span
-                    class="text-[10px] font-medium uppercase tracking-[0.22em] text-[#f28a24]">
+                    class="text-[10px] font-medium uppercase tracking-[0.22em] text-[#b4500b]">
                     Animated Videos
                 </span>
 
                 <h2
-                    class="mt-4 max-w-[650px] font-['Playfair_Display'] text-3xl leading-tight text-[#f5f1eb] sm:text-4xl md:text-5xl">
+                    class="mt-4 max-w-[650px] font-['Playfair_Display'] text-3xl leading-tight text-[#15171a] sm:text-4xl md:text-5xl">
                     Bring your ideas to life through powerful animation
                 </h2>
 
                 <p
-                    class="mt-6 max-w-[600px] text-[13px] leading-[1.8] text-[#aeb3b7] md:text-[14px]">
+                    class="mt-6 max-w-[600px] text-[13px] leading-[1.8] text-[#474d54] md:text-[14px]">
                     At Twinkle Media Hub Pvt Ltd, we create engaging animated videos
                     that help brands communicate their stories in a creative,
                     memorable, and visually powerful way. From simple concepts to
@@ -55,7 +62,7 @@
                 </p>
 
                 <p
-                    class="mt-4 max-w-[600px] text-[13px] leading-[1.8] text-[#aeb3b7] md:text-[14px]">
+                    class="mt-4 max-w-[600px] text-[13px] leading-[1.8] text-[#474d54] md:text-[14px]">
                     Our creative team combines storytelling, illustration, motion,
                     sound, and visual design to produce animations that capture
                     attention and strengthen your brand communication across digital
@@ -69,16 +76,16 @@
                     <!-- Feature 01 -->
                     <div class="flex items-start gap-3 border-l border-[#f28a24]/50 pl-4">
 
-                        <span class="mt-1 text-[#f28a24]">✦</span>
+                        <span class="mt-1 text-[#b4500b]">✦</span>
 
                         <div>
                             <h3
-                                class="font-['Playfair_Display'] text-lg text-[#f5f1eb]">
+                                class="font-['Playfair_Display'] text-lg text-[#15171a]">
                                 2D Animation
                             </h3>
 
                             <p
-                                class="mt-1 text-[12px] leading-relaxed text-[#aeb3b7]">
+                                class="mt-1 text-[12px] leading-relaxed text-[#474d54]">
                                 Creative animations designed to communicate your
                                 message clearly.
                             </p>
@@ -90,16 +97,16 @@
                     <!-- Feature 02 -->
                     <div class="flex items-start gap-3 border-l border-[#f28a24]/50 pl-4">
 
-                        <span class="mt-1 text-[#f28a24]">✦</span>
+                        <span class="mt-1 text-[#b4500b]">✦</span>
 
                         <div>
                             <h3
-                                class="font-['Playfair_Display'] text-lg text-[#f5f1eb]">
+                                class="font-['Playfair_Display'] text-lg text-[#15171a]">
                                 Motion Graphics
                             </h3>
 
                             <p
-                                class="mt-1 text-[12px] leading-relaxed text-[#aeb3b7]">
+                                class="mt-1 text-[12px] leading-relaxed text-[#474d54]">
                                 Dynamic visuals that make your content more engaging.
                             </p>
                         </div>
@@ -110,16 +117,16 @@
                     <!-- Feature 03 -->
                     <div class="flex items-start gap-3 border-l border-[#f28a24]/50 pl-4">
 
-                        <span class="mt-1 text-[#f28a24]">✦</span>
+                        <span class="mt-1 text-[#b4500b]">✦</span>
 
                         <div>
                             <h3
-                                class="font-['Playfair_Display'] text-lg text-[#f5f1eb]">
+                                class="font-['Playfair_Display'] text-lg text-[#15171a]">
                                 Explainer Videos
                             </h3>
 
                             <p
-                                class="mt-1 text-[12px] leading-relaxed text-[#aeb3b7]">
+                                class="mt-1 text-[12px] leading-relaxed text-[#474d54]">
                                 Simplify products, services, and complex ideas.
                             </p>
                         </div>
@@ -130,16 +137,16 @@
                     <!-- Feature 04 -->
                     <div class="flex items-start gap-3 border-l border-[#f28a24]/50 pl-4">
 
-                        <span class="mt-1 text-[#f28a24]">✦</span>
+                        <span class="mt-1 text-[#b4500b]">✦</span>
 
                         <div>
                             <h3
-                                class="font-['Playfair_Display'] text-lg text-[#f5f1eb]">
+                                class="font-['Playfair_Display'] text-lg text-[#15171a]">
                                 Social Media Animation
                             </h3>
 
                             <p
-                                class="mt-1 text-[12px] leading-relaxed text-[#aeb3b7]">
+                                class="mt-1 text-[12px] leading-relaxed text-[#474d54]">
                                 Scroll-stopping animated content for digital platforms.
                             </p>
                         </div>
@@ -151,8 +158,8 @@
 
                 <!-- CTA -->
                 <a
-                    href="./contact.php"
-                    class="mt-9 inline-flex items-center justify-center rounded-full border border-[#f28a24] px-7 py-3 text-[13px] font-medium text-[#f28a24] transition duration-300 hover:bg-[#f28a24] hover:text-[#0a0a0f]">
+                    href="./contactus.php"
+                    class="mt-9 inline-flex items-center justify-center rounded-full border border-[#f28a24] px-7 py-3 text-[13px] font-medium text-[#b4500b] transition duration-300 hover:bg-[#f28a24] hover:text-[#0a0a0f]">
                     Start Your Project
                 </a>
 
@@ -169,10 +176,10 @@
 <!-- =========================================================
      OUR ANIMATED WORK SHOWCASE - REEL SIZE VIDEOS
 ========================================================= -->
-<section class="w-full bg-[#0a0a0f]">
+<section class="w-full bg-[#ffffff]">
 
     <div
-        class="mx-auto max-w-[1320px] border-t border-[#2a2d30] px-5 py-16 sm:px-8 sm:py-20 lg:px-10 lg:py-24">
+        class="mx-auto max-w-[1320px] border-t border-[#e2e2dd] px-5 py-16 sm:px-8 sm:py-20 lg:px-10 lg:py-24">
 
 
         <!-- Heading -->
@@ -182,17 +189,17 @@
             <div class="reveal max-w-2xl">
 
                 <span
-                    class="text-[10px] font-medium uppercase tracking-[0.22em] text-[#f28a24]">
+                    class="text-[10px] font-medium uppercase tracking-[0.22em] text-[#b4500b]">
                     Our Animated Work
                 </span>
 
                 <h2
-                    class="mt-4 font-['Playfair_Display'] text-3xl leading-tight text-[#f5f1eb] sm:text-4xl md:text-5xl">
+                    class="mt-4 font-['Playfair_Display'] text-3xl leading-tight text-[#15171a] sm:text-4xl md:text-5xl">
                     Stories brought to life through motion
                 </h2>
 
                 <p
-                    class="mt-5 max-w-xl text-[13px] leading-relaxed text-[#aeb3b7] md:text-[14px]">
+                    class="mt-5 max-w-xl text-[13px] leading-relaxed text-[#474d54] md:text-[14px]">
                     Explore a selection of our animated work created for brands,
                     products, campaigns, and social media. Each animation is designed
                     to capture attention and make an impact.
@@ -202,8 +209,8 @@
 
 
             <a
-                href="./portfolio.php"
-                class="reveal inline-flex w-fit items-center gap-3 text-[12px] font-medium uppercase tracking-[0.12em] text-[#f28a24] transition duration-300 hover:text-[#f5f1eb]">
+                href="./index.php#work"
+                class="reveal inline-flex w-fit items-center gap-3 text-[12px] font-medium uppercase tracking-[0.12em] text-[#b4500b] transition duration-300 hover:text-[#15171a]">
 
                 View All Work
 
@@ -241,7 +248,7 @@
                     controls>
 
                     <source
-                        src="./assets/animation-work-1.mp4"
+                        src="./assets/work/animation-1.mp4"
                         type="video/mp4">
 
                     Your browser does not support the video tag.
@@ -273,7 +280,7 @@
 
                     <h3
                         class="mt-1 font-['Playfair_Display'] text-base leading-tight text-[#f5f1eb] sm:text-lg">
-                        Brand Story
+                        Rapidise
                     </h3>
 
                 </div>
@@ -297,7 +304,7 @@
                     controls>
 
                     <source
-                        src="./assets/animation-work-2.mp4"
+                        src="./assets/work/animation-2.mp4"
                         type="video/mp4">
 
                     Your browser does not support the video tag.
@@ -326,7 +333,7 @@
 
                     <h3
                         class="mt-1 font-['Playfair_Display'] text-base leading-tight text-[#f5f1eb] sm:text-lg">
-                        Product Animation
+                        YC Spark 2026
                     </h3>
 
                 </div>
@@ -350,7 +357,7 @@
                     controls>
 
                     <source
-                        src="./assets/animation-work-3.mp4"
+                        src="./assets/work/animation-3.mp4"
                         type="video/mp4">
 
                     Your browser does not support the video tag.
@@ -379,7 +386,7 @@
 
                     <h3
                         class="mt-1 font-['Playfair_Display'] text-base leading-tight text-[#f5f1eb] sm:text-lg">
-                        Promotional Reel
+                        Skyline Networks
                     </h3>
 
                 </div>
@@ -403,7 +410,7 @@
                     controls>
 
                     <source
-                        src="./assets/animation-work-4.mp4"
+                        src="./assets/work/animation-4.mp4"
                         type="video/mp4">
 
                     Your browser does not support the video tag.
@@ -432,7 +439,7 @@
 
                     <h3
                         class="mt-1 font-['Playfair_Display'] text-base leading-tight text-[#f5f1eb] sm:text-lg">
-                        Creative Campaign
+                        Meridian Marine Management
                     </h3>
 
                 </div>
@@ -456,7 +463,7 @@
                     controls>
 
                     <source
-                        src="./assets/animation-work-5.mp4"
+                        src="./assets/work/animation-5.mp4"
                         type="video/mp4">
 
                     Your browser does not support the video tag.
@@ -485,7 +492,7 @@
 
                     <h3
                         class="mt-1 font-['Playfair_Display'] text-base leading-tight text-[#f5f1eb] sm:text-lg">
-                        Digital Story
+                        Brew Peaks
                     </h3>
 
                 </div>
@@ -494,172 +501,15 @@
 
 
 
-            <!-- =====================================================
-                 VIDEO 06
-            ====================================================== -->
-            <div
-                class="reveal group relative aspect-[9/16] overflow-hidden rounded-lg bg-[#171a1d]">
-
-                <video
-                    class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
-                    muted
-                    loop
-                    playsinline
-                    preload="metadata"
-                    controls>
-
-                    <source
-                        src="./assets/animation-work-6.mp4"
-                        type="video/mp4">
-
-                    Your browser does not support the video tag.
-
-                </video>
-
-
-                <div
-                    class="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0a0a0f] via-transparent to-transparent opacity-80">
-                </div>
-
-
-                <span
-                    class="pointer-events-none absolute left-4 top-4 text-[10px] uppercase tracking-[0.2em] text-[#f28a24]">
-                    06
-                </span>
-
-
-                <div
-                    class="pointer-events-none absolute bottom-0 left-0 w-full p-4">
-
-                    <span
-                        class="text-[8px] uppercase tracking-[0.15em] text-[#f28a24]">
-                        Animated Reel
-                    </span>
-
-                    <h3
-                        class="mt-1 font-['Playfair_Display'] text-base leading-tight text-[#f5f1eb] sm:text-lg">
-                        Motion Design
-                    </h3>
-
-                </div>
-
             </div>
-
-
-
-            <!-- =====================================================
-                 VIDEO 07
-            ====================================================== -->
-            <div
-                class="reveal group relative aspect-[9/16] overflow-hidden rounded-lg bg-[#171a1d]">
-
-                <video
-                    class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
-                    muted
-                    loop
-                    playsinline
-                    preload="metadata"
-                    controls>
-
-                    <source
-                        src="./assets/animation-work-7.mp4"
-                        type="video/mp4">
-
-                    Your browser does not support the video tag.
-
-                </video>
-
-
-                <div
-                    class="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0a0a0f] via-transparent to-transparent opacity-80">
-                </div>
-
-
-                <span
-                    class="pointer-events-none absolute left-4 top-4 text-[10px] uppercase tracking-[0.2em] text-[#f28a24]">
-                    07
-                </span>
-
-
-                <div
-                    class="pointer-events-none absolute bottom-0 left-0 w-full p-4">
-
-                    <span
-                        class="text-[8px] uppercase tracking-[0.15em] text-[#f28a24]">
-                        Social Animation
-                    </span>
-
-                    <h3
-                        class="mt-1 font-['Playfair_Display'] text-base leading-tight text-[#f5f1eb] sm:text-lg">
-                        Campaign Reel
-                    </h3>
-
-                </div>
-
-            </div>
-
-
-
-            <!-- =====================================================
-                 VIDEO 08
-            ====================================================== -->
-            <div
-                class="reveal group relative aspect-[9/16] overflow-hidden rounded-lg bg-[#171a1d]">
-
-                <video
-                    class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
-                    muted
-                    loop
-                    playsinline
-                    preload="metadata"
-                    controls>
-
-                    <source
-                        src="./assets/animation-work-8.mp4"
-                        type="video/mp4">
-
-                    Your browser does not support the video tag.
-
-                </video>
-
-
-                <div
-                    class="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0a0a0f] via-transparent to-transparent opacity-80">
-                </div>
-
-
-                <span
-                    class="pointer-events-none absolute left-4 top-4 text-[10px] uppercase tracking-[0.2em] text-[#f28a24]">
-                    08
-                </span>
-
-
-                <div
-                    class="pointer-events-none absolute bottom-0 left-0 w-full p-4">
-
-                    <span
-                        class="text-[8px] uppercase tracking-[0.15em] text-[#f28a24]">
-                        Animated Content
-                    </span>
-
-                    <h3
-                        class="mt-1 font-['Playfair_Display'] text-base leading-tight text-[#f5f1eb] sm:text-lg">
-                        Creative Motion
-                    </h3>
-
-                </div>
-
-            </div>
-
-        </div>
 
 
         <!-- Bottom CTA -->
         <div class="reveal mt-12 flex justify-center">
 
             <a
-                href="./portfolio.php"
-                class="inline-flex items-center justify-center rounded-full border border-[#f28a24] px-8 py-3 text-[13px] font-medium text-[#f28a24] transition duration-300 hover:bg-[#f28a24] hover:text-[#0a0a0f]">
+                href="./index.php#work"
+                class="inline-flex items-center justify-center rounded-full border border-[#f28a24] px-8 py-3 text-[13px] font-medium text-[#b4500b] transition duration-300 hover:bg-[#f28a24] hover:text-[#0a0a0f]">
 
                 Explore Our Portfolio
 

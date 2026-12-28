@@ -4,7 +4,7 @@
 
 <section
   id="hero"
-  class="relative flex min-h-screen w-full items-center overflow-hidden bg-[#0b0c0e]"
+  class="relative flex min-h-screen w-full items-center overflow-hidden bg-white"
 >
 
   <!-- =================================================
@@ -17,7 +17,7 @@
     muted
     loop
     playsinline
-    preload="auto"
+    preload="metadata"
   >
 
     <source
@@ -31,16 +31,16 @@
 
 
   <!-- =================================================
-       DARK VIDEO OVERLAY
+       LIGHT VIDEO OVERLAY
   ================================================== -->
 
-<div class="absolute inset-0 bg-black/50"></div>
+<div class="absolute inset-0 bg-white/70 lg:bg-white/20"></div>
   <!-- =================================================
-       ADDITIONAL DARK GRADIENT
+       ADDITIONAL LIGHT GRADIENT
        Helps text readability
   ================================================== -->
 
-  <div class="absolute inset-0 bg-gradient-to-r from-black/65 via-black/35 to-black/10"></div>
+  <div class="absolute inset-0 bg-gradient-to-r from-white via-white/85 to-white/10"></div>
 
 
   <!-- =================================================
@@ -60,7 +60,7 @@
       ================================================== -->
 
       <div
-        class="mb-6 font-['Montserrat'] text-[10px] font-semibold uppercase tracking-[2px] text-[#ed963c] sm:text-[11px]"
+        class="mb-6 font-['Montserrat'] text-[10px] font-semibold uppercase tracking-[2px] text-[#b4500b] sm:text-[11px]"
       >
         Digital Marketing · Media Production · Navi Mumbai
       </div>
@@ -71,7 +71,7 @@
       ================================================== -->
 
       <h1
-        class="max-w-[650px] font-['Playfair_Display'] text-[52px] font-normal leading-[0.98] tracking-[-2px] text-white sm:text-[64px] md:text-[78px] lg:text-[88px]"
+        class="max-w-[650px] font-['Playfair_Display'] text-[52px] font-normal leading-[0.98] tracking-[-2px] text-[#15171a] sm:text-[64px] md:text-[78px] lg:text-[88px]"
       >
         Build a Strong
         <br />
@@ -84,7 +84,7 @@
       ================================================== -->
 
       <p
-        class="mt-8 max-w-[650px] font-['Montserrat'] text-[15px] font-normal leading-[1.7] text-white/75 sm:text-[16px]"
+        class="mt-8 max-w-[650px] font-['Montserrat'] text-[15px] font-normal leading-[1.7] text-[#33383e] sm:text-[16px]"
       >
         We help brands grow through smart digital strategies,
         powerful visuals, and result-driven marketing. From
@@ -105,7 +105,7 @@
         <!-- PRIMARY BUTTON -->
 
         <a
-          href="#contact"
+          href="./contactus.php"
           class="group flex min-h-[48px] items-center justify-center gap-4 bg-[#ed963c] px-7 font-['Montserrat'] text-[10px] font-semibold uppercase tracking-[1.5px] text-[#0b0c0e] no-underline transition-all duration-300 hover:bg-[#f5a54d] sm:min-w-[300px]"
         >
 
@@ -126,7 +126,7 @@
 
         <a
           href="#work"
-          class="flex min-h-[48px] items-center justify-center border border-white/20 px-7 font-['Montserrat'] text-[10px] font-semibold uppercase tracking-[1.5px] text-white no-underline transition-all duration-300 hover:border-white/50 hover:bg-white/5 sm:min-w-[190px]"
+          class="flex min-h-[48px] items-center justify-center border border-[#15171a]/40 bg-white/60 px-7 font-['Montserrat'] text-[10px] font-semibold uppercase tracking-[1.5px] text-[#15171a] no-underline transition-all duration-300 hover:border-[#15171a] hover:bg-white sm:min-w-[190px]"
         >
           Explore Our Work
         </a>
@@ -147,13 +147,13 @@
   >
 
     <span
-      class="font-['Montserrat'] text-[18px] font-light text-white/40"
+      class="font-['Montserrat'] text-[18px] font-light text-[#5f666d]"
     >
       ↓
     </span>
 
     <span
-      class="font-['Montserrat'] text-[9px] font-semibold uppercase tracking-[2px] text-white/40"
+      class="font-['Montserrat'] text-[9px] font-semibold uppercase tracking-[2px] text-[#5f666d]"
     >
       Scroll
     </span>

@@ -1,6 +1,5 @@
-<script src="https://cdn.tailwindcss.com"></script>
 
-<footer class="w-full overflow-hidden border-t border-[#292d30] bg-[#090b0d]">
+<footer class="w-full overflow-hidden border-t border-[#e2e2dd] bg-[#f7f7f4]">
 
   <div class="mx-auto w-full max-w-[1320px] px-5 pt-16 sm:px-8 sm:pt-20 lg:px-10 lg:pt-24">
 
@@ -20,12 +19,12 @@
         <!-- COMPANY LOGO -->
 
         <a
-          href="#"
+          href="./index.php"
           class="inline-flex items-center"
         >
 
           <img
-            src="./assets/newlogo.webp"
+            src="./assets/logo-blue.webp"
             alt="Twinkle Media Hub"
             class="h-auto max-h-[65px] w-auto max-w-[240px] object-contain"
           >
@@ -35,7 +34,7 @@
 
         <!-- DESCRIPTION -->
 
-        <p class="mt-7 max-w-[300px] text-[13px] font-normal leading-[1.7] text-[#92989d]">
+        <p class="mt-7 max-w-[300px] text-[13px] font-normal leading-[1.7] text-[#5f666d]">
           Affordable Digital Marketing &amp; Media Agency in
           <br class="hidden sm:block">
           Navi Mumbai.
@@ -50,9 +49,11 @@
           <!-- INSTAGRAM -->
 
           <a
-            href="#"
+            href="https://www.instagram.com/twinklemediahub"
+            target="_blank"
+            rel="noopener"
             aria-label="Instagram"
-            class="flex h-11 w-11 items-center justify-center border border-[#292d30] text-[#92989d] transition-all duration-300 hover:border-[#f28a24] hover:bg-[#f28a24] hover:text-[#090b0d]"
+            class="flex h-11 w-11 items-center justify-center border border-[#e2e2dd] text-[#5f666d] transition-all duration-300 hover:border-[#f28a24] hover:bg-[#f28a24] hover:text-[#090b0d]"
           >
 
             <svg
@@ -93,9 +94,11 @@
           <!-- FACEBOOK -->
 
           <a
-            href="#"
+            href="https://www.facebook.com/profile.php?id=61554146648877"
+            target="_blank"
+            rel="noopener"
             aria-label="Facebook"
-            class="flex h-11 w-11 items-center justify-center border border-[#292d30] text-[#92989d] transition-all duration-300 hover:border-[#f28a24] hover:bg-[#f28a24] hover:text-[#090b0d]"
+            class="flex h-11 w-11 items-center justify-center border border-[#e2e2dd] text-[#5f666d] transition-all duration-300 hover:border-[#f28a24] hover:bg-[#f28a24] hover:text-[#090b0d]"
           >
 
             <svg
@@ -114,9 +117,11 @@
           <!-- LINKEDIN -->
 
           <a
-            href="#"
+            href="https://www.linkedin.com/company/twinkle-media-hub-pvt-ltd"
+            target="_blank"
+            rel="noopener"
             aria-label="LinkedIn"
-            class="flex h-11 w-11 items-center justify-center border border-[#292d30] text-[#92989d] transition-all duration-300 hover:border-[#f28a24] hover:bg-[#f28a24] hover:text-[#090b0d]"
+            class="flex h-11 w-11 items-center justify-center border border-[#e2e2dd] text-[#5f666d] transition-all duration-300 hover:border-[#f28a24] hover:bg-[#f28a24] hover:text-[#090b0d]"
           >
 
             <svg
@@ -139,9 +144,11 @@
           <!-- YOUTUBE -->
 
           <a
-            href="#"
+            href="https://www.youtube.com/@twinklemedia195"
+            target="_blank"
+            rel="noopener"
             aria-label="YouTube"
-            class="flex h-11 w-11 items-center justify-center border border-[#292d30] text-[#92989d] transition-all duration-300 hover:border-[#f28a24] hover:bg-[#f28a24] hover:text-[#090b0d]"
+            class="flex h-11 w-11 items-center justify-center border border-[#e2e2dd] text-[#5f666d] transition-all duration-300 hover:border-[#f28a24] hover:bg-[#f28a24] hover:text-[#090b0d]"
           >
 
             <svg
@@ -174,9 +181,11 @@
           <!-- WHATSAPP -->
 
           <a
-            href="#"
+            href="https://wa.me/918655793063"
+            target="_blank"
+            rel="noopener"
             aria-label="WhatsApp"
-            class="flex h-11 w-11 items-center justify-center border border-[#292d30] text-[#92989d] transition-all duration-300 hover:border-[#f28a24] hover:bg-[#f28a24] hover:text-[#090b0d]"
+            class="flex h-11 w-11 items-center justify-center border border-[#e2e2dd] text-[#5f666d] transition-all duration-300 hover:border-[#f28a24] hover:bg-[#f28a24] hover:text-[#090b0d]"
           >
 
             <svg
@@ -213,7 +222,7 @@
 
         <!-- MENU TITLE -->
 
-        <p class="text-[12px] font-medium uppercase tracking-[0.22em] text-[#f28a24]">
+        <p class="text-[12px] font-medium uppercase tracking-[0.22em] text-[#b4500b]">
           Company
         </p>
 
@@ -221,43 +230,43 @@
         <nav class="mt-7 flex flex-col gap-4">
 
           <a
-            href="#"
-            class="text-[13px] text-[#92989d] transition-colors duration-300 hover:text-[#f5f1eb]"
+            href="./aboutuspage.php"
+            class="text-[13px] text-[#5f666d] transition-colors duration-300 hover:text-[#15171a]"
           >
             About
           </a>
 
           <a
-            href="#"
-            class="text-[13px] text-[#92989d] transition-colors duration-300 hover:text-[#f5f1eb]"
+            href="./serviecpage.php"
+            class="text-[13px] text-[#5f666d] transition-colors duration-300 hover:text-[#15171a]"
           >
             Services
           </a>
 
           <a
-            href="#"
-            class="text-[13px] text-[#92989d] transition-colors duration-300 hover:text-[#f5f1eb]"
+            href="./index.php#work"
+            class="text-[13px] text-[#5f666d] transition-colors duration-300 hover:text-[#15171a]"
           >
             Our Work
           </a>
 
           <a
-            href="#"
-            class="text-[13px] text-[#92989d] transition-colors duration-300 hover:text-[#f5f1eb]"
+            href="./index.php#showreel"
+            class="text-[13px] text-[#5f666d] transition-colors duration-300 hover:text-[#15171a]"
           >
             Media
           </a>
 
           <a
-            href="#"
-            class="text-[13px] text-[#92989d] transition-colors duration-300 hover:text-[#f5f1eb]"
+            href="./index.php#reviews"
+            class="text-[13px] text-[#5f666d] transition-colors duration-300 hover:text-[#15171a]"
           >
             Reviews
           </a>
 
           <a
-            href="#"
-            class="text-[13px] text-[#92989d] transition-colors duration-300 hover:text-[#f5f1eb]"
+            href="./contactus.php"
+            class="text-[13px] text-[#5f666d] transition-colors duration-300 hover:text-[#15171a]"
           >
             Contact
           </a>
@@ -276,7 +285,7 @@
 
         <!-- MENU TITLE -->
 
-        <p class="text-[12px] font-medium uppercase tracking-[0.22em] text-[#f28a24]">
+        <p class="text-[12px] font-medium uppercase tracking-[0.22em] text-[#b4500b]">
           Services
         </p>
 
@@ -284,50 +293,50 @@
         <nav class="mt-7 flex flex-col gap-4">
 
           <a
-            href="#"
-            class="text-[13px] text-[#92989d] transition-colors duration-300 hover:text-[#f5f1eb]"
+            href="./performancemarketing.php"
+            class="text-[13px] text-[#5f666d] transition-colors duration-300 hover:text-[#15171a]"
           >
             Digital Marketing
           </a>
 
           <a
-            href="#"
-            class="text-[13px] text-[#92989d] transition-colors duration-300 hover:text-[#f5f1eb]"
+            href="./smmservice.php"
+            class="text-[13px] text-[#5f666d] transition-colors duration-300 hover:text-[#15171a]"
           >
             Social Media Marketing
           </a>
 
           <a
-            href="#"
-            class="text-[13px] text-[#92989d] transition-colors duration-300 hover:text-[#f5f1eb]"
+            href="./seoservice.php"
+            class="text-[13px] text-[#5f666d] transition-colors duration-300 hover:text-[#15171a]"
           >
             SEO
           </a>
 
           <a
-            href="#"
-            class="text-[13px] text-[#92989d] transition-colors duration-300 hover:text-[#f5f1eb]"
+            href="./webdevelopmentService.php"
+            class="text-[13px] text-[#5f666d] transition-colors duration-300 hover:text-[#15171a]"
           >
             Website Development
           </a>
 
           <a
-            href="#"
-            class="text-[13px] text-[#92989d] transition-colors duration-300 hover:text-[#f5f1eb]"
+            href="./servicecommerial.php"
+            class="text-[13px] text-[#5f666d] transition-colors duration-300 hover:text-[#15171a]"
           >
             Commercial Ads
           </a>
 
           <a
-            href="#"
-            class="text-[13px] text-[#92989d] transition-colors duration-300 hover:text-[#f5f1eb]"
+            href="./video&amp;mediaservice.php"
+            class="text-[13px] text-[#5f666d] transition-colors duration-300 hover:text-[#15171a]"
           >
             Video Production
           </a>
 
           <a
-            href="#"
-            class="text-[13px] text-[#92989d] transition-colors duration-300 hover:text-[#f5f1eb]"
+            href="./animationvideo.php"
+            class="text-[13px] text-[#5f666d] transition-colors duration-300 hover:text-[#15171a]"
           >
             Animated Videos
           </a>
@@ -346,7 +355,7 @@
 
         <!-- MENU TITLE -->
 
-        <p class="text-[12px] font-medium uppercase tracking-[0.22em] text-[#f28a24]">
+        <p class="text-[12px] font-medium uppercase tracking-[0.22em] text-[#b4500b]">
           Contact
         </p>
 
@@ -357,12 +366,12 @@
           <!-- PHONE -->
 
           <a
-            href="tel:+910000000000"
+            href="tel:+918976171333"
             class="group flex items-center gap-3"
           >
 
             <svg
-              class="h-[17px] w-[17px] shrink-0 text-[#92989d] transition-colors duration-300 group-hover:text-[#f28a24]"
+              class="h-[17px] w-[17px] shrink-0 text-[#5f666d] transition-colors duration-300 group-hover:text-[#b4500b]"
               viewBox="0 0 24 24"
               fill="none"
               stroke="currentColor"
@@ -376,8 +385,8 @@
             </svg>
 
 
-            <span class="text-[13px] text-[#92989d] transition-colors duration-300 group-hover:text-[#f5f1eb]">
-              +91 00000 00000
+            <span class="text-[13px] text-[#5f666d] transition-colors duration-300 group-hover:text-[#15171a]">
+              +91 89761 71333
             </span>
 
           </a>
@@ -386,12 +395,12 @@
           <!-- EMAIL -->
 
           <a
-            href="mailto:hello@twinklemediahub.com"
+            href="mailto:info@twinklemediahub.com"
             class="group flex items-center gap-3"
           >
 
             <svg
-              class="h-[17px] w-[17px] shrink-0 text-[#92989d] transition-colors duration-300 group-hover:text-[#f28a24]"
+              class="h-[17px] w-[17px] shrink-0 text-[#5f666d] transition-colors duration-300 group-hover:text-[#b4500b]"
               viewBox="0 0 24 24"
               fill="none"
               stroke="currentColor"
@@ -413,7 +422,7 @@
             </svg>
 
 
-            <span class="break-all text-[13px] text-[#92989d] transition-colors duration-300 group-hover:text-[#f5f1eb]">
+            <span class="break-all text-[13px] text-[#5f666d] transition-colors duration-300 group-hover:text-[#15171a]">
              info@twinklemediahub.com
             </span>
 
@@ -425,7 +434,7 @@
           <div class="flex items-start gap-3">
 
             <svg
-              class="mt-[2px] h-[17px] w-[17px] shrink-0 text-[#92989d]"
+              class="mt-[2px] h-[17px] w-[17px] shrink-0 text-[#5f666d]"
               viewBox="0 0 24 24"
               fill="none"
               stroke="currentColor"
@@ -445,9 +454,8 @@
             </svg>
 
 
-            <span class="text-[13px] leading-[1.6] text-[#92989d]">
+            <span class="text-[13px] leading-[1.6] text-[#5f666d]">
               Office No. 24, Plot 19, Gauri Complex, Sector 11, CBD Belapur, Navi Mumbai, Maharashtra 400614
-i
             </span>
 
           </div>
@@ -466,21 +474,21 @@ i
          BOTTOM FOOTER
     ========================================== -->
 
-    <div class="mt-16 border-t border-[#292d30] py-7 sm:mt-20 sm:py-8">
+    <div class="mt-16 border-t border-[#e2e2dd] py-7 sm:mt-20 sm:py-8">
 
       <div class="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
 
 
         <!-- COPYRIGHT -->
 
-        <p class="text-[11px] text-[#92989d]">
+        <p class="text-[11px] text-[#5f666d]">
           © 2026 Twinkle Media Hub. All Rights Reserved.
         </p>
 
 
         <!-- TAGLINE -->
 
-        <p class="text-[10px] uppercase tracking-[0.18em] text-[#656b70]">
+        <p class="text-[10px] uppercase tracking-[0.18em] text-[#5f666d]">
           Creativity · Strategy · Technology · Results
         </p>
 

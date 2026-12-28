@@ -4,8 +4,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Team</title>
-  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Our Team | Twinkle Media Hub, Navi Mumbai</title>
+  <meta name="description" content="The strategists, designers, editors and marketers behind Twinkle Media Hub, a digital marketing agency in CBD Belapur, Navi Mumbai.">
+  <link rel="canonical" href="https://www.twinklemediahub.com/team.php">
+  <link rel="icon" type="image/png" href="./assets/favicon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Our Team | Twinkle Media Hub, Navi Mumbai">
+  <meta property="og:description" content="The strategists, designers, editors and marketers behind Twinkle Media Hub, a digital marketing agency in CBD Belapur, Navi Mumbai.">
+  <meta property="og:url" content="https://www.twinklemediahub.com/team.php">
+  <meta property="og:image" content="https://www.twinklemediahub.com/assets/og-image.jpg">
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
@@ -15,7 +22,7 @@
   ?>
 
   <!-- TEAM HERO SECTION -->
-  <section class="relative overflow-hidden bg-[#080b0f] text-white">
+  <section class="relative overflow-hidden bg-[#ffffff] text-[#15171a]">
     <!-- Background subtle glow -->
     <div
       class="pointer-events-none absolute left-1/2 top-0 h-[500px] w-[700px] -translate-x-1/2 rounded-full bg-orange-500/5 blur-[140px]"></div>
@@ -40,7 +47,7 @@
 
           <!-- Decorative TEAM text -->
           <div
-            class="pointer-events-none absolute -left-5 top-2 select-none text-[110px] font-bold leading-none tracking-tight text-white/[0.035] sm:-left-10 sm:text-[150px] lg:-left-16 lg:text-[210px]">
+            class="pointer-events-none absolute -left-5 top-2 select-none text-[110px] font-bold leading-none tracking-tight text-[#15171a]/[0.035] sm:-left-10 sm:text-[150px] lg:-left-16 lg:text-[210px]">
             TEAM
           </div>
 
@@ -49,7 +56,7 @@
             <div class="mb-4 flex items-center gap-3">
               <span class="h-px w-6 bg-orange-500"></span>
 
-              <span class="text-[9px] font-semibold uppercase tracking-[0.28em] text-orange-400">
+              <span class="text-[9px] font-semibold uppercase tracking-[0.28em] text-[#b4500b]">
                 Our Team
               </span>
 
@@ -58,22 +65,22 @@
 
             <!-- Heading -->
             <h1
-              class="max-w-2xl font-serif text-4xl leading-[1.08] tracking-tight text-[#e7e7e7] sm:text-5xl md:text-6xl lg:text-[62px]">
+              class="max-w-2xl font-serif text-4xl leading-[1.08] tracking-tight text-[#15171a] sm:text-5xl md:text-6xl lg:text-[62px]">
               Creative Minds.
               <br />
               Strategic Thinkers.
               <br />
-              <span class="text-orange-400">Growth Drivers.</span>
+              <span class="text-[#b4500b]">Growth Drivers.</span>
             </h1>
 
             <!-- Bottom Tagline -->
-            <div class="mt-7 flex flex-wrap items-center gap-x-2 gap-y-2 text-[8px] font-semibold uppercase tracking-[0.3em] text-slate-400 sm:text-[9px]">
+            <div class="mt-7 flex flex-wrap items-center gap-x-2 gap-y-2 text-[8px] font-semibold uppercase tracking-[0.3em] text-[#5f666d] sm:text-[9px]">
               <span>Creativity</span>
-              <span class="text-orange-500">•</span>
+              <span class="text-[#b4500b]">•</span>
               <span>Strategy</span>
-              <span class="text-orange-500">•</span>
+              <span class="text-[#b4500b]">•</span>
               <span>Technology</span>
-              <span class="text-orange-500">•</span>
+              <span class="text-[#b4500b]">•</span>
               <span>Results</span>
             </div>
           </div>
@@ -83,7 +90,7 @@
         <div class="relative max-w-xl lg:pt-4">
 
           <!-- First Paragraph -->
-          <p class="text-sm leading-7 text-slate-400 sm:text-[15px]">
+          <p class="text-sm leading-7 text-[#5f666d] sm:text-[15px]">
             At Twinkle Media Hub Pvt. Ltd.®, our team of passionate
             creatives, strategists and digital experts work together to
             craft impactful campaigns that build brands, generate leads
@@ -94,7 +101,7 @@
           <div class="my-6 h-px w-12 bg-orange-500/70"></div>
 
           <!-- Second Paragraph -->
-          <p class="max-w-md text-sm leading-7 text-slate-400 sm:text-[15px]">
+          <p class="max-w-md text-sm leading-7 text-[#5f666d] sm:text-[15px]">
             We combine creativity, data & technology to deliver
             high-quality, result-driven solutions that help
             brands stand out and grow.
@@ -103,14 +110,14 @@
       </div>
 
       <!-- Bottom Statistics -->
-      <div class="mt-12 border-y border-white/10">
+      <div class="mt-12 border-y border-[#e2e2dd]">
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5">
 
           <!-- Stat 1 -->
-          <div class="flex items-center gap-4 border-b border-white/10 px-4 py-5 sm:border-r sm:border-b lg:border-b-0">
+          <div class="flex items-center gap-4 border-b border-[#e2e2dd] px-4 py-5 sm:border-r sm:border-b lg:border-b-0">
             <svg
               xmlns="http://www.w3.org/2000/svg"
-              class="h-9 w-9 flex-shrink-0 text-orange-500"
+              class="h-9 w-9 flex-shrink-0 text-[#b4500b]"
               fill="none"
               viewBox="0 0 24 24"
               stroke="currentColor"
@@ -127,16 +134,16 @@
             </svg>
 
             <div>
-              <div class="text-lg font-semibold text-white">10+</div>
-              <div class="text-[9px] text-slate-500">Team Experts</div>
+              <div class="text-lg font-semibold text-[#15171a]">10+</div>
+              <div class="text-[9px] text-[#5f666d]">Team Experts</div>
             </div>
           </div>
 
           <!-- Stat 2 -->
-          <div class="flex items-center gap-4 border-b border-white/10 px-4 py-5 lg:border-r lg:border-b-0">
+          <div class="flex items-center gap-4 border-b border-[#e2e2dd] px-4 py-5 lg:border-r lg:border-b-0">
             <svg
               xmlns="http://www.w3.org/2000/svg"
-              class="h-9 w-9 flex-shrink-0 text-orange-500"
+              class="h-9 w-9 flex-shrink-0 text-[#b4500b]"
               fill="none"
               viewBox="0 0 24 24"
               stroke="currentColor"
@@ -152,16 +159,16 @@
             </svg>
 
             <div>
-              <div class="text-lg font-semibold text-white">5+</div>
-              <div class="text-[9px] text-slate-500">Years of Experience</div>
+              <div class="text-lg font-semibold text-[#15171a]">5+</div>
+              <div class="text-[9px] text-[#5f666d]">Years of Experience</div>
             </div>
           </div>
 
           <!-- Stat 3 -->
-          <div class="flex items-center gap-4 border-b border-white/10 px-4 py-5 sm:border-r sm:border-b lg:border-b-0">
+          <div class="flex items-center gap-4 border-b border-[#e2e2dd] px-4 py-5 sm:border-r sm:border-b lg:border-b-0">
             <svg
               xmlns="http://www.w3.org/2000/svg"
-              class="h-9 w-9 flex-shrink-0 text-orange-500"
+              class="h-9 w-9 flex-shrink-0 text-[#b4500b]"
               fill="none"
               viewBox="0 0 24 24"
               stroke="currentColor"
@@ -173,16 +180,16 @@
             </svg>
 
             <div>
-              <div class="text-lg font-semibold text-white">500+</div>
-              <div class="text-[9px] text-slate-500">Projects Delivered</div>
+              <div class="text-lg font-semibold text-[#15171a]">500+</div>
+              <div class="text-[9px] text-[#5f666d]">Projects Delivered</div>
             </div>
           </div>
 
           <!-- Stat 4 -->
-          <div class="flex items-center gap-4 border-b border-white/10 px-4 py-5 lg:border-r lg:border-b-0">
+          <div class="flex items-center gap-4 border-b border-[#e2e2dd] px-4 py-5 lg:border-r lg:border-b-0">
             <svg
               xmlns="http://www.w3.org/2000/svg"
-              class="h-9 w-9 flex-shrink-0 text-orange-500"
+              class="h-9 w-9 flex-shrink-0 text-[#b4500b]"
               fill="none"
               viewBox="0 0 24 24"
               stroke="currentColor"
@@ -194,8 +201,8 @@
             </svg>
 
             <div>
-              <div class="text-lg font-semibold text-white">98%</div>
-              <div class="text-[9px] text-slate-500">Client Satisfaction</div>
+              <div class="text-lg font-semibold text-[#15171a]">98%</div>
+              <div class="text-[9px] text-[#5f666d]">Client Satisfaction</div>
             </div>
           </div>
 
@@ -203,7 +210,7 @@
           <div class="flex items-center gap-4 px-4 py-5">
             <svg
               xmlns="http://www.w3.org/2000/svg"
-              class="h-9 w-9 flex-shrink-0 text-orange-500"
+              class="h-9 w-9 flex-shrink-0 text-[#b4500b]"
               fill="none"
               viewBox="0 0 24 24"
               stroke="currentColor"
@@ -219,8 +226,8 @@
             </svg>
 
             <div>
-              <div class="text-sm font-medium text-white">Our Mission</div>
-              <div class="text-[9px] text-slate-500">Your Growth</div>
+              <div class="text-sm font-medium text-[#15171a]">Our Mission</div>
+              <div class="text-[9px] text-[#5f666d]">Your Growth</div>
             </div>
           </div>
 
@@ -228,6 +235,8 @@
       </div>
     </div>
   </section>
+
+  <?php include "./footer.php" ?>
 
 </body>
 

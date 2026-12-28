@@ -1,24 +1,21 @@
-```html
-<!-- Tailwind CSS -->
-<script src="https://cdn.tailwindcss.com"></script>
 
-<section class="w-full bg-[#171a1c] py-16 sm:py-20 lg:py-24">
+<section id="work" class="w-full bg-[#f7f7f4] py-16 sm:py-20 lg:py-24">
   <div class="mx-auto w-full max-w-[1320px] px-5 sm:px-8 lg:px-10">
 
     <!-- Small Heading -->
     <div class="mb-6">
-      <p class="text-[11px] font-medium tracking-[0.22em] text-[#f28a24] uppercase">
+      <p class="text-[11px] font-medium tracking-[0.22em] text-[#b4500b] uppercase">
         Selected Projects
       </p>
     </div>
 
     <!-- Main Heading -->
-    <h2 class="font-serif text-[38px] leading-[1.05] tracking-[-0.03em] text-[#f5f1eb] sm:text-[48px] lg:text-[58px]">
+    <h2 class="font-serif text-[38px] leading-[1.05] tracking-[-0.03em] text-[#15171a] sm:text-[48px] lg:text-[58px]">
       Our Best Creations
     </h2>
 
     <!-- Tabs -->
-    <div class="mt-10 overflow-x-auto border-b border-[#34383b] scrollbar-hide">
+    <div class="mt-10 overflow-x-auto border-b border-[#c9ccd0] scrollbar-hide">
       <div
         id="portfolioTabs"
         class="flex min-w-max items-center gap-7 pb-4 sm:gap-8"
@@ -27,7 +24,7 @@
         <button
           type="button"
           data-category="all"
-          class="portfolio-tab whitespace-nowrap text-[10px] font-medium tracking-[0.18em] text-[#8f969c] uppercase transition-colors duration-300 hover:text-[#f28a24] active-tab"
+          class="portfolio-tab whitespace-nowrap text-[10px] font-medium tracking-[0.18em] text-[#5f666d] uppercase transition-colors duration-300 hover:text-[#b4500b] active-tab"
         >
           All
         </button>
@@ -35,7 +32,7 @@
         <button
           type="button"
           data-category="branding"
-          class="portfolio-tab whitespace-nowrap text-[10px] font-medium tracking-[0.18em] text-[#8f969c] uppercase transition-colors duration-300 hover:text-[#f28a24]"
+          class="portfolio-tab whitespace-nowrap text-[10px] font-medium tracking-[0.18em] text-[#5f666d] uppercase transition-colors duration-300 hover:text-[#b4500b]"
         >
           Branding
         </button>
@@ -43,7 +40,7 @@
         <button
           type="button"
           data-category="social"
-          class="portfolio-tab whitespace-nowrap text-[10px] font-medium tracking-[0.18em] text-[#8f969c] uppercase transition-colors duration-300 hover:text-[#f28a24]"
+          class="portfolio-tab whitespace-nowrap text-[10px] font-medium tracking-[0.18em] text-[#5f666d] uppercase transition-colors duration-300 hover:text-[#b4500b]"
         >
           Social Media
         </button>
@@ -51,7 +48,7 @@
         <button
           type="button"
           data-category="commercial"
-          class="portfolio-tab whitespace-nowrap text-[10px] font-medium tracking-[0.18em] text-[#8f969c] uppercase transition-colors duration-300 hover:text-[#f28a24]"
+          class="portfolio-tab whitespace-nowrap text-[10px] font-medium tracking-[0.18em] text-[#5f666d] uppercase transition-colors duration-300 hover:text-[#b4500b]"
         >
           Commercial Ads
         </button>
@@ -59,7 +56,7 @@
         <button
           type="button"
           data-category="website"
-          class="portfolio-tab whitespace-nowrap text-[10px] font-medium tracking-[0.18em] text-[#8f969c] uppercase transition-colors duration-300 hover:text-[#f28a24]"
+          class="portfolio-tab whitespace-nowrap text-[10px] font-medium tracking-[0.18em] text-[#5f666d] uppercase transition-colors duration-300 hover:text-[#b4500b]"
         >
           Website Development
         </button>
@@ -67,7 +64,7 @@
         <button
           type="button"
           data-category="video"
-          class="portfolio-tab whitespace-nowrap text-[10px] font-medium tracking-[0.18em] text-[#8f969c] uppercase transition-colors duration-300 hover:text-[#f28a24]"
+          class="portfolio-tab whitespace-nowrap text-[10px] font-medium tracking-[0.18em] text-[#5f666d] uppercase transition-colors duration-300 hover:text-[#b4500b]"
         >
           Video Production
         </button>
@@ -75,7 +72,7 @@
         <button
           type="button"
           data-category="campaign"
-          class="portfolio-tab whitespace-nowrap text-[10px] font-medium tracking-[0.18em] text-[#8f969c] uppercase transition-colors duration-300 hover:text-[#f28a24]"
+          class="portfolio-tab whitespace-nowrap text-[10px] font-medium tracking-[0.18em] text-[#5f666d] uppercase transition-colors duration-300 hover:text-[#b4500b]"
         >
           Digital Campaigns
         </button>
@@ -100,9 +97,9 @@
       >
 
         <!-- Image -->
-        <div class="relative aspect-[1.42/1] w-full overflow-hidden bg-[#222629]">
+        <div class="relative aspect-[1.42/1] w-full overflow-hidden bg-[#ececea]">
           <img
-            src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1400&q=85"
+            src="./assets/work/project-1.webp"
             alt="Website development project"
             class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
           >
@@ -111,30 +108,21 @@
         <!-- Project Content -->
         <div class="relative mt-5 pr-16">
 
-          <p class="mb-3 text-[10px] font-medium tracking-[0.17em] text-[#f28a24] uppercase">
+          <p class="mb-3 text-[10px] font-medium tracking-[0.17em] text-[#b4500b] uppercase">
             Website Development
           </p>
 
-          <h3 class="font-serif text-[25px] leading-[1.18] tracking-[-0.02em] text-[#f5f1eb] sm:text-[27px]">
-            Conversion-focused website rebuild
+          <h3 class="font-serif text-[25px] leading-[1.18] tracking-[-0.02em] text-[#15171a] sm:text-[27px]">
+            Online store for personal and home care products
           </h3>
 
-          <p class="mt-2 text-[13px] font-normal text-[#92989d]">
-            Client Name — Placeholder
+          <p class="mt-2 text-[13px] font-normal text-[#5f666d]">
+            Samala
           </p>
 
-          <p class="mt-4 max-w-[560px] text-[14px] font-normal leading-[1.65] text-[#b3b7ba]">
-            A fast, responsive site structured around real customer journeys and clear enquiry paths.
+          <p class="mt-4 max-w-[560px] text-[14px] font-normal leading-[1.65] text-[#474d54]">
+            A clean product catalogue that makes it easy to browse categories and buy.
           </p>
-
-          <!-- Arrow -->
-          <button
-            type="button"
-            class="absolute right-0 top-0 flex h-11 w-11 items-center justify-center border border-[#3b3f42] text-[#e7e4df] transition-all duration-300 hover:border-[#f28a24] hover:bg-[#f28a24] hover:text-[#171a1c]"
-            aria-label="View project"
-          >
-            <span class="text-[17px]">↗</span>
-          </button>
 
         </div>
       </article>
@@ -146,9 +134,9 @@
         data-category="branding"
       >
 
-        <div class="relative aspect-[1.42/1] w-full overflow-hidden bg-[#222629]">
+        <div class="relative aspect-[1.42/1] w-full overflow-hidden bg-[#ececea]">
           <img
-            src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=1400&q=85"
+            src="./assets/work/project-2.webp"
             alt="Branding project"
             class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
           >
@@ -156,29 +144,23 @@
 
         <div class="relative mt-5 pr-16">
 
-          <p class="mb-3 text-[10px] font-medium tracking-[0.17em] text-[#f28a24] uppercase">
+          <p class="mb-3 text-[10px] font-medium tracking-[0.17em] text-[#b4500b] uppercase">
             Branding
           </p>
 
-          <h3 class="font-serif text-[25px] leading-[1.18] tracking-[-0.02em] text-[#f5f1eb] sm:text-[27px]">
-            Building a distinctive brand identity
+          <h3 class="font-serif text-[25px] leading-[1.18] tracking-[-0.02em] text-[#15171a] sm:text-[27px]">
+            Campaign visuals for a spices brand
           </h3>
 
-          <p class="mt-2 text-[13px] font-normal text-[#92989d]">
-            Client Name — Placeholder
+          <p class="mt-2 text-[13px] font-normal text-[#5f666d]">
+            Eksa
           </p>
 
-          <p class="mt-4 max-w-[560px] text-[14px] font-normal leading-[1.65] text-[#b3b7ba]">
-            A complete visual identity designed to create consistency across every customer touchpoint.
+          <p class="mt-4 max-w-[560px] text-[14px] font-normal leading-[1.65] text-[#474d54]">
+            Colourful, easy-to-remember visuals that put the product range up front.
           </p>
 
-          <button
-            type="button"
-            class="absolute right-0 top-0 flex h-11 w-11 items-center justify-center border border-[#3b3f42] text-[#e7e4df] transition-all duration-300 hover:border-[#f28a24] hover:bg-[#f28a24] hover:text-[#171a1c]"
-            aria-label="View project"
-          >
-            <span class="text-[17px]">↗</span>
-          </button>
+          
 
         </div>
       </article>
@@ -190,9 +172,9 @@
         data-category="social"
       >
 
-        <div class="relative aspect-[1.42/1] w-full overflow-hidden bg-[#222629]">
+        <div class="relative aspect-[1.42/1] w-full overflow-hidden bg-[#ececea]">
           <img
-            src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=1400&q=85"
+            src="./assets/work/project-3.webp"
             alt="Social media project"
             class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
           >
@@ -200,29 +182,23 @@
 
         <div class="relative mt-5 pr-16">
 
-          <p class="mb-3 text-[10px] font-medium tracking-[0.17em] text-[#f28a24] uppercase">
+          <p class="mb-3 text-[10px] font-medium tracking-[0.17em] text-[#b4500b] uppercase">
             Social Media
           </p>
 
-          <h3 class="font-serif text-[25px] leading-[1.18] tracking-[-0.02em] text-[#f5f1eb] sm:text-[27px]">
-            Social content that drives attention
+          <h3 class="font-serif text-[25px] leading-[1.18] tracking-[-0.02em] text-[#15171a] sm:text-[27px]">
+            Social media creatives for a cafe
           </h3>
 
-          <p class="mt-2 text-[13px] font-normal text-[#92989d]">
-            Client Name — Placeholder
+          <p class="mt-2 text-[13px] font-normal text-[#5f666d]">
+            Divyam Cafe
           </p>
 
-          <p class="mt-4 max-w-[560px] text-[14px] font-normal leading-[1.65] text-[#b3b7ba]">
-            Strategic content built around audience behaviour, consistency and meaningful engagement.
+          <p class="mt-4 max-w-[560px] text-[14px] font-normal leading-[1.65] text-[#474d54]">
+            Warm, humorous posts designed to make people stop, smile and share.
           </p>
 
-          <button
-            type="button"
-            class="absolute right-0 top-0 flex h-11 w-11 items-center justify-center border border-[#3b3f42] text-[#e7e4df] transition-all duration-300 hover:border-[#f28a24] hover:bg-[#f28a24] hover:text-[#171a1c]"
-            aria-label="View project"
-          >
-            <span class="text-[17px]">↗</span>
-          </button>
+          
 
         </div>
       </article>
@@ -234,9 +210,9 @@
         data-category="commercial"
       >
 
-        <div class="relative aspect-[1.42/1] w-full overflow-hidden bg-[#222629]">
+        <div class="relative aspect-[1.42/1] w-full overflow-hidden bg-[#ececea]">
           <img
-            src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1400&q=85"
+            src="./assets/work/project-4.webp"
             alt="Commercial advertising project"
             class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
           >
@@ -244,29 +220,23 @@
 
         <div class="relative mt-5 pr-16">
 
-          <p class="mb-3 text-[10px] font-medium tracking-[0.17em] text-[#f28a24] uppercase">
+          <p class="mb-3 text-[10px] font-medium tracking-[0.17em] text-[#b4500b] uppercase">
             Commercial Ads
           </p>
 
-          <h3 class="font-serif text-[25px] leading-[1.18] tracking-[-0.02em] text-[#f5f1eb] sm:text-[27px]">
-            Campaigns designed to convert
+          <h3 class="font-serif text-[25px] leading-[1.18] tracking-[-0.02em] text-[#15171a] sm:text-[27px]">
+            On-location ad film production
           </h3>
 
-          <p class="mt-2 text-[13px] font-normal text-[#92989d]">
-            Client Name — Placeholder
+          <p class="mt-2 text-[13px] font-normal text-[#5f666d]">
+            Commercial ad shoot
           </p>
 
-          <p class="mt-4 max-w-[560px] text-[14px] font-normal leading-[1.65] text-[#b3b7ba]">
-            Creative advertising campaigns combining strong visuals with clear commercial objectives.
+          <p class="mt-4 max-w-[560px] text-[14px] font-normal leading-[1.65] text-[#474d54]">
+            Our crew handling camera, lighting and direction at the client location.
           </p>
 
-          <button
-            type="button"
-            class="absolute right-0 top-0 flex h-11 w-11 items-center justify-center border border-[#3b3f42] text-[#e7e4df] transition-all duration-300 hover:border-[#f28a24] hover:bg-[#f28a24] hover:text-[#171a1c]"
-            aria-label="View project"
-          >
-            <span class="text-[17px]">↗</span>
-          </button>
+          
 
         </div>
       </article>
@@ -278,9 +248,9 @@
         data-category="video"
       >
 
-        <div class="relative aspect-[1.42/1] w-full overflow-hidden bg-[#222629]">
+        <div class="relative aspect-[1.42/1] w-full overflow-hidden bg-[#ececea]">
           <img
-            src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=1400&q=85"
+            src="./assets/work/project-5.webp"
             alt="Video production project"
             class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
           >
@@ -288,29 +258,23 @@
 
         <div class="relative mt-5 pr-16">
 
-          <p class="mb-3 text-[10px] font-medium tracking-[0.17em] text-[#f28a24] uppercase">
+          <p class="mb-3 text-[10px] font-medium tracking-[0.17em] text-[#b4500b] uppercase">
             Video Production
           </p>
 
-          <h3 class="font-serif text-[25px] leading-[1.18] tracking-[-0.02em] text-[#f5f1eb] sm:text-[27px]">
-            Visual stories with a purpose
+          <h3 class="font-serif text-[25px] leading-[1.18] tracking-[-0.02em] text-[#15171a] sm:text-[27px]">
+            Product shoot for ready spice mixes
           </h3>
 
-          <p class="mt-2 text-[13px] font-normal text-[#92989d]">
-            Client Name — Placeholder
+          <p class="mt-2 text-[13px] font-normal text-[#5f666d]">
+            Eksa
           </p>
 
-          <p class="mt-4 max-w-[560px] text-[14px] font-normal leading-[1.65] text-[#b3b7ba]">
-            Film and video content created to capture attention and communicate the story behind the brand.
+          <p class="mt-4 max-w-[560px] text-[14px] font-normal leading-[1.65] text-[#474d54]">
+            Studio lighting and camera work that keeps the packs sharp and appetising.
           </p>
 
-          <button
-            type="button"
-            class="absolute right-0 top-0 flex h-11 w-11 items-center justify-center border border-[#3b3f42] text-[#e7e4df] transition-all duration-300 hover:border-[#f28a24] hover:bg-[#f28a24] hover:text-[#171a1c]"
-            aria-label="View project"
-          >
-            <span class="text-[17px]">↗</span>
-          </button>
+          
 
         </div>
       </article>
@@ -322,9 +286,9 @@
         data-category="campaign"
       >
 
-        <div class="relative aspect-[1.42/1] w-full overflow-hidden bg-[#222629]">
+        <div class="relative aspect-[1.42/1] w-full overflow-hidden bg-[#ececea]">
           <img
-            src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1400&q=85"
+            src="./assets/work/project-6.webp"
             alt="Digital campaign project"
             class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
           >
@@ -332,29 +296,23 @@
 
         <div class="relative mt-5 pr-16">
 
-          <p class="mb-3 text-[10px] font-medium tracking-[0.17em] text-[#f28a24] uppercase">
+          <p class="mb-3 text-[10px] font-medium tracking-[0.17em] text-[#b4500b] uppercase">
             Digital Campaigns
           </p>
 
-          <h3 class="font-serif text-[25px] leading-[1.18] tracking-[-0.02em] text-[#f5f1eb] sm:text-[27px]">
-            Digital campaigns built for growth
+          <h3 class="font-serif text-[25px] leading-[1.18] tracking-[-0.02em] text-[#15171a] sm:text-[27px]">
+            Ad creatives for home care products
           </h3>
 
-          <p class="mt-2 text-[13px] font-normal text-[#92989d]">
-            Client Name — Placeholder
+          <p class="mt-2 text-[13px] font-normal text-[#5f666d]">
+            Samala
           </p>
 
-          <p class="mt-4 max-w-[560px] text-[14px] font-normal leading-[1.65] text-[#b3b7ba]">
-            Data-led digital campaigns created to reach the right audience and generate measurable results.
+          <p class="mt-4 max-w-[560px] text-[14px] font-normal leading-[1.65] text-[#474d54]">
+            Clear product messages designed for social media and digital ads.
           </p>
 
-          <button
-            type="button"
-            class="absolute right-0 top-0 flex h-11 w-11 items-center justify-center border border-[#3b3f42] text-[#e7e4df] transition-all duration-300 hover:border-[#f28a24] hover:bg-[#f28a24] hover:text-[#171a1c]"
-            aria-label="View project"
-          >
-            <span class="text-[17px]">↗</span>
-          </button>
+          
 
         </div>
       </article>
@@ -378,13 +336,13 @@
 
         /* Remove active state from all tabs */
         tabs.forEach(function (item) {
-          item.classList.remove("text-[#f28a24]");
-          item.classList.add("text-[#8f969c]");
+          item.classList.remove("text-[#b4500b]");
+          item.classList.add("text-[#5f666d]");
         });
 
         /* Add active state to clicked tab */
-        this.classList.remove("text-[#8f969c]");
-        this.classList.add("text-[#f28a24]");
+        this.classList.remove("text-[#5f666d]");
+        this.classList.add("text-[#b4500b]");
 
         /* Filter projects */
         projects.forEach(function (project) {
@@ -408,4 +366,3 @@
 
   });
 </script>
-```

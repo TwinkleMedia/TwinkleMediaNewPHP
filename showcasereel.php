@@ -1,6 +1,5 @@
-<script src="https://cdn.tailwindcss.com"></script>
 
-<section class="w-full overflow-hidden bg-[#171a1c] py-14 sm:py-16 lg:py-20">
+<section id="showreel" class="w-full overflow-hidden bg-[#f7f7f4] py-14 sm:py-16 lg:py-20">
 
   <div class="mx-auto w-full max-w-[1320px] px-5 sm:px-8 lg:px-10">
 
@@ -12,18 +11,18 @@
 
       <div>
 
-        <p class="mb-6 text-[10px] font-medium uppercase tracking-[0.22em] text-[#f28a24]">
+        <p class="mb-6 text-[10px] font-medium uppercase tracking-[0.22em] text-[#b4500b]">
           Showreel
         </p>
 
-        <h2 class="font-serif text-[38px] leading-[1.05] tracking-[-0.035em] text-[#f5f1eb] sm:text-[48px] lg:text-[58px]">
+        <h2 class="font-serif text-[38px] leading-[1.05] tracking-[-0.035em] text-[#15171a] sm:text-[48px] lg:text-[58px]">
           Our Showcase Reels
         </h2>
 
       </div>
 
 
-      <p class="max-w-[350px] text-[13px] font-normal leading-[1.6] text-[#92989d] lg:mb-1">
+      <p class="max-w-[350px] text-[13px] font-normal leading-[1.6] text-[#5f666d] lg:mb-1">
         Commercial, brand, social, product, event and concept work
         <span class="hidden sm:inline">—</span>
         cut for the platform it lives on.
@@ -59,10 +58,10 @@
             autoplay
             muted
             loop
-            preload="auto"
+            preload="metadata"
           >
             <source
-              src="./reel/Behind The Scenes Before The Brand Launch... 👀Big ideas. Creative planning. Endless detailing. .mp4"
+              src="./reel/reel-1.mp4"
               type="video/mp4"
             >
           </video>
@@ -178,11 +177,11 @@
             autoplay
             muted
             loop
-            preload="auto"
+            preload="metadata"
           >
 
             <source
-              src="./reel/✨ Oily skin ka perfect solution aa gaya!Har din excess oil, sticky feel aur dull skin se paresha.mp4"
+              src="./reel/reel-2.mp4"
               type="video/mp4"
             >
 
@@ -285,11 +284,11 @@
             autoplay
             muted
             loop
-            preload="auto"
+            preload="metadata"
           >
 
             <source
-              src="./reel/Think Every Hyaluronic Acid Serum is the Same Think Again. - The Aquist Hydro Vault 8D SerumNot .mp4"
+              src="./reel/reel-3.mp4"
               type="video/mp4"
             >
 
@@ -392,11 +391,11 @@
             autoplay
             muted
             loop
-            preload="auto"
+            preload="metadata"
           >
 
             <source
-              src="./reel/Every powerful ad starts long before the final cut.From creative planning and production setups .mp4"
+              src="./reel/reel-4.mp4"
               type="video/mp4"
             >
 
@@ -499,11 +498,11 @@
             autoplay
             muted
             loop
-            preload="auto"
+            preload="metadata"
           >
 
             <source
-              src="./reel/Behind the Scenes of SHAURYA 2026 🇮🇳 - Honoring Our Heroes Through Music & UnityA glimpse behi.mp4"
+              src="./reel/reel-5.mp4"
               type="video/mp4"
             >
 
@@ -602,7 +601,7 @@
         <button
           id="reelPrev"
           type="button"
-          class="flex h-10 w-10 items-center justify-center border border-[#3a3e41] text-[#e6e2dc] transition-all duration-300 hover:border-[#f28a24] hover:bg-[#f28a24] hover:text-[#171a1c]"
+          class="flex h-10 w-10 items-center justify-center border border-[#c9ccd0] text-[#15171a] transition-all duration-300 hover:border-[#f28a24] hover:bg-[#f28a24] hover:text-[#171a1c]"
           aria-label="Previous reels"
         >
 
@@ -623,7 +622,7 @@
         <button
           id="reelNext"
           type="button"
-          class="flex h-10 w-10 items-center justify-center border border-[#3a3e41] text-[#e6e2dc] transition-all duration-300 hover:border-[#f28a24] hover:bg-[#f28a24] hover:text-[#171a1c]"
+          class="flex h-10 w-10 items-center justify-center border border-[#c9ccd0] text-[#15171a] transition-all duration-300 hover:border-[#f28a24] hover:bg-[#f28a24] hover:text-[#171a1c]"
           aria-label="Next reels"
         >
 

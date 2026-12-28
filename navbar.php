@@ -1,12 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>Twinkle Media Hub - Header</title>
-
-  <!-- Tailwind CSS -->
+<!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
 
   <!-- Fonts -->
@@ -17,16 +9,24 @@
     href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500&display=swap"
     rel="stylesheet"
   />
-</head>
 
-<body class="m-0 bg-[#0b0c0e]">
+  <!-- Google Analytics / Ads -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-W6DB7HYMW0"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-W6DB7HYMW0");
+    gtag("config", "AW-16995466228");
+  </script>
+
 
   <!-- =====================================================
        HEADER
   ====================================================== -->
 
   <header
-    class="absolute top-0 left-0 z-[9999] w-full border-t border-white/10 bg-transparent"
+    class="absolute top-0 left-0 z-[9999] w-full border-b border-[#e2e2dd] bg-white"
   >
 
     <div
@@ -42,7 +42,7 @@
         class="flex shrink-0 items-center"
       >
         <img
-          src="./assets/newlogo.webp"
+          src="./assets/logo-blue.webp"
           alt="Twinkle Media Hub"
           class="block h-[55px] w-auto object-contain"
         />
@@ -59,42 +59,42 @@
 
         <a
           href="./index.php"
-          class="font-['Montserrat'] text-[14px] font-medium text-white/75 no-underline transition-colors duration-300 hover:text-white"
+          class="font-['Montserrat'] text-[14px] font-medium text-[#474d54] no-underline transition-colors duration-300 hover:text-[#15171a]"
         >
           Home
         </a>
 
         <a
           href="./aboutuspage.php"
-          class="font-['Montserrat'] text-[14px] font-medium text-white/75 no-underline transition-colors duration-300 hover:text-white"
+          class="font-['Montserrat'] text-[14px] font-medium text-[#474d54] no-underline transition-colors duration-300 hover:text-[#15171a]"
         >
           About
         </a>
 
         <a
           href="./serviecpage.php"
-          class="font-['Montserrat'] text-[14px] font-medium text-white/75 no-underline transition-colors duration-300 hover:text-white"
+          class="font-['Montserrat'] text-[14px] font-medium text-[#474d54] no-underline transition-colors duration-300 hover:text-[#15171a]"
         >
           Services
         </a>
 
         <a
-          href="#"
-          class="font-['Montserrat'] text-[14px] font-medium text-white/75 no-underline transition-colors duration-300 hover:text-white"
+          href="./team.php"
+          class="font-['Montserrat'] text-[14px] font-medium text-[#474d54] no-underline transition-colors duration-300 hover:text-[#15171a]"
         >
           Team
         </a>
 
         <a
           href="./careerpage.php"
-          class="font-['Montserrat'] text-[14px] font-medium text-white/75 no-underline transition-colors duration-300 hover:text-white"
+          class="font-['Montserrat'] text-[14px] font-medium text-[#474d54] no-underline transition-colors duration-300 hover:text-[#15171a]"
         >
           Career
         </a>
 
         <a
           href="./contactus.php"
-          class="font-['Montserrat'] text-[14px] font-medium text-white/75 no-underline transition-colors duration-300 hover:text-white"
+          class="font-['Montserrat'] text-[14px] font-medium text-[#474d54] no-underline transition-colors duration-300 hover:text-[#15171a]"
         >
           Contact
         </a>
@@ -108,7 +108,7 @@
 
       <a
         href="./assets/TMH_Company.pdf"
-        class="hidden h-[40px] min-w-[246px] items-center justify-center border border-[#ed963c] px-[22px] font-['Montserrat'] text-[11px] font-semibold uppercase tracking-[1.5px] text-[#ed963c] no-underline transition-all duration-300 hover:bg-[#ed963c] hover:text-[#0b0c0e] lg:flex"
+        class="hidden h-[40px] min-w-[246px] items-center justify-center border border-[#ed963c] px-[22px] font-['Montserrat'] text-[11px] font-semibold uppercase tracking-[1.5px] text-[#b4500b] no-underline transition-all duration-300 hover:bg-[#ed963c] hover:text-[#0b0c0e] lg:flex"
       >
          Download Brochure
       </a>
@@ -123,7 +123,7 @@
         type="button"
         aria-label="Open menu"
         aria-expanded="false"
-        class="flex h-[46px] w-[46px] items-center justify-center border-2 border-[#f09a3d] bg-transparent p-0 text-white lg:hidden"
+        class="flex h-[46px] w-[46px] items-center justify-center border-2 border-[#f09a3d] bg-transparent p-0 text-[#15171a] lg:hidden"
       >
 
         <!-- Hamburger -->
@@ -153,7 +153,7 @@
 
     <div
       id="tmh-mobile-menu"
-      class="absolute left-0 top-[74px] hidden min-h-[calc(100vh-74px)] w-full overflow-y-auto border-t border-white/10 bg-[#0b0c0e] px-[25px] pb-[35px] pt-[30px] lg:top-[88px] lg:hidden"
+      class="absolute left-0 top-[74px] hidden min-h-[calc(100vh-74px)] w-full overflow-y-auto border-t border-[#e2e2dd] bg-[#ffffff] px-[25px] pb-[35px] pt-[30px] lg:top-[88px] lg:hidden"
     >
 
       <div class="mx-auto w-full max-w-[700px]">
@@ -165,50 +165,50 @@
         <nav class="flex flex-col">
 
           <a
-            href="#"
-            class="flex min-h-[77px] items-center border-b border-white/10 font-['Playfair_Display'] text-[30px] font-normal text-white no-underline transition-colors duration-300 hover:text-[#ed963c]"
+            href="./index.php"
+            class="flex min-h-[77px] items-center border-b border-[#e2e2dd] font-['Playfair_Display'] text-[30px] font-normal text-[#15171a] no-underline transition-colors duration-300 hover:text-[#b4500b]"
           >
             Home
           </a>
 
           <a
-            href="#"
-            class="flex min-h-[77px] items-center border-b border-white/10 font-['Playfair_Display'] text-[30px] font-normal text-white no-underline transition-colors duration-300 hover:text-[#ed963c]"
+            href="./aboutuspage.php"
+            class="flex min-h-[77px] items-center border-b border-[#e2e2dd] font-['Playfair_Display'] text-[30px] font-normal text-[#15171a] no-underline transition-colors duration-300 hover:text-[#b4500b]"
           >
             About
           </a>
 
           <a
-            href="#"
-            class="flex min-h-[77px] items-center border-b border-white/10 font-['Playfair_Display'] text-[30px] font-normal text-white no-underline transition-colors duration-300 hover:text-[#ed963c]"
+            href="./serviecpage.php"
+            class="flex min-h-[77px] items-center border-b border-[#e2e2dd] font-['Playfair_Display'] text-[30px] font-normal text-[#15171a] no-underline transition-colors duration-300 hover:text-[#b4500b]"
           >
             Services
           </a>
 
           <a
-            href="#"
-            class="flex min-h-[77px] items-center border-b border-white/10 font-['Playfair_Display'] text-[30px] font-normal text-white no-underline transition-colors duration-300 hover:text-[#ed963c]"
+            href="./index.php#work"
+            class="flex min-h-[77px] items-center border-b border-[#e2e2dd] font-['Playfair_Display'] text-[30px] font-normal text-[#15171a] no-underline transition-colors duration-300 hover:text-[#b4500b]"
           >
             Work
           </a>
 
           <a
-            href="#"
-            class="flex min-h-[77px] items-center border-b border-white/10 font-['Playfair_Display'] text-[30px] font-normal text-white no-underline transition-colors duration-300 hover:text-[#ed963c]"
+            href="./team.php"
+            class="flex min-h-[77px] items-center border-b border-[#e2e2dd] font-['Playfair_Display'] text-[30px] font-normal text-[#15171a] no-underline transition-colors duration-300 hover:text-[#b4500b]"
           >
-            Media
+            Team
           </a>
 
           <a
-            href="#"
-            class="flex min-h-[77px] items-center border-b border-white/10 font-['Playfair_Display'] text-[30px] font-normal text-white no-underline transition-colors duration-300 hover:text-[#ed963c]"
+            href="./careerpage.php"
+            class="flex min-h-[77px] items-center border-b border-[#e2e2dd] font-['Playfair_Display'] text-[30px] font-normal text-[#15171a] no-underline transition-colors duration-300 hover:text-[#b4500b]"
           >
-            Reviews
+            Career
           </a>
 
           <a
-            href="#"
-            class="flex min-h-[77px] items-center border-b border-white/10 font-['Playfair_Display'] text-[30px] font-normal text-white no-underline transition-colors duration-300 hover:text-[#ed963c]"
+            href="./contactus.php"
+            class="flex min-h-[77px] items-center border-b border-[#e2e2dd] font-['Playfair_Display'] text-[30px] font-normal text-[#15171a] no-underline transition-colors duration-300 hover:text-[#b4500b]"
           >
             Contact
           </a>
@@ -221,7 +221,7 @@
         ================================================== -->
 
         <a
-          href="#"
+          href="./contactus.php"
           class="mt-[40px] flex min-h-[68px] w-full items-center justify-center bg-[#ed963c] px-5 py-[15px] text-center font-['Montserrat'] text-[11px] font-semibold uppercase leading-[1.5] tracking-[1.5px] text-[#0b0c0e] no-underline"
         >
           Talk to Our Marketing Expert
@@ -233,7 +233,7 @@
         ================================================== -->
 
         <div
-          class="mt-[30px] font-['Montserrat'] text-[14px] font-normal leading-[1.7] text-[#8ea5c4]"
+          class="mt-[30px] font-['Montserrat'] text-[14px] font-normal leading-[1.7] text-[#4a5a70]"
         >
           Affordable Digital Marketing &amp; Media
           Agency in Navi Mumbai
@@ -244,6 +244,11 @@
     </div>
 
   </header>
+
+  <?php if (basename($_SERVER["SCRIPT_NAME"]) !== "index.php"): ?>
+  <!-- Keeps page headings clear of the header -->
+  <div class="h-[64px] bg-white"></div>
+  <?php endif; ?>
 
 
   <!-- =====================================================
@@ -357,5 +362,5 @@
 
   </script>
 
-</body>
+
 </html>

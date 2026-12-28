@@ -3,8 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us – Twinkle Media Hub | Digital Marketing Agency in Mumbai</title>
-    <meta name="description" content="Get in touch with Twinkle Media Hub Pvt. Ltd. Reach us by phone, email, or visit our office in Mumbai. We're ready to help grow your brand.">
+    <title>Contact Twinkle Media Hub | Digital Marketing Agency in Navi Mumbai</title>
+  <meta name="description" content="Call +91 89761 71333 or send us a message. Twinkle Media Hub, Gauri Complex, Sector 11, CBD Belapur, Navi Mumbai 400614.">
+  <link rel="canonical" href="https://www.twinklemediahub.com/contactus.php">
+  <link rel="icon" type="image/png" href="./assets/favicon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact Twinkle Media Hub | Digital Marketing Agency in Navi Mumbai">
+  <meta property="og:description" content="Call +91 89761 71333 or send us a message. Twinkle Media Hub, Gauri Complex, Sector 11, CBD Belapur, Navi Mumbai 400614.">
+  <meta property="og:url" content="https://www.twinklemediahub.com/contactus.php">
+  <meta property="og:image" content="https://www.twinklemediahub.com/assets/og-image.jpg">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/3.4.3/tailwind.min.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,21 +24,21 @@
      CONTACT HERO SECTION
      Container matches navbar: max-w-[1240px] px-6
 ========================================================= -->
-<section class="w-full overflow-hidden bg-[#0a0a0f] text-[#f5f1eb]">
+<section class="w-full overflow-hidden bg-[#ffffff] text-[#15171a]">
 
   <div class="mx-auto max-w-[1240px] px-6 pt-[120px] pb-16 sm:pt-[140px] sm:pb-20 lg:pt-[160px] lg:pb-24">
 
     <div class="max-w-[780px]">
 
-      <p class="mb-4 text-[9px] font-medium uppercase tracking-[0.22em] text-[#f28a24] sm:text-[10px]">
+      <p class="mb-4 text-[9px] font-medium uppercase tracking-[0.22em] text-[#b4500b] sm:text-[10px]">
         Contact Us
       </p>
 
-      <h1 class="font-['Playfair_Display',serif] text-[28px] font-normal leading-[1.15] tracking-[-0.02em] text-[#f5f1eb] sm:text-[34px] md:text-[42px] lg:text-[48px] xl:text-[52px]">
+      <h1 class="font-['Playfair_Display',serif] text-[28px] font-normal leading-[1.15] tracking-[-0.02em] text-[#15171a] sm:text-[34px] md:text-[42px] lg:text-[48px] xl:text-[52px]">
         Let's Talk About Growing Your Brand
       </h1>
 
-      <p class="mt-5 max-w-[600px] text-[12px] leading-[1.75] text-[#aeb3b7] sm:text-[13px] md:text-[14px]">
+      <p class="mt-5 max-w-[600px] text-[12px] leading-[1.75] text-[#474d54] sm:text-[13px] md:text-[14px]">
         Have a project in mind or just want to say hello? Reach out to our
         team — we typically respond within one business day.
       </p>
@@ -47,7 +54,7 @@
      CONTACT INFO + FORM SECTION
      Container matches navbar: max-w-[1240px] px-6
 ========================================================= -->
-<section id="contact" class="w-full bg-[#171a1d] text-[#f5f1eb]">
+<section id="contact" class="w-full bg-[#f7f7f4] text-[#15171a]">
 
   <div class="mx-auto max-w-[1240px] px-6 py-16 sm:py-20 lg:py-24">
 
@@ -56,14 +63,14 @@
       <!-- LEFT: CONTACT INFO -->
       <div>
 
-        <p class="mb-4 text-[9px] font-medium uppercase tracking-[0.22em] text-[#f28a24] sm:text-[10px]">
+        <p class="mb-4 text-[9px] font-medium uppercase tracking-[0.22em] text-[#b4500b] sm:text-[10px]">
           Get In Touch
         </p>
-        <h2 class="font-['Playfair_Display',serif] text-3xl sm:text-4xl md:text-5xl leading-tight text-[#f5f1eb]">
+        <h2 class="font-['Playfair_Display',serif] text-3xl sm:text-4xl md:text-5xl leading-tight text-[#15171a]">
           Contact Information
         </h2>
 
-        <p class="mt-5 max-w-[380px] font-['Montserrat'] text-[13px] leading-[1.75] text-[#aeb3b7] md:text-[14px]">
+        <p class="mt-5 max-w-[380px] font-['Montserrat'] text-[13px] leading-[1.75] text-[#474d54] md:text-[14px]">
           Reach out directly, or fill in the form and our team will get
           back to you shortly.
         </p>
@@ -72,44 +79,45 @@
         <div class="mt-10 space-y-5">
 
           <!-- Phone -->
-          <a href="tel:+919999999999" class="group flex items-start gap-4 rounded-2xl border border-[#2a2d30] bg-[#111318] px-5 py-5 no-underline transition duration-300 hover:border-[#f28a24]/60">
-            <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#f28a24]/10 text-[#f28a24] transition group-hover:bg-[#f28a24] group-hover:text-[#0a0a0f]">
+          <a href="tel:+918976171333" class="group flex items-start gap-4 rounded-2xl border border-[#e2e2dd] bg-[#ffffff] px-5 py-5 no-underline transition duration-300 hover:border-[#f28a24]/60">
+            <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#f28a24]/10 text-[#b4500b] transition group-hover:bg-[#f28a24] group-hover:text-[#0a0a0f]">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="w-5 h-5">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"></path>
               </svg>
             </div>
             <div>
-              <p class="font-['Montserrat'] text-[11px] font-semibold uppercase tracking-[1px] text-[#aeb3b7]">Call Us</p>
-              <p class="mt-1 font-['Montserrat'] text-[14px] text-[#f5f1eb]">+91 99999 99999</p>
+              <p class="font-['Montserrat'] text-[11px] font-semibold uppercase tracking-[1px] text-[#474d54]">Call Us</p>
+              <p class="mt-1 font-['Montserrat'] text-[14px] text-[#15171a]">+91 89761 71333</p>
             </div>
           </a>
 
           <!-- Email -->
-          <a href="mailto:hello@twinklemediahub.com" class="group flex items-start gap-4 rounded-2xl border border-[#2a2d30] bg-[#111318] px-5 py-5 no-underline transition duration-300 hover:border-[#f28a24]/60">
-            <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#f28a24]/10 text-[#f28a24] transition group-hover:bg-[#f28a24] group-hover:text-[#0a0a0f]">
+          <a href="mailto:info@twinklemediahub.com" class="group flex items-start gap-4 rounded-2xl border border-[#e2e2dd] bg-[#ffffff] px-5 py-5 no-underline transition duration-300 hover:border-[#f28a24]/60">
+            <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#f28a24]/10 text-[#b4500b] transition group-hover:bg-[#f28a24] group-hover:text-[#0a0a0f]">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="w-5 h-5">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"></path>
               </svg>
             </div>
             <div>
-              <p class="font-['Montserrat'] text-[11px] font-semibold uppercase tracking-[1px] text-[#aeb3b7]">Email Us</p>
-              <p class="mt-1 font-['Montserrat'] text-[14px] text-[#f5f1eb]">hello@twinklemediahub.com</p>
+              <p class="font-['Montserrat'] text-[11px] font-semibold uppercase tracking-[1px] text-[#474d54]">Email Us</p>
+              <p class="mt-1 font-['Montserrat'] text-[14px] text-[#15171a]">info@twinklemediahub.com</p>
             </div>
           </a>
 
           <!-- Address -->
-          <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="group flex items-start gap-4 rounded-2xl border border-[#2a2d30] bg-[#111318] px-5 py-5 no-underline transition duration-300 hover:border-[#f28a24]/60">
-            <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#f28a24]/10 text-[#f28a24] transition group-hover:bg-[#f28a24] group-hover:text-[#0a0a0f]">
+          <a href="https://maps.app.goo.gl/kHWmyseePxrqb44W9" target="_blank" rel="noopener noreferrer" class="group flex items-start gap-4 rounded-2xl border border-[#e2e2dd] bg-[#ffffff] px-5 py-5 no-underline transition duration-300 hover:border-[#f28a24]/60">
+            <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#f28a24]/10 text-[#b4500b] transition group-hover:bg-[#f28a24] group-hover:text-[#0a0a0f]">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="w-5 h-5">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"></path>
                 <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"></path>
               </svg>
             </div>
             <div>
-              <p class="font-['Montserrat'] text-[11px] font-semibold uppercase tracking-[1px] text-[#aeb3b7]">Visit Us</p>
-              <p class="mt-1 font-['Montserrat'] text-[14px] leading-[1.6] text-[#f5f1eb]">
-                Office No. 000, Business Hub,<br>
-                Navi Mumbai, Maharashtra 400000
+              <p class="font-['Montserrat'] text-[11px] font-semibold uppercase tracking-[1px] text-[#474d54]">Visit Us</p>
+              <p class="mt-1 font-['Montserrat'] text-[14px] leading-[1.6] text-[#15171a]">
+                Office No. 24, Plot 19, Gauri Complex,<br>
+                Sector 11, CBD Belapur,<br>
+                Navi Mumbai, Maharashtra 400614
               </p>
             </div>
           </a>
@@ -118,13 +126,13 @@
 
         <!-- SOCIAL ICONS -->
         <div class="mt-10">
-          <p class="mb-4 font-['Montserrat'] text-[11px] font-semibold uppercase tracking-[1px] text-[#aeb3b7]">
+          <p class="mb-4 font-['Montserrat'] text-[11px] font-semibold uppercase tracking-[1px] text-[#474d54]">
             Follow Us
           </p>
           <div class="flex items-center gap-3">
 
             <!-- Instagram -->
-            <a href="#" aria-label="Instagram" class="flex h-10 w-10 items-center justify-center rounded-full border border-[#2a2d30] bg-[#111318] text-[#aeb3b7] transition duration-300 hover:border-[#f28a24] hover:bg-[#f28a24] hover:text-[#0a0a0f]">
+            <a href="https://www.instagram.com/twinklemediahub" target="_blank" rel="noopener" aria-label="Instagram" class="flex h-10 w-10 items-center justify-center rounded-full border border-[#e2e2dd] bg-[#ffffff] text-[#474d54] transition duration-300 hover:border-[#f28a24] hover:bg-[#f28a24] hover:text-[#0a0a0f]">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="w-4.5 h-4.5">
                 <rect x="3" y="3" width="18" height="18" rx="5" stroke-linecap="round" stroke-linejoin="round"></rect>
                 <circle cx="12" cy="12" r="4" stroke-linecap="round" stroke-linejoin="round"></circle>
@@ -133,14 +141,14 @@
             </a>
 
             <!-- Facebook -->
-            <a href="#" aria-label="Facebook" class="flex h-10 w-10 items-center justify-center rounded-full border border-[#2a2d30] bg-[#111318] text-[#aeb3b7] transition duration-300 hover:border-[#f28a24] hover:bg-[#f28a24] hover:text-[#0a0a0f]">
+            <a href="https://www.facebook.com/profile.php?id=61554146648877" target="_blank" rel="noopener" aria-label="Facebook" class="flex h-10 w-10 items-center justify-center rounded-full border border-[#e2e2dd] bg-[#ffffff] text-[#474d54] transition duration-300 hover:border-[#f28a24] hover:bg-[#f28a24] hover:text-[#0a0a0f]">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="w-4.5 h-4.5">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M14 9h3V6h-3c-1.657 0-3 1.343-3 3v2H8v3h3v7h3v-7h3l1-3h-4v-2c0-.552.448-1 1-1z"></path>
               </svg>
             </a>
 
             <!-- LinkedIn -->
-            <a href="#" aria-label="LinkedIn" class="flex h-10 w-10 items-center justify-center rounded-full border border-[#2a2d30] bg-[#111318] text-[#aeb3b7] transition duration-300 hover:border-[#f28a24] hover:bg-[#f28a24] hover:text-[#0a0a0f]">
+            <a href="https://www.linkedin.com/company/twinkle-media-hub-pvt-ltd" target="_blank" rel="noopener" aria-label="LinkedIn" class="flex h-10 w-10 items-center justify-center rounded-full border border-[#e2e2dd] bg-[#ffffff] text-[#474d54] transition duration-300 hover:border-[#f28a24] hover:bg-[#f28a24] hover:text-[#0a0a0f]">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="w-4.5 h-4.5">
                 <rect x="3" y="3" width="18" height="18" rx="3" stroke-linecap="round" stroke-linejoin="round"></rect>
                 <path stroke-linecap="round" stroke-linejoin="round" d="M7 10.5v6M7 7.5v.01M12 16.5v-3.75a2.25 2.25 0 014.5 0v3.75M12 16.5v-6"></path>
@@ -148,7 +156,7 @@
             </a>
 
             <!-- WhatsApp -->
-            <a href="#" aria-label="WhatsApp" class="flex h-10 w-10 items-center justify-center rounded-full border border-[#2a2d30] bg-[#111318] text-[#aeb3b7] transition duration-300 hover:border-[#f28a24] hover:bg-[#f28a24] hover:text-[#0a0a0f]">
+            <a href="https://wa.me/918655793063" target="_blank" rel="noopener" aria-label="WhatsApp" class="flex h-10 w-10 items-center justify-center rounded-full border border-[#e2e2dd] bg-[#ffffff] text-[#474d54] transition duration-300 hover:border-[#f28a24] hover:bg-[#f28a24] hover:text-[#0a0a0f]">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="w-4.5 h-4.5">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 10.5c0 3.728 3.022 6.75 6.75 6.75.65 0 1.279-.092 1.874-.264l2.876.87-.87-2.63A6.717 6.717 0 0019.5 10.5c0-3.728-3.022-6.75-6.75-6.75S6 6.772 6 10.5"></path>
                 <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9 9 0 100-18 9 9 0 000 18z"></path>
@@ -156,7 +164,7 @@
             </a>
 
             <!-- YouTube -->
-            <a href="#" aria-label="YouTube" class="flex h-10 w-10 items-center justify-center rounded-full border border-[#2a2d30] bg-[#111318] text-[#aeb3b7] transition duration-300 hover:border-[#f28a24] hover:bg-[#f28a24] hover:text-[#0a0a0f]">
+            <a href="https://www.youtube.com/@twinklemedia195" target="_blank" rel="noopener" aria-label="YouTube" class="flex h-10 w-10 items-center justify-center rounded-full border border-[#e2e2dd] bg-[#ffffff] text-[#474d54] transition duration-300 hover:border-[#f28a24] hover:bg-[#f28a24] hover:text-[#0a0a0f]">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="w-4.5 h-4.5">
                 <rect x="2.5" y="6" width="19" height="12" rx="3" stroke-linecap="round" stroke-linejoin="round"></rect>
                 <path d="M10.5 9.5l4 2.5-4 2.5v-5z" fill="currentColor" stroke="none"></path>
@@ -169,12 +177,12 @@
       </div>
 
       <!-- RIGHT: CONTACT FORM -->
-      <div class="rounded-2xl border border-[#2a2d30] bg-[#111318] p-6 sm:p-8 md:p-10">
+      <div class="rounded-2xl border border-[#e2e2dd] bg-[#ffffff] p-6 sm:p-8 md:p-10">
 
-        <h3 class="font-['Playfair_Display'] text-[22px] sm:text-[24px] text-[#f5f3ef]">
+        <h3 class="font-['Playfair_Display'] text-[22px] sm:text-[24px] text-[#15171a]">
           Send Us a Message
         </h3>
-        <p class="mt-2 font-['Montserrat'] text-[12px] text-[#aeb3b7]">
+        <p class="mt-2 font-['Montserrat'] text-[12px] text-[#474d54]">
           Fill out the form below and we'll get back to you shortly.
         </p>
 
@@ -185,10 +193,13 @@
           class="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2"
         >
 
+          <!-- Spam trap: hidden from people -->
+          <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hidden">
+
           <!-- Full Name -->
           <div class="sm:col-span-1">
-            <label for="contactName" class="mb-2 block font-['Montserrat'] text-[11px] font-semibold uppercase tracking-[1px] text-[#aeb3b7]">
-              Full Name <span class="text-[#f28a24]">*</span>
+            <label for="contactName" class="mb-2 block font-['Montserrat'] text-[11px] font-semibold uppercase tracking-[1px] text-[#474d54]">
+              Full Name <span class="text-[#b4500b]">*</span>
             </label>
             <input
               type="text"
@@ -196,14 +207,14 @@
               name="contactName"
               required
               placeholder="Your full name"
-              class="w-full rounded-lg border border-[#2a2d30] bg-[#0a0a0f] px-4 py-3 font-['Montserrat'] text-[13px] text-[#f5f1eb] placeholder:text-[#5a5f66] outline-none transition focus:border-[#f28a24]"
+              class="w-full rounded-lg border border-[#e2e2dd] bg-[#ffffff] px-4 py-3 font-['Montserrat'] text-[13px] text-[#15171a] placeholder:text-[#767c83] outline-none transition focus:border-[#f28a24]"
             >
           </div>
 
           <!-- Phone -->
           <div class="sm:col-span-1">
-            <label for="contactPhone" class="mb-2 block font-['Montserrat'] text-[11px] font-semibold uppercase tracking-[1px] text-[#aeb3b7]">
-              Phone Number <span class="text-[#f28a24]">*</span>
+            <label for="contactPhone" class="mb-2 block font-['Montserrat'] text-[11px] font-semibold uppercase tracking-[1px] text-[#474d54]">
+              Phone Number <span class="text-[#b4500b]">*</span>
             </label>
             <input
               type="tel"
@@ -211,14 +222,14 @@
               name="contactPhone"
               required
               placeholder="+91 00000 00000"
-              class="w-full rounded-lg border border-[#2a2d30] bg-[#0a0a0f] px-4 py-3 font-['Montserrat'] text-[13px] text-[#f5f1eb] placeholder:text-[#5a5f66] outline-none transition focus:border-[#f28a24]"
+              class="w-full rounded-lg border border-[#e2e2dd] bg-[#ffffff] px-4 py-3 font-['Montserrat'] text-[13px] text-[#15171a] placeholder:text-[#767c83] outline-none transition focus:border-[#f28a24]"
             >
           </div>
 
           <!-- Email -->
           <div class="sm:col-span-2">
-            <label for="contactEmail" class="mb-2 block font-['Montserrat'] text-[11px] font-semibold uppercase tracking-[1px] text-[#aeb3b7]">
-              Email Address <span class="text-[#f28a24]">*</span>
+            <label for="contactEmail" class="mb-2 block font-['Montserrat'] text-[11px] font-semibold uppercase tracking-[1px] text-[#474d54]">
+              Email Address <span class="text-[#b4500b]">*</span>
             </label>
             <input
               type="email"
@@ -226,19 +237,19 @@
               name="contactEmail"
               required
               placeholder="you@example.com"
-              class="w-full rounded-lg border border-[#2a2d30] bg-[#0a0a0f] px-4 py-3 font-['Montserrat'] text-[13px] text-[#f5f1eb] placeholder:text-[#5a5f66] outline-none transition focus:border-[#f28a24]"
+              class="w-full rounded-lg border border-[#e2e2dd] bg-[#ffffff] px-4 py-3 font-['Montserrat'] text-[13px] text-[#15171a] placeholder:text-[#767c83] outline-none transition focus:border-[#f28a24]"
             >
           </div>
 
           <!-- Service Interested In -->
           <div class="sm:col-span-2">
-            <label for="serviceInterest" class="mb-2 block font-['Montserrat'] text-[11px] font-semibold uppercase tracking-[1px] text-[#aeb3b7]">
+            <label for="serviceInterest" class="mb-2 block font-['Montserrat'] text-[11px] font-semibold uppercase tracking-[1px] text-[#474d54]">
               Service You're Interested In
             </label>
             <select
               id="serviceInterest"
               name="serviceInterest"
-              class="w-full rounded-lg border border-[#2a2d30] bg-[#0a0a0f] px-4 py-3 font-['Montserrat'] text-[13px] text-[#f5f1eb] outline-none transition focus:border-[#f28a24]"
+              class="w-full rounded-lg border border-[#e2e2dd] bg-[#ffffff] px-4 py-3 font-['Montserrat'] text-[13px] text-[#15171a] outline-none transition focus:border-[#f28a24]"
             >
               <option value="" disabled selected>Select a service</option>
               <option value="SEO">SEO</option>
@@ -253,8 +264,8 @@
 
           <!-- Message -->
           <div class="sm:col-span-2">
-            <label for="contactMessage" class="mb-2 block font-['Montserrat'] text-[11px] font-semibold uppercase tracking-[1px] text-[#aeb3b7]">
-              Message <span class="text-[#f28a24]">*</span>
+            <label for="contactMessage" class="mb-2 block font-['Montserrat'] text-[11px] font-semibold uppercase tracking-[1px] text-[#474d54]">
+              Message <span class="text-[#b4500b]">*</span>
             </label>
             <textarea
               id="contactMessage"
@@ -262,7 +273,7 @@
               rows="4"
               required
               placeholder="Tell us about your project or query..."
-              class="w-full resize-none rounded-lg border border-[#2a2d30] bg-[#0a0a0f] px-4 py-3 font-['Montserrat'] text-[13px] text-[#f5f1eb] placeholder:text-[#5a5f66] outline-none transition focus:border-[#f28a24]"
+              class="w-full resize-none rounded-lg border border-[#e2e2dd] bg-[#ffffff] px-4 py-3 font-['Montserrat'] text-[13px] text-[#15171a] placeholder:text-[#767c83] outline-none transition focus:border-[#f28a24]"
             ></textarea>
           </div>
 
@@ -270,11 +281,11 @@
           <div class="sm:col-span-2">
             <button
               type="submit"
-              class="inline-flex h-[48px] w-full items-center justify-center rounded-full bg-[#f28a24] px-8 font-['Montserrat'] text-[12px] font-semibold uppercase tracking-[1.5px] text-[#0a0a0f] transition hover:bg-[#f5f1eb] sm:w-auto"
+              class="inline-flex h-[48px] w-full items-center justify-center rounded-full bg-[#f28a24] px-8 font-['Montserrat'] text-[12px] font-semibold uppercase tracking-[1.5px] text-[#0a0a0f] transition hover:bg-[#d9761a] sm:w-auto"
             >
               Send Message
             </button>
-            <p id="contact-form-status" class="mt-4 font-['Montserrat'] text-[12px] text-[#aeb3b7]"></p>
+            <p id="contact-form-status" class="mt-4 font-['Montserrat'] text-[12px] text-[#474d54]"></p>
           </div>
 
         </form>
@@ -292,25 +303,25 @@
      GOOGLE MAP SECTION
      Full-bleed, no side container padding so the map spans edge to edge
 ========================================================= -->
-<section class="w-full bg-[#0a0a0f] text-[#f5f1eb]">
+<section class="w-full bg-[#ffffff] text-[#15171a]">
 
-  <div class="mx-auto max-w-[1240px] px-6 py-16 sm:py-20 border-t border-[#2a2d30]">
+  <div class="mx-auto max-w-[1240px] px-6 py-16 sm:py-20 border-t border-[#e2e2dd]">
 
     <div class="max-w-2xl mb-10">
-      <p class="mb-4 text-[9px] font-medium uppercase tracking-[0.22em] text-[#f28a24] sm:text-[10px]">
+      <p class="mb-4 text-[9px] font-medium uppercase tracking-[0.22em] text-[#b4500b] sm:text-[10px]">
         Find Us
       </p>
-      <h2 class="font-['Playfair_Display',serif] text-3xl sm:text-4xl md:text-5xl leading-tight text-[#f5f1eb]">
+      <h2 class="font-['Playfair_Display',serif] text-3xl sm:text-4xl md:text-5xl leading-tight text-[#15171a]">
         Our Office Location
       </h2>
     </div>
 
-    <div class="overflow-hidden rounded-2xl border border-[#2a2d30]">
+    <div class="overflow-hidden rounded-2xl border border-[#e2e2dd]">
       <iframe
-        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d120000!2d72.9781!3d19.0330!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTnCsDAxJzU4LjgiTiA3MsKwNTgnNDEuMSJF!5e0!3m2!1sen!2sin!4v1700000000000"
+        src="https://www.google.com/maps?q=Twinkle+Media+Hub+Pvt+Ltd,+Gauri+Complex,+Sector+11,+CBD+Belapur,+Navi+Mumbai&amp;output=embed"
         width="100%"
         height="420"
-        style="border:0; display:block; filter: grayscale(0.3) invert(0.92) contrast(0.9);"
+        style="border:0; display:block;"
         allowfullscreen=""
         loading="lazy"
         referrerpolicy="no-referrer-when-downgrade"
@@ -335,30 +346,25 @@
 
     form.addEventListener("submit", function (e) {
 
-      if (!form.checkValidity()) {
-        return;
-      }
+      if (!form.checkValidity()) return;
 
-      // For AJAX submission instead of a full page redirect, uncomment:
-      /*
       e.preventDefault();
+
+      const button = form.querySelector('button[type="submit"]');
+      button.disabled = true;
       status.textContent = "Sending your message...";
 
-      const formData = new FormData(form);
-
-      fetch(form.action, {
-        method: "POST",
-        body: formData
-      })
+      fetch(form.action, { method: "POST", body: new FormData(form) })
         .then((res) => res.json())
         .then((data) => {
+          if (!data.ok) throw new Error(data.message || "");
           status.textContent = "Thank you! We'll be in touch shortly.";
           form.reset();
         })
         .catch((err) => {
-          status.textContent = "Something went wrong. Please try again or call us directly.";
-        });
-      */
+          status.textContent = (err.message && !/JSON|fetch/i.test(err.message)) ? err.message : "Something went wrong. Please call us on +91 89761 71333.";
+        })
+        .finally(() => { button.disabled = false; });
 
     });
 
