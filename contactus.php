@@ -3,19 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Twinkle Media Hub | Digital Marketing Agency in Navi Mumbai</title>
+    <title>Contact Twinkle Media Hub | CBD Belapur, Navi Mumbai</title>
   <meta name="description" content="Call +91 89761 71333 or send us a message. Twinkle Media Hub, Gauri Complex, Sector 11, CBD Belapur, Navi Mumbai 400614.">
-  <link rel="canonical" href="https://www.twinklemediahub.com/contactus.php">
+  <link rel="canonical" href="https://www.twinklemediahub.com/contact-us">
   <link rel="icon" type="image/png" href="./assets/favicon.png">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Contact Twinkle Media Hub | Digital Marketing Agency in Navi Mumbai">
+  <meta property="og:title" content="Contact Twinkle Media Hub | CBD Belapur, Navi Mumbai">
   <meta property="og:description" content="Call +91 89761 71333 or send us a message. Twinkle Media Hub, Gauri Complex, Sector 11, CBD Belapur, Navi Mumbai 400614.">
-  <meta property="og:url" content="https://www.twinklemediahub.com/contactus.php">
+  <meta property="og:url" content="https://www.twinklemediahub.com/contact-us">
   <meta property="og:image" content="https://www.twinklemediahub.com/assets/og-image.jpg">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/3.4.3/tailwind.min.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Tailwind classes, built from the .php files (see README.md) -->
+  <link rel="stylesheet" href="./assets/site.css?v=<?= @filemtime(__DIR__ . '/assets/site.css') ?>">
 </head>
 <body>
     <?php include "./navbar.php" ?>

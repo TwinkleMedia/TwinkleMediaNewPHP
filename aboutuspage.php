@@ -5,16 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Us | Twinkle Media Hub, Navi Mumbai</title>
   <meta name="description" content="Meet Twinkle Media Hub, a creative digital marketing company in Navi Mumbai working in SEO, ads, social media, websites and video production.">
-  <link rel="canonical" href="https://www.twinklemediahub.com/aboutuspage.php">
+  <link rel="canonical" href="https://www.twinklemediahub.com/about-us">
   <link rel="icon" type="image/png" href="./assets/favicon.png">
   <meta property="og:type" content="website">
   <meta property="og:title" content="About Us | Twinkle Media Hub, Navi Mumbai">
   <meta property="og:description" content="Meet Twinkle Media Hub, a creative digital marketing company in Navi Mumbai working in SEO, ads, social media, websites and video production.">
-  <meta property="og:url" content="https://www.twinklemediahub.com/aboutuspage.php">
+  <meta property="og:url" content="https://www.twinklemediahub.com/about-us">
   <meta property="og:image" content="https://www.twinklemediahub.com/assets/og-image.jpg">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/3.4.3/tailwind.min.js"></script>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+  <!-- Tailwind classes, built from the .php files (see README.md) -->
+  <link rel="stylesheet" href="./assets/site.css?v=<?= @filemtime(__DIR__ . '/assets/site.css') ?>">
 </head>
 <body>
     <?php include "./navbar.php" ?>
@@ -61,7 +62,7 @@
       </p>
 
       <!-- CTA -->
-      <a href="./contactus.php" class="reveal reveal-delay-5 mt-9 inline-flex items-center justify-center rounded-full bg-[#f28a24] px-8 py-3 text-[13px] font-semibold text-[#0a0a0f] tracking-wide transition hover:bg-[#d9761a] sm:mt-10">
+      <a href="./contact-us" class="reveal reveal-delay-5 mt-9 inline-flex items-center justify-center rounded-full bg-[#f28a24] px-8 py-3 text-[13px] font-semibold text-[#0a0a0f] tracking-wide transition hover:bg-[#d9761a] sm:mt-10">
         Get Started
       </a>
 

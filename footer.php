@@ -19,7 +19,7 @@
         <!-- COMPANY LOGO -->
 
         <a
-          href="./index.php"
+          href="./"
           class="inline-flex items-center"
         >
 
@@ -230,42 +230,42 @@
         <nav class="mt-7 flex flex-col gap-4">
 
           <a
-            href="./aboutuspage.php"
+            href="./about-us"
             class="text-[13px] text-[#5f666d] transition-colors duration-300 hover:text-[#15171a]"
           >
             About
           </a>
 
           <a
-            href="./serviecpage.php"
+            href="./digital-marketing-services"
             class="text-[13px] text-[#5f666d] transition-colors duration-300 hover:text-[#15171a]"
           >
             Services
           </a>
 
           <a
-            href="./index.php#work"
+            href="./#work"
             class="text-[13px] text-[#5f666d] transition-colors duration-300 hover:text-[#15171a]"
           >
             Our Work
           </a>
 
           <a
-            href="./index.php#showreel"
+            href="./#showreel"
             class="text-[13px] text-[#5f666d] transition-colors duration-300 hover:text-[#15171a]"
           >
             Media
           </a>
 
           <a
-            href="./index.php#reviews"
+            href="./#reviews"
             class="text-[13px] text-[#5f666d] transition-colors duration-300 hover:text-[#15171a]"
           >
             Reviews
           </a>
 
           <a
-            href="./contactus.php"
+            href="./contact-us"
             class="text-[13px] text-[#5f666d] transition-colors duration-300 hover:text-[#15171a]"
           >
             Contact
@@ -293,52 +293,59 @@
         <nav class="mt-7 flex flex-col gap-4">
 
           <a
-            href="./performancemarketing.php"
+            href="./performance-marketing"
             class="text-[13px] text-[#5f666d] transition-colors duration-300 hover:text-[#15171a]"
           >
             Digital Marketing
           </a>
 
           <a
-            href="./smmservice.php"
+            href="./social-media-marketing"
             class="text-[13px] text-[#5f666d] transition-colors duration-300 hover:text-[#15171a]"
           >
             Social Media Marketing
           </a>
 
           <a
-            href="./seoservice.php"
+            href="./seo-services"
             class="text-[13px] text-[#5f666d] transition-colors duration-300 hover:text-[#15171a]"
           >
             SEO
           </a>
 
           <a
-            href="./webdevelopmentService.php"
+            href="./website-development"
             class="text-[13px] text-[#5f666d] transition-colors duration-300 hover:text-[#15171a]"
           >
             Website Development
           </a>
 
           <a
-            href="./servicecommerial.php"
+            href="./commercial-ads"
             class="text-[13px] text-[#5f666d] transition-colors duration-300 hover:text-[#15171a]"
           >
             Commercial Ads
           </a>
 
           <a
-            href="./video&amp;mediaservice.php"
+            href="./video-production"
             class="text-[13px] text-[#5f666d] transition-colors duration-300 hover:text-[#15171a]"
           >
             Video Production
           </a>
 
           <a
-            href="./animationvideo.php"
+            href="./animated-videos"
             class="text-[13px] text-[#5f666d] transition-colors duration-300 hover:text-[#15171a]"
           >
             Animated Videos
+          </a>
+
+          <a
+            href="./branding-and-design"
+            class="text-[13px] text-[#5f666d] transition-colors duration-300 hover:text-[#15171a]"
+          >
+            Branding &amp; Design
           </a>
 
         </nav>

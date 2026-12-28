@@ -3,17 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Digital Marketing Services in Navi Mumbai &amp; Mumbai | Twinkle Media Hub</title>
+    <title>Digital Marketing Services Navi Mumbai | Twinkle Media Hub</title>
   <meta name="description" content="SEO, performance marketing, social media, website development, ad films, animation and branding services from Twinkle Media Hub, Navi Mumbai.">
-  <link rel="canonical" href="https://www.twinklemediahub.com/serviecpage.php">
+  <link rel="canonical" href="https://www.twinklemediahub.com/digital-marketing-services">
   <link rel="icon" type="image/png" href="./assets/favicon.png">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Digital Marketing Services in Navi Mumbai &amp; Mumbai | Twinkle Media Hub">
+  <meta property="og:title" content="Digital Marketing Services Navi Mumbai | Twinkle Media Hub">
   <meta property="og:description" content="SEO, performance marketing, social media, website development, ad films, animation and branding services from Twinkle Media Hub, Navi Mumbai.">
-  <meta property="og:url" content="https://www.twinklemediahub.com/serviecpage.php">
+  <meta property="og:url" content="https://www.twinklemediahub.com/digital-marketing-services">
   <meta property="og:image" content="https://www.twinklemediahub.com/assets/og-image.jpg">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/3.4.3/tailwind.min.js"></script>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Tailwind classes, built from the .php files (see README.md) -->
+  <link rel="stylesheet" href="./assets/site.css?v=<?= @filemtime(__DIR__ . '/assets/site.css') ?>">
 </head>
 <body>
     <?php include "./navbar.php" ?>
@@ -35,7 +36,7 @@
         </p>
 
         <h1 class="font-['Playfair_Display',serif] text-[24px] font-normal leading-[1.15] tracking-[-0.02em] text-[#15171a] sm:text-[30px] md:text-[36px] lg:text-[40px] xl:text-[42px]">
-          Top Digital Marketing Services in Mumbai — SEO, PPC, SMM, Web Development
+          Digital Marketing Services in Navi Mumbai — SEO, PPC, Social Media, Web Development
         </h1>
 
         <p class="mt-5 max-w-[620px] text-[12px] leading-[1.75] text-[#474d54] sm:text-[13px] md:text-[14px]">
@@ -175,7 +176,7 @@
   ================================================== -->
 
   <a
-    href="./servicecommerial.php"
+    href="./commercial-ads"
     class="group relative block min-h-[320px] overflow-hidden border-b border-r border-[#e2e2dd] cursor-pointer">
 
     <!-- BACKGROUND IMAGE -->
@@ -226,7 +227,7 @@
   ================================================== -->
 
   <a
-    href="./smmservice.php"
+    href="./social-media-marketing"
     class="group relative block min-h-[320px] overflow-hidden border-b border-r border-[#e2e2dd] cursor-pointer">
 
     <div class="absolute inset-0 z-0 opacity-0 transition-opacity duration-500 ease-out group-hover:opacity-100">
@@ -274,7 +275,7 @@
   ================================================== -->
 
   <a
-    href="./seoservice.php"
+    href="./seo-services"
     class="group relative block min-h-[320px] overflow-hidden border-b border-r border-[#e2e2dd] cursor-pointer">
 
     <div class="absolute inset-0 z-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
@@ -320,7 +321,7 @@
   ================================================== -->
 
   <a
-    href="./webdevelopmentService.php"
+    href="./website-development"
     class="group relative block min-h-[320px] overflow-hidden border-b border-r border-[#e2e2dd] cursor-pointer">
 
     <div class="absolute inset-0 z-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
@@ -366,7 +367,7 @@
   ================================================== -->
 
   <a
-    href="./video&mediaservice.php"
+    href="./video-production"
     class="group relative block min-h-[320px] overflow-hidden border-b border-r border-[#e2e2dd] cursor-pointer">
 
     <div class="absolute inset-0 z-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
@@ -414,7 +415,7 @@
   ================================================== -->
 
   <a
-    href="./performancemarketing.php"
+    href="./performance-marketing"
     class="group relative block min-h-[320px] overflow-hidden border-b border-r border-[#e2e2dd] cursor-pointer">
 
     <div class="absolute inset-0 z-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
@@ -462,7 +463,7 @@
   ================================================== -->
 
   <a
-    href="./animationvideo.php"
+    href="./animated-videos"
     class="group relative block min-h-[320px] overflow-hidden border-b border-r border-[#e2e2dd] cursor-pointer">
 
     <div class="absolute inset-0 z-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
@@ -508,7 +509,7 @@
   ================================================== -->
 
   <a
-    href="./creative&branding.php"
+    href="./branding-and-design"
     class="group relative block min-h-[380px] overflow-hidden border-b border-r border-[#e2e2dd] cursor-pointer">
 
     <div class="absolute inset-0 z-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
@@ -603,7 +604,7 @@
           Let's talk about how our services can be tailored to your business goals.
         </p>
       </div>
-      <a href="./contactus.php" class="inline-flex shrink-0 items-center justify-center rounded-full bg-[#f28a24] px-8 py-3 text-[13px] font-semibold text-[#0a0a0f] tracking-wide transition hover:bg-[#d9761a]">
+      <a href="./contact-us" class="inline-flex shrink-0 items-center justify-center rounded-full bg-[#f28a24] px-8 py-3 text-[13px] font-semibold text-[#0a0a0f] tracking-wide transition hover:bg-[#d9761a]">
         Get Started
       </a>
     </div>

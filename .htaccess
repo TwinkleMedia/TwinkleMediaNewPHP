@@ -1,5 +1,6 @@
 DirectoryIndex index.php
 Options -Indexes
+ErrorDocument 404 /404.php
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
@@ -13,23 +14,81 @@ Options -Indexes
   RewriteRule ^(.*)$ https://www.twinklemediahub.com/$1 [R=301,L,NE]
 
   # Addresses of the old React website -> new pages
-  RewriteRule ^about/?$ /aboutuspage.php [R=301,L,NC]
-  RewriteRule ^services/?$ /serviecpage.php [R=301,L,NC]
-  RewriteRule ^socialmediamarketing/?$ /smmservice.php [R=301,L,NC]
-  RewriteRule ^websitedevlopment/?$ /webdevelopmentService.php [R=301,L,NC]
-  RewriteRule ^bulkWhatsapp/?$ /serviecpage.php [R=301,L,NC]
-  RewriteRule ^directmarketing/?$ /serviecpage.php [R=301,L,NC]
-  RewriteRule ^model-marketing/?$ /serviecpage.php [R=301,L,NC]
-  RewriteRule ^model-infuencer/?$ /serviecpage.php [R=301,L,NC]
-  RewriteRule ^Influencers/?$ /serviecpage.php [R=301,L,NC]
-  RewriteRule ^commercialAds/?$ /servicecommerial.php [R=301,L,NC]
-  RewriteRule ^graphicsDesigning/?$ /creative\&branding.php [R=301,L,NC]
-  RewriteRule ^payPerClick/?$ /performancemarketing.php [R=301,L,NC]
-  RewriteRule ^seo/?$ /seoservice.php [R=301,L,NC]
-  RewriteRule ^mediaProduction/?$ /video\&mediaservice.php [R=301,L,NC]
-  RewriteRule ^contact/?$ /contactus.php [R=301,L,NC]
-  RewriteRule ^career/?$ /careerpage.php [R=301,L,NC]
-  RewriteRule ^team/?$ /team.php [R=301,L,NC]
+  RewriteRule ^about/?$ /about-us [R=301,L,NC]
+  RewriteRule ^services/?$ /digital-marketing-services [R=301,L,NC]
+  RewriteRule ^socialmediamarketing/?$ /social-media-marketing [R=301,L,NC]
+  RewriteRule ^websitedevlopment/?$ /website-development [R=301,L,NC]
+  RewriteRule ^bulkWhatsapp/?$ /digital-marketing-services [R=301,L,NC]
+  RewriteRule ^directmarketing/?$ /digital-marketing-services [R=301,L,NC]
+  RewriteRule ^model-marketing/?$ /digital-marketing-services [R=301,L,NC]
+  RewriteRule ^model-infuencer/?$ /digital-marketing-services [R=301,L,NC]
+  RewriteRule ^Influencers/?$ /digital-marketing-services [R=301,L,NC]
+  RewriteRule ^commercialAds/?$ /commercial-ads [R=301,L,NC]
+  RewriteRule ^graphicsDesigning/?$ /branding-and-design [R=301,L,NC]
+  RewriteRule ^payPerClick/?$ /performance-marketing [R=301,L,NC]
+  RewriteRule ^seo/?$ /seo-services [R=301,L,NC]
+  RewriteRule ^mediaProduction/?$ /video-production [R=301,L,NC]
+  RewriteRule ^contact/?$ /contact-us [R=301,L,NC]
+  RewriteRule ^career/?$ /careers [R=301,L,NC]
+  RewriteRule ^team/?$ /our-team [R=301,L,NC]
+
+  # File names -> clean addresses
+  RewriteCond %{THE_REQUEST} \s/+index\.php[?\s]
+  RewriteRule ^index\.php$ / [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+aboutuspage\.php[?\s] [NC]
+  RewriteRule ^ /about-us [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+serviecpage\.php[?\s] [NC]
+  RewriteRule ^ /digital-marketing-services [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+team\.php[?\s] [NC]
+  RewriteRule ^ /our-team [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+careerpage\.php[?\s] [NC]
+  RewriteRule ^ /careers [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+contactus\.php[?\s] [NC]
+  RewriteRule ^ /contact-us [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+seoservice\.php[?\s] [NC]
+  RewriteRule ^ /seo-services [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+smmservice\.php[?\s] [NC]
+  RewriteRule ^ /social-media-marketing [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+performancemarketing\.php[?\s] [NC]
+  RewriteRule ^ /performance-marketing [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+webdevelopmentService\.php[?\s] [NC]
+  RewriteRule ^ /website-development [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+servicecommerial\.php[?\s] [NC]
+  RewriteRule ^ /commercial-ads [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+video(?:&|%26)mediaservice\.php[?\s] [NC]
+  RewriteRule ^ /video-production [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+animationvideo\.php[?\s] [NC]
+  RewriteRule ^ /animated-videos [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+creative(?:&|%26)branding\.php[?\s] [NC]
+  RewriteRule ^ /branding-and-design [R=301,L]
+
+  # Clean addresses -> files
+  RewriteRule ^about-us/$ /about-us [R=301,L]
+  RewriteRule ^about-us$ aboutuspage.php [L]
+  RewriteRule ^digital-marketing-services/$ /digital-marketing-services [R=301,L]
+  RewriteRule ^digital-marketing-services$ serviecpage.php [L]
+  RewriteRule ^our-team/$ /our-team [R=301,L]
+  RewriteRule ^our-team$ team.php [L]
+  RewriteRule ^careers/$ /careers [R=301,L]
+  RewriteRule ^careers$ careerpage.php [L]
+  RewriteRule ^contact-us/$ /contact-us [R=301,L]
+  RewriteRule ^contact-us$ contactus.php [L]
+  RewriteRule ^seo-services/$ /seo-services [R=301,L]
+  RewriteRule ^seo-services$ seoservice.php [L]
+  RewriteRule ^social-media-marketing/$ /social-media-marketing [R=301,L]
+  RewriteRule ^social-media-marketing$ smmservice.php [L]
+  RewriteRule ^performance-marketing/$ /performance-marketing [R=301,L]
+  RewriteRule ^performance-marketing$ performancemarketing.php [L]
+  RewriteRule ^website-development/$ /website-development [R=301,L]
+  RewriteRule ^website-development$ webdevelopmentService.php [L]
+  RewriteRule ^commercial-ads/$ /commercial-ads [R=301,L]
+  RewriteRule ^commercial-ads$ servicecommerial.php [L]
+  RewriteRule ^video-production/$ /video-production [R=301,L]
+  RewriteRule ^video-production$ video\&mediaservice.php [L]
+  RewriteRule ^animated-videos/$ /animated-videos [R=301,L]
+  RewriteRule ^animated-videos$ animationvideo.php [L]
+  RewriteRule ^branding-and-design/$ /branding-and-design [R=301,L]
+  RewriteRule ^branding-and-design$ creative\&branding.php [L]
 </IfModule>
 
 <IfModule mod_expires.c>
@@ -37,5 +96,13 @@ Options -Indexes
   ExpiresByType image/webp "access plus 1 month"
   ExpiresByType image/png "access plus 1 month"
   ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType text/css "access plus 1 month"
   ExpiresByType video/mp4 "access plus 1 month"
+</IfModule>
+
+# Keep test copies out of Google: the demo address and the /dev WordPress site
+<IfModule mod_headers.c>
+  SetEnvIfNoCase Host "tmhdemo\.in$" NO_INDEX
+  SetEnvIf Request_URI "^/dev(/|$)" NO_INDEX
+  Header always set X-Robots-Tag "noindex, nofollow" env=NO_INDEX
 </IfModule>

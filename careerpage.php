@@ -3,19 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Careers | Digital Marketing Jobs in Navi Mumbai | Twinkle Media Hub</title>
+    <title>Digital Marketing Jobs in Navi Mumbai | Twinkle Media Hub</title>
   <meta name="description" content="See open positions at Twinkle Media Hub in CBD Belapur, Navi Mumbai, and send your resume for video, design, web and marketing roles.">
-  <link rel="canonical" href="https://www.twinklemediahub.com/careerpage.php">
+  <link rel="canonical" href="https://www.twinklemediahub.com/careers">
   <link rel="icon" type="image/png" href="./assets/favicon.png">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Careers | Digital Marketing Jobs in Navi Mumbai | Twinkle Media Hub">
+  <meta property="og:title" content="Digital Marketing Jobs in Navi Mumbai | Twinkle Media Hub">
   <meta property="og:description" content="See open positions at Twinkle Media Hub in CBD Belapur, Navi Mumbai, and send your resume for video, design, web and marketing roles.">
-  <meta property="og:url" content="https://www.twinklemediahub.com/careerpage.php">
+  <meta property="og:url" content="https://www.twinklemediahub.com/careers">
   <meta property="og:image" content="https://www.twinklemediahub.com/assets/og-image.jpg">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/3.4.3/tailwind.min.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Tailwind classes, built from the .php files (see README.md) -->
+  <link rel="stylesheet" href="./assets/site.css?v=<?= @filemtime(__DIR__ . '/assets/site.css') ?>">
 </head>
 <body>
     <?php include "./navbar.php" ?>

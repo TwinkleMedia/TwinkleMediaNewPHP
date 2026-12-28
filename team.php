@@ -6,14 +6,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Our Team | Twinkle Media Hub, Navi Mumbai</title>
   <meta name="description" content="The strategists, designers, editors and marketers behind Twinkle Media Hub, a digital marketing agency in CBD Belapur, Navi Mumbai.">
-  <link rel="canonical" href="https://www.twinklemediahub.com/team.php">
+  <link rel="canonical" href="https://www.twinklemediahub.com/our-team">
   <link rel="icon" type="image/png" href="./assets/favicon.png">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Our Team | Twinkle Media Hub, Navi Mumbai">
   <meta property="og:description" content="The strategists, designers, editors and marketers behind Twinkle Media Hub, a digital marketing agency in CBD Belapur, Navi Mumbai.">
-  <meta property="og:url" content="https://www.twinklemediahub.com/team.php">
+  <meta property="og:url" content="https://www.twinklemediahub.com/our-team">
   <meta property="og:image" content="https://www.twinklemediahub.com/assets/og-image.jpg">
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Tailwind classes, built from the .php files (see README.md) -->
+  <link rel="stylesheet" href="./assets/site.css?v=<?= @filemtime(__DIR__ . '/assets/site.css') ?>">
 </head>
 
 <body>

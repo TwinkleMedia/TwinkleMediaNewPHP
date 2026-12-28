@@ -4,16 +4,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Graphic Design &amp; Branding Agency in Navi Mumbai | Twinkle Media Hub</title>
+    <title>Branding &amp; Graphic Design in Navi Mumbai | Twinkle Media Hub</title>
   <meta name="description" content="Logo design, brand identity, packaging, brochures and social media creatives from Twinkle Media Hub, Navi Mumbai.">
-  <link rel="canonical" href="https://www.twinklemediahub.com/creative&amp;branding.php">
+  <link rel="canonical" href="https://www.twinklemediahub.com/branding-and-design">
   <link rel="icon" type="image/png" href="./assets/favicon.png">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Graphic Design &amp; Branding Agency in Navi Mumbai | Twinkle Media Hub">
+  <meta property="og:title" content="Branding &amp; Graphic Design in Navi Mumbai | Twinkle Media Hub">
   <meta property="og:description" content="Logo design, brand identity, packaging, brochures and social media creatives from Twinkle Media Hub, Navi Mumbai.">
-  <meta property="og:url" content="https://www.twinklemediahub.com/creative&amp;branding.php">
+  <meta property="og:url" content="https://www.twinklemediahub.com/branding-and-design">
   <meta property="og:image" content="https://www.twinklemediahub.com/assets/og-image.jpg">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@graph": [{"@type": "Service", "name": "Branding and Design", "serviceType": "Branding and Design", "url": "https://www.twinklemediahub.com/branding-and-design", "areaServed": ["Navi Mumbai", "Mumbai"], "provider": {"@type": "LocalBusiness", "name": "Twinkle Media Hub Pvt Ltd", "url": "https://www.twinklemediahub.com/", "telephone": "+91 89761 71333", "address": "Office No. 24, Plot 19, Gauri Complex, Sector 11, CBD Belapur, Navi Mumbai 400614"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.twinklemediahub.com/"}, {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.twinklemediahub.com/digital-marketing-services"}, {"@type": "ListItem", "position": 3, "name": "Branding and Design", "item": "https://www.twinklemediahub.com/branding-and-design"}]}]}
+  </script>
+  <!-- Tailwind classes, built from the .php files (see README.md) -->
+  <link rel="stylesheet" href="./assets/site.css?v=<?= @filemtime(__DIR__ . '/assets/site.css') ?>">
 </head>
 
 <body>
@@ -38,7 +43,7 @@
 
                 <h1
                     class="reveal font-['Playfair_Display'] text-[34px] font-normal leading-[1.08] tracking-[-0.03em] text-[#15171a] sm:text-[42px] md:text-[50px] lg:text-[54px]">
-                    Creative & Branding Services in Mumbai
+                    Creative &amp; Branding Services in Navi Mumbai
                 </h1>
 
                 <p
@@ -60,7 +65,7 @@
                 </p>
 
                 <a
-                    href="./contactus.php"
+                    href="./contact-us"
                     class="reveal mt-9 inline-flex items-center justify-center rounded-full bg-[#f28a24] px-8 py-3 text-[13px] font-semibold text-[#0a0a0f] transition duration-300 hover:bg-[#d9761a]">
                     Build Your Brand
                 </a>
@@ -325,7 +330,7 @@
                 </p>
 
                 <a
-                    href="./contactus.php"
+                    href="./contact-us"
                     class="mt-8 inline-flex rounded-full border border-[#f28a24] px-7 py-3 text-[13px] font-medium text-[#b4500b] transition duration-300 hover:bg-[#f28a24] hover:text-[#0a0a0f]">
                     Let's Create Something Great
                 </a>
@@ -511,7 +516,7 @@
                 </div>
 
                 <a
-                    href="./index.php#work"
+                    href="./#work"
                     class="reveal inline-flex w-fit items-center gap-3 text-[12px] font-medium uppercase tracking-[0.12em] text-[#b4500b] transition duration-300 hover:text-[#15171a]">
 
                     View All Work
@@ -856,7 +861,7 @@
                 </p>
 
                 <a
-                    href="./contactus.php"
+                    href="./contact-us"
                     class="mt-9 inline-flex items-center justify-center rounded-full bg-[#f28a24] px-9 py-3 text-[13px] font-semibold text-[#0a0a0f] transition duration-300 hover:bg-[#d9761a]">
                     Start Your Branding Journey
                 </a>

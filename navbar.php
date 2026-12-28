@@ -1,7 +1,4 @@
-<!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-
-  <!-- Fonts -->
+<!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
@@ -38,7 +35,7 @@
       ================================================== -->
 
       <a
-        href="./index.php"
+        href="./"
         class="flex shrink-0 items-center"
       >
         <img
@@ -58,42 +55,42 @@
       >
 
         <a
-          href="./index.php"
+          href="./"
           class="font-['Montserrat'] text-[14px] font-medium text-[#474d54] no-underline transition-colors duration-300 hover:text-[#15171a]"
         >
           Home
         </a>
 
         <a
-          href="./aboutuspage.php"
+          href="./about-us"
           class="font-['Montserrat'] text-[14px] font-medium text-[#474d54] no-underline transition-colors duration-300 hover:text-[#15171a]"
         >
           About
         </a>
 
         <a
-          href="./serviecpage.php"
+          href="./digital-marketing-services"
           class="font-['Montserrat'] text-[14px] font-medium text-[#474d54] no-underline transition-colors duration-300 hover:text-[#15171a]"
         >
           Services
         </a>
 
         <a
-          href="./team.php"
+          href="./our-team"
           class="font-['Montserrat'] text-[14px] font-medium text-[#474d54] no-underline transition-colors duration-300 hover:text-[#15171a]"
         >
           Team
         </a>
 
         <a
-          href="./careerpage.php"
+          href="./careers"
           class="font-['Montserrat'] text-[14px] font-medium text-[#474d54] no-underline transition-colors duration-300 hover:text-[#15171a]"
         >
           Career
         </a>
 
         <a
-          href="./contactus.php"
+          href="./contact-us"
           class="font-['Montserrat'] text-[14px] font-medium text-[#474d54] no-underline transition-colors duration-300 hover:text-[#15171a]"
         >
           Contact
@@ -165,49 +162,49 @@
         <nav class="flex flex-col">
 
           <a
-            href="./index.php"
+            href="./"
             class="flex min-h-[77px] items-center border-b border-[#e2e2dd] font-['Playfair_Display'] text-[30px] font-normal text-[#15171a] no-underline transition-colors duration-300 hover:text-[#b4500b]"
           >
             Home
           </a>
 
           <a
-            href="./aboutuspage.php"
+            href="./about-us"
             class="flex min-h-[77px] items-center border-b border-[#e2e2dd] font-['Playfair_Display'] text-[30px] font-normal text-[#15171a] no-underline transition-colors duration-300 hover:text-[#b4500b]"
           >
             About
           </a>
 
           <a
-            href="./serviecpage.php"
+            href="./digital-marketing-services"
             class="flex min-h-[77px] items-center border-b border-[#e2e2dd] font-['Playfair_Display'] text-[30px] font-normal text-[#15171a] no-underline transition-colors duration-300 hover:text-[#b4500b]"
           >
             Services
           </a>
 
           <a
-            href="./index.php#work"
+            href="./#work"
             class="flex min-h-[77px] items-center border-b border-[#e2e2dd] font-['Playfair_Display'] text-[30px] font-normal text-[#15171a] no-underline transition-colors duration-300 hover:text-[#b4500b]"
           >
             Work
           </a>
 
           <a
-            href="./team.php"
+            href="./our-team"
             class="flex min-h-[77px] items-center border-b border-[#e2e2dd] font-['Playfair_Display'] text-[30px] font-normal text-[#15171a] no-underline transition-colors duration-300 hover:text-[#b4500b]"
           >
             Team
           </a>
 
           <a
-            href="./careerpage.php"
+            href="./careers"
             class="flex min-h-[77px] items-center border-b border-[#e2e2dd] font-['Playfair_Display'] text-[30px] font-normal text-[#15171a] no-underline transition-colors duration-300 hover:text-[#b4500b]"
           >
             Career
           </a>
 
           <a
-            href="./contactus.php"
+            href="./contact-us"
             class="flex min-h-[77px] items-center border-b border-[#e2e2dd] font-['Playfair_Display'] text-[30px] font-normal text-[#15171a] no-underline transition-colors duration-300 hover:text-[#b4500b]"
           >
             Contact
@@ -221,7 +218,7 @@
         ================================================== -->
 
         <a
-          href="./contactus.php"
+          href="./contact-us"
           class="mt-[40px] flex min-h-[68px] w-full items-center justify-center bg-[#ed963c] px-5 py-[15px] text-center font-['Montserrat'] text-[11px] font-semibold uppercase leading-[1.5] tracking-[1.5px] text-[#0b0c0e] no-underline"
         >
           Talk to Our Marketing Expert

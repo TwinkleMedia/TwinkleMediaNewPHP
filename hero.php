@@ -63,23 +63,25 @@
            SMALL LABEL
       ================================================== -->
 
-      <div
-        class="mb-6 font-['Montserrat'] text-[10px] font-semibold uppercase tracking-[2px] text-[#b4500b] sm:text-[11px]"
+      <h1>
+      <span
+        class="block mb-6 font-['Montserrat'] text-[10px] font-semibold uppercase tracking-[2px] text-[#b4500b] sm:text-[11px]"
       >
-        Digital Marketing · Media Production · Navi Mumbai
-      </div>
+        Digital Marketing &amp; Video Production Agency in Navi Mumbai
+      </span>
 
 
       <!-- =================================================
            HERO HEADING
       ================================================== -->
 
-      <h1
-        class="max-w-[650px] font-['Playfair_Display'] text-[52px] font-normal leading-[0.98] tracking-[-2px] text-[#15171a] sm:text-[64px] md:text-[78px] lg:text-[88px]"
+      <span
+        class="block max-w-[650px] font-['Playfair_Display'] text-[52px] font-normal leading-[0.98] tracking-[-2px] text-[#15171a] sm:text-[64px] md:text-[78px] lg:text-[88px]"
       >
         Build a Strong
         <br />
         Digital Presence
+      </span>
       </h1>
 
 
@@ -109,7 +111,7 @@
         <!-- PRIMARY BUTTON -->
 
         <a
-          href="./contactus.php"
+          href="./contact-us"
           class="group flex min-h-[48px] items-center justify-center gap-4 bg-[#ed963c] px-7 font-['Montserrat'] text-[10px] font-semibold uppercase tracking-[1.5px] text-[#0b0c0e] no-underline transition-all duration-300 hover:bg-[#f5a54d] sm:min-w-[300px]"
         >
 

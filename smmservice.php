@@ -4,14 +4,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Social Media Marketing Agency in Navi Mumbai | Twinkle Media Hub</title>
+    <title>Social Media Agency in Navi Mumbai | Twinkle Media Hub</title>
   <meta name="description" content="Content, reels, ad campaigns and community management on Instagram, Facebook, LinkedIn and YouTube from a Navi Mumbai social media agency.">
-  <link rel="canonical" href="https://www.twinklemediahub.com/smmservice.php">
+  <link rel="canonical" href="https://www.twinklemediahub.com/social-media-marketing">
   <link rel="icon" type="image/png" href="./assets/favicon.png">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Social Media Marketing Agency in Navi Mumbai | Twinkle Media Hub">
+  <meta property="og:title" content="Social Media Agency in Navi Mumbai | Twinkle Media Hub">
   <meta property="og:description" content="Content, reels, ad campaigns and community management on Instagram, Facebook, LinkedIn and YouTube from a Navi Mumbai social media agency.">
-  <meta property="og:url" content="https://www.twinklemediahub.com/smmservice.php">
+  <meta property="og:url" content="https://www.twinklemediahub.com/social-media-marketing">
   <meta property="og:image" content="https://www.twinklemediahub.com/assets/og-image.jpg">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 
@@ -64,6 +64,11 @@
             }
         }
     </style>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@graph": [{"@type": "Service", "name": "Social Media Marketing", "serviceType": "Social Media Marketing", "url": "https://www.twinklemediahub.com/social-media-marketing", "areaServed": ["Navi Mumbai", "Mumbai"], "provider": {"@type": "LocalBusiness", "name": "Twinkle Media Hub Pvt Ltd", "url": "https://www.twinklemediahub.com/", "telephone": "+91 89761 71333", "address": "Office No. 24, Plot 19, Gauri Complex, Sector 11, CBD Belapur, Navi Mumbai 400614"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.twinklemediahub.com/"}, {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.twinklemediahub.com/digital-marketing-services"}, {"@type": "ListItem", "position": 3, "name": "Social Media Marketing", "item": "https://www.twinklemediahub.com/social-media-marketing"}]}]}
+  </script>
+  <!-- Tailwind classes, built from the .php files (see README.md) -->
+  <link rel="stylesheet" href="./assets/site.css?v=<?= @filemtime(__DIR__ . '/assets/site.css') ?>">
 </head>
 
 <body>
@@ -109,7 +114,7 @@
                 </p>
 
                 <a
-                    href="./contactus.php"
+                    href="./contact-us"
                     class="reveal mt-9 inline-flex items-center justify-center rounded-full bg-[#f28a24] px-8 py-3 text-[13px] font-semibold tracking-wide text-[#0a0a0f] transition duration-300 hover:bg-[#d9761a] sm:mt-10">
                     Get Quote
                 </a>

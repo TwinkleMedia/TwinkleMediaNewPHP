@@ -4,12 +4,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Digital Marketing &amp; Video Production Agency in Navi Mumbai | Twinkle Media Hub</title>
+  <title>Digital Marketing Agency in Navi Mumbai | Twinkle Media Hub</title>
   <meta name="description" content="Twinkle Media Hub is a digital marketing and media production agency in CBD Belapur, Navi Mumbai: ad films, social media, SEO, websites and branding.">
   <link rel="canonical" href="https://www.twinklemediahub.com/">
   <link rel="icon" type="image/png" href="./assets/favicon.png">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Digital Marketing &amp; Video Production Agency in Navi Mumbai | Twinkle Media Hub">
+  <meta property="og:title" content="Digital Marketing Agency in Navi Mumbai | Twinkle Media Hub">
   <meta property="og:description" content="Twinkle Media Hub is a digital marketing and media production agency in CBD Belapur, Navi Mumbai: ad films, social media, SEO, websites and branding.">
   <meta property="og:url" content="https://www.twinklemediahub.com/">
   <meta property="og:image" content="https://www.twinklemediahub.com/assets/og-image.jpg">
@@ -19,6 +19,8 @@
   <link rel="stylesheet" href="style.css">
 
 
+  <!-- Tailwind classes, built from the .php files (see README.md) -->
+  <link rel="stylesheet" href="./assets/site.css?v=<?= @filemtime(__DIR__ . '/assets/site.css') ?>">
 </head>
 
 <body>
@@ -344,7 +346,7 @@
   ================================================== -->
 
         <a
-          href="./servicecommerial.php"
+          href="./commercial-ads"
           class="group relative block min-h-[320px] overflow-hidden border-b border-r border-[#e2e2dd] cursor-pointer">
 
           <!-- BACKGROUND IMAGE -->
@@ -395,7 +397,7 @@
   ================================================== -->
 
         <a
-          href="./smmservice.php"
+          href="./social-media-marketing"
           class="group relative block min-h-[320px] overflow-hidden border-b border-r border-[#e2e2dd] cursor-pointer">
 
           <div class="absolute inset-0 z-0 opacity-0 transition-opacity duration-500 ease-out group-hover:opacity-100">
@@ -443,7 +445,7 @@
   ================================================== -->
 
         <a
-          href="./seoservice.php"
+          href="./seo-services"
           class="group relative block min-h-[320px] overflow-hidden border-b border-r border-[#e2e2dd] cursor-pointer">
 
           <div class="absolute inset-0 z-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
@@ -489,7 +491,7 @@
   ================================================== -->
 
         <a
-          href="./webdevelopmentService.php"
+          href="./website-development"
           class="group relative block min-h-[320px] overflow-hidden border-b border-r border-[#e2e2dd] cursor-pointer">
 
           <div class="absolute inset-0 z-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
@@ -535,7 +537,7 @@
   ================================================== -->
 
         <a
-          href="./video&mediaservice.php"
+          href="./video-production"
           class="group relative block min-h-[320px] overflow-hidden border-b border-r border-[#e2e2dd] cursor-pointer">
 
           <div class="absolute inset-0 z-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
@@ -583,7 +585,7 @@
   ================================================== -->
 
         <a
-          href="./performancemarketing.php"
+          href="./performance-marketing"
           class="group relative block min-h-[320px] overflow-hidden border-b border-r border-[#e2e2dd] cursor-pointer">
 
           <div class="absolute inset-0 z-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
@@ -631,7 +633,7 @@
   ================================================== -->
 
         <a
-          href="./animationvideo.php"
+          href="./animated-videos"
           class="group relative block min-h-[320px] overflow-hidden border-b border-r border-[#e2e2dd] cursor-pointer">
 
           <div class="absolute inset-0 z-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
@@ -677,7 +679,7 @@
   ================================================== -->
 
         <a
-          href="./creative&branding.php"
+          href="./branding-and-design"
           class="group relative block min-h-[380px] overflow-hidden border-b border-r border-[#e2e2dd] cursor-pointer">
 
           <div class="absolute inset-0 z-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
@@ -861,7 +863,7 @@
 
               <div
                 class="font-['Playfair_Display'] text-[30px] font-normal leading-none text-[#15171a] sm:text-[28px] md:text-[30px]">
-                9
+                8
               </div>
 
               <p
@@ -1695,6 +1697,60 @@
             <p class="text-[9px] sm:text-[10px] md:text-xs font-medium text-[#f5f1eb]">Behind The Lens</p>
           </div>
         </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+     FREQUENTLY ASKED QUESTIONS
+========================================================= -->
+  <section id="faq" class="w-full border-t border-[#e2e2dd] bg-[#f7f7f4] text-[#15171a]">
+    <div class="mx-auto grid w-full max-w-[1320px] gap-10 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-[0.8fr_1.6fr] lg:px-10 lg:py-24">
+      <div>
+        <p class="font-['Montserrat'] text-[10px] font-medium uppercase tracking-[0.22em] text-[#b4500b]">FAQ</p>
+        <h2 class="mt-4 font-['Playfair_Display'] text-[34px] font-normal leading-[1.1] tracking-[-0.02em] sm:text-[42px]">Frequently Asked Questions</h2>
+      </div>
+      <div class="border-t border-[#e2e2dd]">
+        <details class="group border-b border-[#e2e2dd] py-6" open>
+          <summary class="flex cursor-pointer list-none items-start justify-between gap-6 font-['Montserrat'] text-[15px] font-semibold leading-[1.5] text-[#15171a] sm:text-[17px]">
+            What sets your advertising services apart from others in the area?
+            <span class="mt-[2px] text-[20px] leading-none text-[#b4500b] transition-transform duration-300 group-open:rotate-45" aria-hidden="true">+</span>
+          </summary>
+          <p class="mt-4 max-w-[760px] font-['Montserrat'] text-[14px] leading-[1.8] text-[#474d54]">
+            Our advertising services offer a comprehensive 360° strategy tailored to your business needs. From traditional to digital marketing, we ensure maximum brand visibility and high-performing campaigns.
+          </p>
+        </details>
+
+        <details class="group border-b border-[#e2e2dd] py-6">
+          <summary class="flex cursor-pointer list-none items-start justify-between gap-6 font-['Montserrat'] text-[15px] font-semibold leading-[1.5] text-[#15171a] sm:text-[17px]">
+            What strategies do you employ for search engine optimization (SEO)?
+            <span class="mt-[2px] text-[20px] leading-none text-[#b4500b] transition-transform duration-300 group-open:rotate-45" aria-hidden="true">+</span>
+          </summary>
+          <p class="mt-4 max-w-[760px] font-['Montserrat'] text-[14px] leading-[1.8] text-[#474d54]">
+            Our SEO strategies include in-depth keyword research, on-page optimization, technical improvements, content planning, and quality backlink building. We focus on long-term growth and organic ranking improvement.
+          </p>
+        </details>
+
+        <details class="group border-b border-[#e2e2dd] py-6">
+          <summary class="flex cursor-pointer list-none items-start justify-between gap-6 font-['Montserrat'] text-[15px] font-semibold leading-[1.5] text-[#15171a] sm:text-[17px]">
+            How can digital marketing benefit my business specifically?
+            <span class="mt-[2px] text-[20px] leading-none text-[#b4500b] transition-transform duration-300 group-open:rotate-45" aria-hidden="true">+</span>
+          </summary>
+          <p class="mt-4 max-w-[760px] font-['Montserrat'] text-[14px] leading-[1.8] text-[#474d54]">
+            Digital marketing helps you reach a highly targeted audience online. We create performance-driven campaigns that increase visibility, traffic, and conversions, resulting in higher leads and sales.
+          </p>
+        </details>
+
+        <details class="group border-b border-[#e2e2dd] py-6">
+          <summary class="flex cursor-pointer list-none items-start justify-between gap-6 font-['Montserrat'] text-[15px] font-semibold leading-[1.5] text-[#15171a] sm:text-[17px]">
+            Can you handle commercial advertising shoots and product photography?
+            <span class="mt-[2px] text-[20px] leading-none text-[#b4500b] transition-transform duration-300 group-open:rotate-45" aria-hidden="true">+</span>
+          </summary>
+          <p class="mt-4 max-w-[760px] font-['Montserrat'] text-[14px] leading-[1.8] text-[#474d54]">
+            Yes. We provide professional commercial shoots and product photography to showcase your brand visually. Our creative team ensures high-quality visuals that attract attention and increase engagement.
+          </p>
+        </details>
 
       </div>
     </div>

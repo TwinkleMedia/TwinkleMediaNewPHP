@@ -5,14 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Animated Video Production in Navi Mumbai | Twinkle Media Hub</title>
   <meta name="description" content="2D animation, motion graphics and explainer videos for brands, made by Twinkle Media Hub in Navi Mumbai.">
-  <link rel="canonical" href="https://www.twinklemediahub.com/animationvideo.php">
+  <link rel="canonical" href="https://www.twinklemediahub.com/animated-videos">
   <link rel="icon" type="image/png" href="./assets/favicon.png">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Animated Video Production in Navi Mumbai | Twinkle Media Hub">
   <meta property="og:description" content="2D animation, motion graphics and explainer videos for brands, made by Twinkle Media Hub in Navi Mumbai.">
-  <meta property="og:url" content="https://www.twinklemediahub.com/animationvideo.php">
+  <meta property="og:url" content="https://www.twinklemediahub.com/animated-videos">
   <meta property="og:image" content="https://www.twinklemediahub.com/assets/og-image.jpg">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@graph": [{"@type": "Service", "name": "Animated Videos", "serviceType": "Animated Videos", "url": "https://www.twinklemediahub.com/animated-videos", "areaServed": ["Navi Mumbai", "Mumbai"], "provider": {"@type": "LocalBusiness", "name": "Twinkle Media Hub Pvt Ltd", "url": "https://www.twinklemediahub.com/", "telephone": "+91 89761 71333", "address": "Office No. 24, Plot 19, Gauri Complex, Sector 11, CBD Belapur, Navi Mumbai 400614"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.twinklemediahub.com/"}, {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.twinklemediahub.com/digital-marketing-services"}, {"@type": "ListItem", "position": 3, "name": "Animated Videos", "item": "https://www.twinklemediahub.com/animated-videos"}]}]}
+  </script>
+  <!-- Tailwind classes, built from the .php files (see README.md) -->
+  <link rel="stylesheet" href="./assets/site.css?v=<?= @filemtime(__DIR__ . '/assets/site.css') ?>">
 </head>
 <body>
     <?php 
@@ -44,13 +49,13 @@
 
                 <span
                     class="text-[10px] font-medium uppercase tracking-[0.22em] text-[#b4500b]">
-                    Animated Videos
+                    Animated Video Production in Navi Mumbai
                 </span>
 
-                <h2
+                <h1
                     class="mt-4 max-w-[650px] font-['Playfair_Display'] text-3xl leading-tight text-[#15171a] sm:text-4xl md:text-5xl">
                     Bring your ideas to life through powerful animation
-                </h2>
+                </h1>
 
                 <p
                     class="mt-6 max-w-[600px] text-[13px] leading-[1.8] text-[#474d54] md:text-[14px]">
@@ -158,7 +163,7 @@
 
                 <!-- CTA -->
                 <a
-                    href="./contactus.php"
+                    href="./contact-us"
                     class="mt-9 inline-flex items-center justify-center rounded-full border border-[#f28a24] px-7 py-3 text-[13px] font-medium text-[#b4500b] transition duration-300 hover:bg-[#f28a24] hover:text-[#0a0a0f]">
                     Start Your Project
                 </a>
@@ -209,7 +214,7 @@
 
 
             <a
-                href="./index.php#work"
+                href="./#work"
                 class="reveal inline-flex w-fit items-center gap-3 text-[12px] font-medium uppercase tracking-[0.12em] text-[#b4500b] transition duration-300 hover:text-[#15171a]">
 
                 View All Work
@@ -513,7 +518,7 @@
         <div class="reveal mt-12 flex justify-center">
 
             <a
-                href="./index.php#work"
+                href="./#work"
                 class="inline-flex items-center justify-center rounded-full border border-[#f28a24] px-8 py-3 text-[13px] font-medium text-[#b4500b] transition duration-300 hover:bg-[#f28a24] hover:text-[#0a0a0f]">
 
                 Explore Our Portfolio
