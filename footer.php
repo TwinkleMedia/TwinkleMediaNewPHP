@@ -23,7 +23,7 @@
           class="inline-flex items-center"
         >
 
-          <img
+          <img loading="lazy"
             src="./assets/logo-blue.webp"
             alt="Twinkle Media Hub"
             class="h-auto max-h-[65px] w-auto max-w-[240px] object-contain"

@@ -69,7 +69,7 @@ include "./navbar.php"
         <div class="reveal flex w-full items-center justify-center lg:w-[44%] lg:justify-end">
 
             <img
-                src="./assets/video&media.png"
+                src="./assets/video-hero.webp"
                 alt="Video and Media Services"
                 class="h-auto w-[85%] max-w-[560px] object-contain lg:w-[100%]">
 
@@ -330,7 +330,7 @@ include "./navbar.php"
         <!-- Image -->
         <div class="reveal flex items-center justify-center lg:justify-end">
 
-            <img
+            <img loading="lazy"
                 src="./assets/video&media2.png"
                 alt="Professional Video Production"
                 class="h-auto w-full max-w-[520px] object-contain">
@@ -705,7 +705,7 @@ include "./navbar.php"
 
                 <div class="relative aspect-[4/3] overflow-hidden bg-[#171a1d]">
 
-                    <img
+                    <img loading="lazy"
                         src="./assets/work/video-1.webp"
                         alt="Corporate Video"
                         class="h-full w-full object-cover transition duration-700 group-hover:scale-105">
@@ -744,7 +744,7 @@ include "./navbar.php"
 
                 <div class="relative aspect-[4/3] overflow-hidden bg-[#171a1d]">
 
-                    <img
+                    <img loading="lazy"
                         src="./assets/work/video-2.webp"
                         alt="Promotional Video"
                         class="h-full w-full object-cover transition duration-700 group-hover:scale-105">
@@ -783,7 +783,7 @@ include "./navbar.php"
 
                 <div class="relative aspect-[4/3] overflow-hidden bg-[#171a1d]">
 
-                    <img
+                    <img loading="lazy"
                         src="./assets/work/video-3.webp"
                         alt="Social Media Reel"
                         class="h-full w-full object-cover transition duration-700 group-hover:scale-105">

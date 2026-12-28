@@ -83,7 +83,7 @@
           <div
             class="brand-logo flex h-[125px] w-[285px] flex-none items-center justify-center border-r border-[#e2e2dd] px-12 sm:h-[135px] sm:w-[310px] sm:px-14 lg:h-[125px] lg:w-[285px] lg:px-12">
 
-            <img
+            <img loading="lazy"
               src="./assets/meridianLogo.webp"
               alt="Meridian Logo"
               class="max-h-14 max-w-[180px] object-contain">
@@ -98,7 +98,7 @@
           <div
             class="brand-logo flex h-[125px] w-[285px] flex-none items-center justify-center border-r border-[#e2e2dd] px-12 sm:h-[135px] sm:w-[310px] sm:px-14 lg:h-[125px] lg:w-[285px] lg:px-12">
 
-            <img
+            <img loading="lazy"
               src="./assets/nandiInternationalLogo.webp"
               alt="Nandi International Logo"
               class="max-h-14 max-w-[180px] object-contain">
@@ -113,7 +113,7 @@
           <div
             class="brand-logo flex h-[125px] w-[285px] flex-none items-center justify-center border-r border-[#e2e2dd] px-12 sm:h-[135px] sm:w-[310px] sm:px-14 lg:h-[125px] lg:w-[285px] lg:px-12">
 
-            <img
+            <img loading="lazy"
               src="./assets/rapidiseLogo.webp"
               alt="Rapidise Logo"
               class="max-h-14 max-w-[180px] object-contain">
@@ -128,7 +128,7 @@
           <div
             class="brand-logo flex h-[125px] w-[285px] flex-none items-center justify-center border-r border-[#e2e2dd] px-12 sm:h-[135px] sm:w-[310px] sm:px-14 lg:h-[125px] lg:w-[285px] lg:px-12">
 
-            <img
+            <img loading="lazy"
               src="./assets/ecdipluslogo.webp"
               alt="ECDIS Plus Logo"
               class="max-h-14 max-w-[180px] object-contain">
@@ -143,7 +143,7 @@
           <div
             class="brand-logo flex h-[125px] w-[285px] flex-none items-center justify-center border-r border-[#e2e2dd] px-12 sm:h-[135px] sm:w-[310px] sm:px-14 lg:h-[125px] lg:w-[285px] lg:px-12">
 
-            <img
+            <img loading="lazy"
               src="./assets/aryanclient1.webp"
               alt="Aryan Devcon Logo"
               class="max-h-14 max-w-[180px] object-contain">
@@ -158,7 +158,7 @@
           <div
             class="brand-logo flex h-[125px] w-[285px] flex-none items-center justify-center border-r border-[#e2e2dd] px-12 sm:h-[135px] sm:w-[310px] sm:px-14 lg:h-[125px] lg:w-[285px] lg:px-12">
 
-            <img
+            <img loading="lazy"
               src="./assets/finelogo.webp"
               alt="Fine Logo"
               class="max-h-14 max-w-[180px] object-contain">
@@ -173,7 +173,7 @@
           <div
             class="brand-logo flex h-[125px] w-[285px] flex-none items-center justify-center border-r border-[#e2e2dd] px-12 sm:h-[135px] sm:w-[310px] sm:px-14 lg:h-[125px] lg:w-[285px] lg:px-12">
 
-            <img
+            <img loading="lazy"
               src="./assets/samalaLogo.webp"
               alt="Samala Logo"
               class="max-h-14 max-w-[180px] object-contain">
@@ -351,7 +351,7 @@
           <div
             class="absolute inset-0 z-0 opacity-0 transition-opacity duration-500 ease-out group-hover:opacity-100">
 
-            <img
+            <img loading="lazy"
               src="./assets/commercial2.webp"
               alt="Commercial Ads"
               class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" />
@@ -400,7 +400,7 @@
 
           <div class="absolute inset-0 z-0 opacity-0 transition-opacity duration-500 ease-out group-hover:opacity-100">
 
-            <img
+            <img loading="lazy"
               src="./assets/SMM.jpg"
               alt="Social Media Marketing"
               class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" />
@@ -448,7 +448,7 @@
 
           <div class="absolute inset-0 z-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
 
-            <img
+            <img loading="lazy"
               src="./assets/SEO.png"
               alt="SEO"
               class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" />
@@ -494,7 +494,7 @@
 
           <div class="absolute inset-0 z-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
 
-            <img
+            <img loading="lazy"
               src="./assets/website.webp"
               alt="Website Development"
               class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" />
@@ -540,7 +540,7 @@
 
           <div class="absolute inset-0 z-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
 
-            <img
+            <img loading="lazy"
               src="./assets/video&marketing.webp"
               alt="Video and Media Production"
               class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" />
@@ -588,7 +588,7 @@
 
           <div class="absolute inset-0 z-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
 
-            <img
+            <img loading="lazy"
               src="./assets/performance&marketing.jpg"
               alt="Performance Marketing"
               class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" />
@@ -636,7 +636,7 @@
 
           <div class="absolute inset-0 z-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
 
-            <img
+            <img loading="lazy"
               src="./assets/animation.avif"
               alt="Animated Videos"
               class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" />
@@ -682,7 +682,7 @@
 
           <div class="absolute inset-0 z-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
 
-            <img
+            <img loading="lazy"
               src="./assets/graphicdesign.webp"
               alt="Creative and Branding"
               class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" />
@@ -743,7 +743,7 @@
     <div
       class="pointer-events-none absolute inset-0">
 
-      <img
+      <img loading="lazy"
         src="./assets/backend.jpg"
         alt=""
         class="absolute right-0 top-0 h-full w-full object-cover opacity-10 lg:w-[65%]" />
@@ -1529,13 +1529,14 @@
         <!-- Video 1: large hero -->
         <div
           data-bts-video
-          data-src="./reel/reel-1.mp4"
+          data-src="./reel/showreel-1.mp4"
           class="reveal group relative col-span-1 row-span-1 md:col-span-2 md:row-span-2 aspect-video md:aspect-auto h-full w-full overflow-hidden rounded-2xl border border-[#2a2d30] cursor-pointer bg-[#141518]">
           <video
             data-preview
             class="absolute inset-0 h-full w-full object-cover opacity-90 transition duration-700 ease-out group-hover:scale-105 group-hover:opacity-100"
-            src="./reel/reel-1.mp4"
-            muted loop playsinline preload="metadata"></video>
+            src="./reel/showreel-1.mp4"
+            poster="./assets/posters/showreel-1.webp"
+            muted loop playsinline preload="none"></video>
           <div class="absolute inset-0 bg-gradient-to-t from-[#0a0a0f]/85 via-[#0a0a0f]/10 to-transparent"></div>
           <div class="absolute inset-0 flex items-center justify-center">
             <span class="flex h-14 w-14 sm:h-16 sm:w-16 md:h-20 md:w-20 items-center justify-center rounded-full bg-[#f28a24]/95 text-[#0a0a0f] shadow-[0_0_0_8px_rgba(242,138,36,0.15)] transition-transform duration-300 group-hover:scale-110">
@@ -1553,13 +1554,14 @@
         <!-- Video 2 -->
         <div
           data-bts-video
-          data-src="./assets/work/bts-2.mp4"
+          data-src="./assets/work/shoot-2.mp4"
           class="reveal reveal-delay-1 group relative col-span-1 row-span-1 aspect-video md:aspect-auto h-full w-full overflow-hidden rounded-2xl border border-[#2a2d30] cursor-pointer bg-[#141518]">
           <video
             data-preview
             class="absolute inset-0 h-full w-full object-cover opacity-90 transition duration-700 ease-out group-hover:scale-105 group-hover:opacity-100"
-            src="./assets/work/bts-2.mp4"
-            muted loop playsinline preload="metadata"></video>
+            src="./assets/work/shoot-2.mp4"
+            poster="./assets/posters/shoot-2.webp"
+            muted loop playsinline preload="none"></video>
           <div class="absolute inset-0 bg-gradient-to-t from-[#0a0a0f]/80 via-[#0a0a0f]/5 to-transparent"></div>
           <div class="absolute inset-0 flex items-center justify-center">
             <span class="flex h-10 w-10 sm:h-11 sm:w-11 md:h-12 md:w-12 items-center justify-center rounded-full bg-[#f28a24]/95 text-[#0a0a0f] transition-transform duration-300 group-hover:scale-110">
@@ -1576,13 +1578,14 @@
         <!-- Video 3 -->
         <div
           data-bts-video
-          data-src="./assets/work/bts-4.mp4"
+          data-src="./assets/work/shoot-4.mp4"
           class="reveal reveal-delay-2 group relative col-span-1 row-span-1 aspect-video md:aspect-auto h-full w-full overflow-hidden rounded-2xl border border-[#2a2d30] cursor-pointer bg-[#141518]">
           <video
             data-preview
             class="absolute inset-0 h-full w-full object-cover opacity-90 transition duration-700 ease-out group-hover:scale-105 group-hover:opacity-100"
-            src="./assets/work/bts-4.mp4"
-            muted loop playsinline preload="metadata"></video>
+            src="./assets/work/shoot-4.mp4"
+            poster="./assets/posters/shoot-4.webp"
+            muted loop playsinline preload="none"></video>
           <div class="absolute inset-0 bg-gradient-to-t from-[#0a0a0f]/80 via-[#0a0a0f]/5 to-transparent"></div>
           <div class="absolute inset-0 flex items-center justify-center">
             <span class="flex h-10 w-10 sm:h-11 sm:w-11 md:h-12 md:w-12 items-center justify-center rounded-full bg-[#f28a24]/95 text-[#0a0a0f] transition-transform duration-300 group-hover:scale-110">
@@ -1599,13 +1602,14 @@
         <!-- Video 4: tall -->
         <div
           data-bts-video
-          data-src="./assets/work/bts-1.mp4"
+          data-src="./assets/work/shoot-1.mp4"
           class="reveal reveal-delay-3 group relative col-span-1 row-span-1 md:row-span-2 aspect-video md:aspect-auto h-full w-full overflow-hidden rounded-2xl border border-[#2a2d30] cursor-pointer bg-[#141518]">
           <video
             data-preview
             class="absolute inset-0 h-full w-full object-cover opacity-90 transition duration-700 ease-out group-hover:scale-105 group-hover:opacity-100"
-            src="./assets/work/bts-1.mp4"
-            muted loop playsinline preload="metadata"></video>
+            src="./assets/work/shoot-1.mp4"
+            poster="./assets/posters/shoot-1.webp"
+            muted loop playsinline preload="none"></video>
           <div class="absolute inset-0 bg-gradient-to-t from-[#0a0a0f]/85 via-[#0a0a0f]/10 to-transparent"></div>
           <div class="absolute inset-0 flex items-center justify-center">
             <span class="flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center rounded-full bg-[#f28a24]/95 text-[#0a0a0f] transition-transform duration-300 group-hover:scale-110">
@@ -1623,13 +1627,14 @@
         <!-- Video 5: wide -->
         <div
           data-bts-video
-          data-src="./assets/work/bts-3.mp4"
+          data-src="./assets/work/shoot-3.mp4"
           class="reveal group relative col-span-1 row-span-1 md:col-span-2 aspect-video md:aspect-auto h-full w-full overflow-hidden rounded-2xl border border-[#2a2d30] cursor-pointer bg-[#141518]">
           <video
             data-preview
             class="absolute inset-0 h-full w-full object-cover opacity-90 transition duration-700 ease-out group-hover:scale-105 group-hover:opacity-100"
-            src="./assets/work/bts-3.mp4"
-            muted loop playsinline preload="metadata"></video>
+            src="./assets/work/shoot-3.mp4"
+            poster="./assets/posters/shoot-3.webp"
+            muted loop playsinline preload="none"></video>
           <div class="absolute inset-0 bg-gradient-to-t from-[#0a0a0f]/85 via-[#0a0a0f]/10 to-transparent"></div>
           <div class="absolute inset-0 flex items-center justify-center">
             <span class="flex h-12 w-12 sm:h-14 sm:w-14 md:h-16 md:w-16 items-center justify-center rounded-full bg-[#f28a24]/95 text-[#0a0a0f] transition-transform duration-300 group-hover:scale-110">
@@ -1647,13 +1652,14 @@
         <!-- Video 6 -->
         <div
           data-bts-video
-          data-src="./reel/reel-4.mp4"
+          data-src="./reel/showreel-4.mp4"
           class="reveal reveal-delay-1 group relative col-span-1 row-span-1 aspect-video md:aspect-auto h-full w-full overflow-hidden rounded-2xl border border-[#2a2d30] cursor-pointer bg-[#141518]">
           <video
             data-preview
             class="absolute inset-0 h-full w-full object-cover opacity-90 transition duration-700 ease-out group-hover:scale-105 group-hover:opacity-100"
-            src="./reel/reel-4.mp4"
-            muted loop playsinline preload="metadata"></video>
+            src="./reel/showreel-4.mp4"
+            poster="./assets/posters/showreel-4.webp"
+            muted loop playsinline preload="none"></video>
           <div class="absolute inset-0 bg-gradient-to-t from-[#0a0a0f]/80 via-[#0a0a0f]/5 to-transparent"></div>
           <div class="absolute inset-0 flex items-center justify-center">
             <span class="flex h-10 w-10 sm:h-11 sm:w-11 md:h-12 md:w-12 items-center justify-center rounded-full bg-[#f28a24]/95 text-[#0a0a0f] transition-transform duration-300 group-hover:scale-110">
@@ -1669,13 +1675,14 @@
         <!-- Video 6 -->
         <div
           data-bts-video
-          data-src="./reel/reel-5.mp4"
+          data-src="./reel/showreel-5.mp4"
           class="reveal reveal-delay-2 group relative col-span-1 row-span-1 aspect-video md:aspect-auto h-full w-full overflow-hidden rounded-2xl border border-[#2a2d30] cursor-pointer bg-[#141518]">
           <video
             data-preview
             class="absolute inset-0 h-full w-full object-cover opacity-90 transition duration-700 ease-out group-hover:scale-105 group-hover:opacity-100"
-            src="./reel/reel-5.mp4"
-            muted loop playsinline preload="metadata"></video>
+            src="./reel/showreel-5.mp4"
+            poster="./assets/posters/showreel-5.webp"
+            muted loop playsinline preload="none"></video>
           <div class="absolute inset-0 bg-gradient-to-t from-[#0a0a0f]/80 via-[#0a0a0f]/5 to-transparent"></div>
           <div class="absolute inset-0 flex items-center justify-center">
             <span class="flex h-10 w-10 sm:h-11 sm:w-11 md:h-12 md:w-12 items-center justify-center rounded-full bg-[#f28a24]/95 text-[#0a0a0f] transition-transform duration-300 group-hover:scale-110">

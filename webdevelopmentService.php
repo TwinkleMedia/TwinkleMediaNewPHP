@@ -330,8 +330,8 @@ include "./navbar.php"
         <!-- Image -->
         <div class="reveal flex items-center justify-center lg:justify-end">
 
-            <img
-                src="./assets/website.png"
+            <img loading="lazy"
+                src="./assets/website-art.webp"
                 alt="Professional Website Development"
                 class="h-auto w-full max-w-[520px] object-contain">
 
@@ -527,7 +527,7 @@ include "./navbar.php"
 
                 <div class="aspect-[4/3] overflow-hidden bg-[#f7f7f4]">
 
-                    <img
+                    <img loading="lazy"
                         src="./assets/work/web-1.webp"
                         alt="Ship Crew Consultant website"
                         class="h-full w-full object-cover object-top transition duration-700 group-hover:scale-105">
@@ -557,7 +557,7 @@ include "./navbar.php"
 
                 <div class="aspect-[4/3] overflow-hidden bg-[#f7f7f4]">
 
-                    <img
+                    <img loading="lazy"
                         src="./assets/work/web-2.webp"
                         alt="Samala Online Store website"
                         class="h-full w-full object-cover object-top transition duration-700 group-hover:scale-105">
@@ -587,7 +587,7 @@ include "./navbar.php"
 
                 <div class="aspect-[4/3] overflow-hidden bg-[#f7f7f4]">
 
-                    <img
+                    <img loading="lazy"
                         src="./assets/work/web-3.webp"
                         alt="Energy Auditors Study Centre website"
                         class="h-full w-full object-cover object-top transition duration-700 group-hover:scale-105">

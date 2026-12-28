@@ -69,7 +69,7 @@ include "./navbar.php"
         <div class="reveal flex w-full items-center justify-center lg:w-[44%] lg:justify-end">
 
             <img
-                src="./assets/performance@market.png"
+                src="./assets/performance-hero.webp"
                 alt="Performance Marketing Services"
                 class="h-auto w-[85%] max-w-[660px] object-contain lg:w-[100%]">
 

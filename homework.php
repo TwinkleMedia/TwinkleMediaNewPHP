@@ -98,7 +98,7 @@
 
         <!-- Image -->
         <div class="relative aspect-[1.42/1] w-full overflow-hidden bg-[#ececea]">
-          <img
+          <img loading="lazy"
             src="./assets/work/project-1.webp"
             alt="Website development project"
             class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
@@ -135,7 +135,7 @@
       >
 
         <div class="relative aspect-[1.42/1] w-full overflow-hidden bg-[#ececea]">
-          <img
+          <img loading="lazy"
             src="./assets/work/project-2.webp"
             alt="Branding project"
             class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
@@ -173,7 +173,7 @@
       >
 
         <div class="relative aspect-[1.42/1] w-full overflow-hidden bg-[#ececea]">
-          <img
+          <img loading="lazy"
             src="./assets/work/project-3.webp"
             alt="Social media project"
             class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
@@ -211,7 +211,7 @@
       >
 
         <div class="relative aspect-[1.42/1] w-full overflow-hidden bg-[#ececea]">
-          <img
+          <img loading="lazy"
             src="./assets/work/project-4.webp"
             alt="Commercial advertising project"
             class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
@@ -249,7 +249,7 @@
       >
 
         <div class="relative aspect-[1.42/1] w-full overflow-hidden bg-[#ececea]">
-          <img
+          <img loading="lazy"
             src="./assets/work/project-5.webp"
             alt="Video production project"
             class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
@@ -287,7 +287,7 @@
       >
 
         <div class="relative aspect-[1.42/1] w-full overflow-hidden bg-[#ececea]">
-          <img
+          <img loading="lazy"
             src="./assets/work/project-6.webp"
             alt="Digital campaign project"
             class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"

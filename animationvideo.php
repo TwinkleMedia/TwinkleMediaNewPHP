@@ -244,11 +244,12 @@
                     muted
                     loop
                     playsinline
-                    preload="metadata"
+                    preload="none"
+                    poster="./assets/posters/animated-1.webp"
                     controls>
 
                     <source
-                        src="./assets/work/animation-1.mp4"
+                        src="./assets/work/animated-1.mp4"
                         type="video/mp4">
 
                     Your browser does not support the video tag.
@@ -300,11 +301,12 @@
                     muted
                     loop
                     playsinline
-                    preload="metadata"
+                    preload="none"
+                    poster="./assets/posters/animated-2.webp"
                     controls>
 
                     <source
-                        src="./assets/work/animation-2.mp4"
+                        src="./assets/work/animated-2.mp4"
                         type="video/mp4">
 
                     Your browser does not support the video tag.
@@ -353,11 +355,12 @@
                     muted
                     loop
                     playsinline
-                    preload="metadata"
+                    preload="none"
+                    poster="./assets/posters/animated-3.webp"
                     controls>
 
                     <source
-                        src="./assets/work/animation-3.mp4"
+                        src="./assets/work/animated-3.mp4"
                         type="video/mp4">
 
                     Your browser does not support the video tag.
@@ -406,11 +409,12 @@
                     muted
                     loop
                     playsinline
-                    preload="metadata"
+                    preload="none"
+                    poster="./assets/posters/animated-4.webp"
                     controls>
 
                     <source
-                        src="./assets/work/animation-4.mp4"
+                        src="./assets/work/animated-4.mp4"
                         type="video/mp4">
 
                     Your browser does not support the video tag.
@@ -459,11 +463,12 @@
                     muted
                     loop
                     playsinline
-                    preload="metadata"
+                    preload="none"
+                    poster="./assets/posters/animated-5.webp"
                     controls>
 
                     <source
-                        src="./assets/work/animation-5.mp4"
+                        src="./assets/work/animated-5.mp4"
                         type="video/mp4">
 
                     Your browser does not support the video tag.

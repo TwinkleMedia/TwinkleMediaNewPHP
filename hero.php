@@ -11,6 +11,12 @@
        BACKGROUND VIDEO
   ================================================== -->
 
+  <!-- Photo shows at once; the video fades in over it when ready -->
+  <picture>
+    <source media="(max-width: 767px)" srcset="./assets/posters/hero-mobile.webp">
+    <img src="./assets/posters/hero-desktop.webp" alt="" fetchpriority="high" class="absolute inset-0 h-full w-full object-cover">
+  </picture>
+
   <video
     class="absolute inset-0 h-full w-full object-cover"
     autoplay
@@ -20,10 +26,8 @@
     preload="metadata"
   >
 
-    <source
-      src="./assets/bgvideo.mp4"
-      type="video/mp4"
-    />
+    <source src="./assets/hero-mobile.mp4" type="video/mp4" media="(max-width: 767px)" />
+    <source src="./assets/hero-desktop.mp4" type="video/mp4" />
 
     Your browser does not support the video tag.
 

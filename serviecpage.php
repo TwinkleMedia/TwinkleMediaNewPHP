@@ -64,23 +64,23 @@
           
           
           <div class="min-w-full">
-              <img
-                src="./assets/website.png"
+              <img loading="lazy"
+                src="./assets/website-art.webp"
                 alt="SEO Services"
                 class="h-[360px] w-full object-contain p-4 sm:h-[340px] lg:h-[380px]"
               >
             </div>
 
             <div class="min-w-full">
-              <img
-                src="./assets/graphics-removebg-preview.png"
+              <img loading="lazy"
+                src="./assets/graphics-wheel.webp"
                 alt="PPC Services"
                 class="h-[460px] w-full object-contain p-4 sm:h-[340px] lg:h-[380px]"
               >
             </div>
 
             <div class="min-w-full">
-              <img
+              <img loading="lazy"
                 src="./assets/seo.webp"
                 alt="Social Media Marketing Services"
                 class="h-[460px] w-full object-contain p-4 sm:h-[340px] lg:h-[380px]"
@@ -182,7 +182,7 @@
     <div
       class="absolute inset-0 z-0 opacity-0 transition-opacity duration-500 ease-out group-hover:opacity-100">
 
-      <img
+      <img loading="lazy"
         src="./assets/commercial2.webp"
         alt="Commercial Ads"
         class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" />
@@ -231,7 +231,7 @@
 
     <div class="absolute inset-0 z-0 opacity-0 transition-opacity duration-500 ease-out group-hover:opacity-100">
 
-      <img
+      <img loading="lazy"
         src="./assets/SMM.jpg"
         alt="Social Media Marketing"
         class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" />
@@ -279,7 +279,7 @@
 
     <div class="absolute inset-0 z-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
 
-      <img
+      <img loading="lazy"
         src="./assets/SEO.png"
         alt="SEO"
         class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" />
@@ -325,7 +325,7 @@
 
     <div class="absolute inset-0 z-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
 
-      <img
+      <img loading="lazy"
         src="./assets/website.webp"
         alt="Website Development"
         class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" />
@@ -371,7 +371,7 @@
 
     <div class="absolute inset-0 z-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
 
-      <img
+      <img loading="lazy"
         src="./assets/video&marketing.webp"
         alt="Video and Media Production"
         class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" />
@@ -419,7 +419,7 @@
 
     <div class="absolute inset-0 z-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
 
-      <img
+      <img loading="lazy"
         src="./assets/performance&marketing.jpg"
         alt="Performance Marketing"
         class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" />
@@ -467,7 +467,7 @@
 
     <div class="absolute inset-0 z-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
 
-      <img
+      <img loading="lazy"
         src="./assets/animation.avif"
         alt="Animated Videos"
         class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" />
@@ -513,7 +513,7 @@
 
     <div class="absolute inset-0 z-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
 
-      <img
+      <img loading="lazy"
         src="./assets/graphicdesign.webp"
         alt="Creative and Branding"
         class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" />

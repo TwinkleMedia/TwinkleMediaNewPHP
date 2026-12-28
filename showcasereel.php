@@ -55,13 +55,13 @@
           <video
             class="reel-video absolute inset-0 h-full w-full object-cover"
             playsinline
-            autoplay
             muted
             loop
-            preload="metadata"
+            preload="none"
+            poster="./assets/posters/showreel-1.webp"
           >
             <source
-              src="./reel/reel-1.mp4"
+              src="./reel/showreel-1.mp4"
               type="video/mp4"
             >
           </video>
@@ -174,14 +174,14 @@
           <video
             class="reel-video absolute inset-0 h-full w-full object-cover"
             playsinline
-            autoplay
             muted
             loop
-            preload="metadata"
+            preload="none"
+            poster="./assets/posters/showreel-2.webp"
           >
 
             <source
-              src="./reel/reel-2.mp4"
+              src="./reel/showreel-2.mp4"
               type="video/mp4"
             >
 
@@ -281,14 +281,14 @@
           <video
             class="reel-video absolute inset-0 h-full w-full object-cover"
             playsinline
-            autoplay
             muted
             loop
-            preload="metadata"
+            preload="none"
+            poster="./assets/posters/showreel-3.webp"
           >
 
             <source
-              src="./reel/reel-3.mp4"
+              src="./reel/showreel-3.mp4"
               type="video/mp4"
             >
 
@@ -388,14 +388,14 @@
           <video
             class="reel-video absolute inset-0 h-full w-full object-cover"
             playsinline
-            autoplay
             muted
             loop
-            preload="metadata"
+            preload="none"
+            poster="./assets/posters/showreel-4.webp"
           >
 
             <source
-              src="./reel/reel-4.mp4"
+              src="./reel/showreel-4.mp4"
               type="video/mp4"
             >
 
@@ -495,14 +495,14 @@
           <video
             class="reel-video absolute inset-0 h-full w-full object-cover"
             playsinline
-            autoplay
             muted
             loop
-            preload="metadata"
+            preload="none"
+            poster="./assets/posters/showreel-5.webp"
           >
 
             <source
-              src="./reel/reel-5.mp4"
+              src="./reel/showreel-5.mp4"
               type="video/mp4"
             >
 
@@ -680,6 +680,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
       if (video.paused) {
 
+        delete card.dataset.stopped;
+
         video.play()
           .then(function () {
 
@@ -699,6 +701,8 @@ document.addEventListener("DOMContentLoaded", function () {
       } else {
 
         video.pause();
+
+        card.dataset.stopped = "1";
 
         playIcon.classList.remove("hidden");
 
@@ -819,24 +823,41 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
   /* ==========================================
-     START ALL VIDEOS
-     
-     Autoplay is muted so mobile browsers
-     allow the videos to start automatically.
+     LOAD AND PLAY ONLY WHAT IS ON SCREEN
+
+     A reel starts (muted) when most of it is
+     visible and stops when it leaves the screen.
+     A reel paused by the visitor stays paused.
   ========================================== */
 
-  cards.forEach(function (card) {
+  const setIcons = function (card, playing) {
+    card.querySelector(".play-icon").classList.toggle("hidden", playing);
+    card.querySelector(".pause-icon").classList.toggle("hidden", !playing);
+    card.querySelector(".reel-play").setAttribute("aria-label", playing ? "Pause reel" : "Play reel");
+  };
 
-    const video = card.querySelector(".reel-video");
+  const reelObserver = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      const card = entry.target;
+      const video = card.querySelector(".reel-video");
 
-    video.muted = true;
-
-    video.play().catch(function (error) {
-
-      console.log("Autoplay waiting for browser permission:", error);
-
+      if (entry.isIntersecting) {
+        if (card.dataset.stopped) return;
+        video.play()
+          .then(function () { setIcons(card, true); })
+          .catch(function () { setIcons(card, false); });
+      } else if (!video.paused) {
+        video.pause();
+      }
     });
+  }, { threshold: 0.5 });
 
+  cards.forEach(function (card) {
+    const video = card.querySelector(".reel-video");
+    video.muted = true;
+    setIcons(card, false);
+
+    reelObserver.observe(card);
   });
 
 });

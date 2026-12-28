@@ -336,7 +336,7 @@
             <!-- Image -->
             <div class="reveal flex items-center justify-center lg:justify-end">
 
-                <img
+                <img loading="lazy"
                     src="./assets/creativeBrand.webp"
                     alt="Creative Branding"
                     class="h-auto w-full max-w-[520px] object-contain rounded-2xl">
@@ -531,7 +531,7 @@
 
                     <div class="aspect-[4/3] overflow-hidden">
 
-                        <img
+                        <img loading="lazy"
                             src="./assets/work/creative-1.webp"
                             alt="Nandi Choco Filling – Product Creative"
                             class="h-full w-full object-cover transition duration-500 group-hover:scale-105">
@@ -560,7 +560,7 @@
 
                     <div class="aspect-[4/3] overflow-hidden">
 
-                        <img
+                        <img loading="lazy"
                             src="./assets/work/creative-2.webp"
                             alt="Real Estate Explainer – Infographic"
                             class="h-full w-full object-cover transition duration-500 group-hover:scale-105">
@@ -589,7 +589,7 @@
 
                     <div class="aspect-[4/3] overflow-hidden">
 
-                        <img
+                        <img loading="lazy"
                             src="./assets/work/creative-3.webp"
                             alt="Nandi Bread Improver – Social Media"
                             class="h-full w-full object-cover transition duration-500 group-hover:scale-105">
@@ -618,7 +618,7 @@
 
                     <div class="aspect-[4/3] overflow-hidden">
 
-                        <img
+                        <img loading="lazy"
                             src="./assets/work/creative-4.webp"
                             alt="Eksa Spices Campaign – Food Brand"
                             class="h-full w-full object-cover transition duration-500 group-hover:scale-105">
@@ -647,7 +647,7 @@
 
                     <div class="aspect-[4/3] overflow-hidden">
 
-                        <img
+                        <img loading="lazy"
                             src="./assets/work/creative-5.webp"
                             alt="Divyam Cafe – Restaurant"
                             class="h-full w-full object-cover transition duration-500 group-hover:scale-105">
@@ -676,7 +676,7 @@
 
                     <div class="aspect-[4/3] overflow-hidden">
 
-                        <img
+                        <img loading="lazy"
                             src="./assets/work/creative-6.webp"
                             alt="Strawberry Milkshake Postcard – Creative Design"
                             class="h-full w-full object-cover transition duration-500 group-hover:scale-105">

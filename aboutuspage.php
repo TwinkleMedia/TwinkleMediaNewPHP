@@ -76,7 +76,7 @@
 
         <!-- swap this img for your own artwork/photo -->
         <img
-          src="./assets/digitalwebsite1.webp"
+          src="./assets/about-head.webp"
           alt="Twinkle Media Hub — digital marketing services"
           class="relative z-10 w-full h-full object-contain"
           onerror="this.style.display='none'"

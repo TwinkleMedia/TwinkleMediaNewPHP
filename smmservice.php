@@ -121,7 +121,7 @@
             <div class="reveal flex w-full items-center justify-center lg:w-[44%] lg:justify-end">
 
                 <video
-                    src="./assets/smm.mp4"
+                    src="./assets/social-loop.mp4"
                     poster="./assets/smm-poster.jpg"
                     aria-label="Social Media Marketing Agency in Navi Mumbai"
                     autoplay muted loop playsinline

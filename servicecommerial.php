@@ -239,7 +239,7 @@
 
         <div data-gallery-img data-src="./assets/work/commercial-1.webp"
           class="reveal group relative col-span-2 row-span-2 overflow-hidden rounded-2xl border border-[#2a2d30] cursor-pointer bg-[#141518]">
-          <img src="./assets/work/commercial-1.webp" alt="Commercial shoot"
+          <img loading="lazy" src="./assets/work/commercial-1.webp" alt="Commercial shoot"
             class="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
             onerror="this.style.display='none'">
           <div class="absolute inset-0 bg-gradient-to-t from-[#0a0a0f]/70 via-transparent to-transparent"></div>
@@ -254,7 +254,7 @@
 
         <div data-gallery-img data-src="./assets/work/commercial-2.webp"
           class="reveal reveal-delay-1 group relative overflow-hidden rounded-2xl border border-[#2a2d30] cursor-pointer bg-[#141518]">
-          <img src="./assets/work/commercial-2.webp" alt="Commercial shoot"
+          <img loading="lazy" src="./assets/work/commercial-2.webp" alt="Commercial shoot"
             class="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
             onerror="this.style.display='none'">
           <div class="absolute inset-0 bg-gradient-to-t from-[#0a0a0f]/60 via-transparent to-transparent"></div>
@@ -262,7 +262,7 @@
 
         <div data-gallery-img data-src="./assets/work/commercial-3.webp"
           class="reveal reveal-delay-2 group relative overflow-hidden rounded-2xl border border-[#2a2d30] cursor-pointer bg-[#141518]">
-          <img src="./assets/work/commercial-3.webp" alt="Commercial shoot"
+          <img loading="lazy" src="./assets/work/commercial-3.webp" alt="Commercial shoot"
             class="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
             onerror="this.style.display='none'">
           <div class="absolute inset-0 bg-gradient-to-t from-[#0a0a0f]/60 via-transparent to-transparent"></div>
@@ -270,7 +270,7 @@
 
         <div data-gallery-img data-src="./assets/work/commercial-4.webp"
           class="reveal reveal-delay-3 group relative overflow-hidden rounded-2xl border border-[#2a2d30] cursor-pointer bg-[#141518]">
-          <img src="./assets/work/commercial-4.webp" alt="Commercial shoot"
+          <img loading="lazy" src="./assets/work/commercial-4.webp" alt="Commercial shoot"
             class="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
             onerror="this.style.display='none'">
           <div class="absolute inset-0 bg-gradient-to-t from-[#0a0a0f]/60 via-transparent to-transparent"></div>
@@ -278,7 +278,7 @@
 
         <div data-gallery-img data-src="./assets/work/commercial-5.webp"
           class="reveal reveal-delay-4 group relative overflow-hidden rounded-2xl border border-[#2a2d30] cursor-pointer bg-[#141518]">
-          <img src="./assets/work/commercial-5.webp" alt="Commercial shoot"
+          <img loading="lazy" src="./assets/work/commercial-5.webp" alt="Commercial shoot"
             class="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
             onerror="this.style.display='none'">
           <div class="absolute inset-0 bg-gradient-to-t from-[#0a0a0f]/60 via-transparent to-transparent"></div>
@@ -286,7 +286,7 @@
 
         <div data-gallery-img data-src="./assets/work/commercial-6.webp"
           class="reveal reveal-delay-5 group relative col-span-2 overflow-hidden rounded-2xl border border-[#2a2d30] cursor-pointer bg-[#141518]">
-          <img src="./assets/work/commercial-6.webp" alt="Commercial shoot"
+          <img loading="lazy" src="./assets/work/commercial-6.webp" alt="Commercial shoot"
             class="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
             onerror="this.style.display='none'">
           <div class="absolute inset-0 bg-gradient-to-t from-[#0a0a0f]/60 via-transparent to-transparent"></div>
@@ -294,7 +294,7 @@
 
         <div data-gallery-img data-src="./assets/work/commercial-7.webp"
           class="reveal reveal-delay-5 group relative col-span-2 overflow-hidden rounded-2xl border border-[#2a2d30] cursor-pointer bg-[#141518]">
-          <img src="./assets/work/commercial-7.webp" alt="Commercial shoot"
+          <img loading="lazy" src="./assets/work/commercial-7.webp" alt="Commercial shoot"
             class="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
             onerror="this.style.display='none'">
           <div class="absolute inset-0 bg-gradient-to-t from-[#0a0a0f]/60 via-transparent to-transparent"></div>
