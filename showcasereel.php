@@ -58,6 +58,234 @@
             muted
             loop
             preload="none"
+            poster="./assets/posters/showreel-6.webp"
+          >
+            <source
+              src="./reel/showreel-6.mp4"
+              type="video/mp4"
+            >
+          </video>
+
+
+          <!-- Overlay -->
+
+          <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black via-black/20 to-black/5"></div>
+
+
+          <!-- Play / Pause -->
+
+          <button
+            type="button"
+            class="reel-play absolute right-4 top-4 z-20 flex h-11 w-11 items-center justify-center rounded-full border border-white/60 bg-black/10 text-white backdrop-blur-[2px] transition-all duration-300 hover:border-white hover:bg-white hover:text-black"
+            aria-label="Pause reel"
+          >
+
+            <!-- Play -->
+
+            <svg
+              class="play-icon hidden h-4 w-4 translate-x-[1px]"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+            >
+              <path d="M8 5v14l11-7z"></path>
+            </svg>
+
+
+            <!-- Pause -->
+
+            <svg
+              class="pause-icon h-4 w-4"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+            >
+              <path d="M7 5h4v14H7zM13 5h4v14h-4z"></path>
+            </svg>
+
+          </button>
+
+
+          <!-- Audio -->
+
+          <button
+            type="button"
+            class="reel-audio absolute right-4 top-16 z-20 flex h-10 w-10 items-center justify-center rounded-full border border-white/40 bg-black/20 text-white backdrop-blur-[2px] transition-all duration-300 hover:border-white hover:bg-white hover:text-black"
+            aria-label="Enable sound"
+          >
+
+            <!-- Muted -->
+
+            <svg
+              class="mute-icon h-4 w-4"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+            >
+              <path d="M11 5L6 9H3v6h3l5 4V5z"></path>
+              <path d="M19 9l-4 6"></path>
+              <path d="M15 9l4 6"></path>
+            </svg>
+
+
+            <!-- Sound -->
+
+            <svg
+              class="sound-icon hidden h-4 w-4"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+            >
+              <path d="M11 5L6 9H3v6h3l5 4V5z"></path>
+              <path d="M15.5 8.5a5 5 0 010 7"></path>
+              <path d="M18 6a8.5 8.5 0 010 12"></path>
+            </svg>
+
+          </button>
+
+
+          <!-- Content -->
+
+          <div class="absolute bottom-0 left-0 z-10 w-full p-5 sm:p-6">
+
+            <h3 class="font-serif text-[23px] leading-[1.1] tracking-[-0.02em] text-white sm:text-[25px]">
+              Share Se Kamai Kaise Hoti Hai?
+            </h3>
+
+            <p class="mt-3 text-[9px] font-medium uppercase tracking-[0.18em] text-[#b5b8ba]">
+              Finance Explainer · 40s
+            </p>
+
+          </div>
+
+        </article>
+
+
+        <article
+          class="reel-card group relative h-[500px] w-[280px] flex-none snap-start overflow-hidden bg-black sm:h-[560px] sm:w-[330px] lg:h-[505px] lg:w-[285px]"
+          data-index="1"
+        >
+
+          <video
+            class="reel-video absolute inset-0 h-full w-full object-cover"
+            playsinline
+            muted
+            loop
+            preload="none"
+            poster="./assets/posters/showreel-7.webp"
+          >
+            <source
+              src="./reel/showreel-7.mp4"
+              type="video/mp4"
+            >
+          </video>
+
+
+          <!-- Overlay -->
+
+          <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black via-black/20 to-black/5"></div>
+
+
+          <!-- Play / Pause -->
+
+          <button
+            type="button"
+            class="reel-play absolute right-4 top-4 z-20 flex h-11 w-11 items-center justify-center rounded-full border border-white/60 bg-black/10 text-white backdrop-blur-[2px] transition-all duration-300 hover:border-white hover:bg-white hover:text-black"
+            aria-label="Pause reel"
+          >
+
+            <!-- Play -->
+
+            <svg
+              class="play-icon hidden h-4 w-4 translate-x-[1px]"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+            >
+              <path d="M8 5v14l11-7z"></path>
+            </svg>
+
+
+            <!-- Pause -->
+
+            <svg
+              class="pause-icon h-4 w-4"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+            >
+              <path d="M7 5h4v14H7zM13 5h4v14h-4z"></path>
+            </svg>
+
+          </button>
+
+
+          <!-- Audio -->
+
+          <button
+            type="button"
+            class="reel-audio absolute right-4 top-16 z-20 flex h-10 w-10 items-center justify-center rounded-full border border-white/40 bg-black/20 text-white backdrop-blur-[2px] transition-all duration-300 hover:border-white hover:bg-white hover:text-black"
+            aria-label="Enable sound"
+          >
+
+            <!-- Muted -->
+
+            <svg
+              class="mute-icon h-4 w-4"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+            >
+              <path d="M11 5L6 9H3v6h3l5 4V5z"></path>
+              <path d="M19 9l-4 6"></path>
+              <path d="M15 9l4 6"></path>
+            </svg>
+
+
+            <!-- Sound -->
+
+            <svg
+              class="sound-icon hidden h-4 w-4"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+            >
+              <path d="M11 5L6 9H3v6h3l5 4V5z"></path>
+              <path d="M15.5 8.5a5 5 0 010 7"></path>
+              <path d="M18 6a8.5 8.5 0 010 12"></path>
+            </svg>
+
+          </button>
+
+
+          <!-- Content -->
+
+          <div class="absolute bottom-0 left-0 z-10 w-full p-5 sm:p-6">
+
+            <h3 class="font-serif text-[23px] leading-[1.1] tracking-[-0.02em] text-white sm:text-[25px]">
+              Share Kharidte Ho To Kya Milta Hai?
+            </h3>
+
+            <p class="mt-3 text-[9px] font-medium uppercase tracking-[0.18em] text-[#b5b8ba]">
+              Finance Explainer · 50s
+            </p>
+
+          </div>
+
+        </article>
+
+
+        <article
+          class="reel-card group relative h-[500px] w-[280px] flex-none snap-start overflow-hidden bg-black sm:h-[560px] sm:w-[330px] lg:h-[505px] lg:w-[285px]"
+          data-index="2"
+        >
+
+          <video
+            class="reel-video absolute inset-0 h-full w-full object-cover"
+            playsinline
+            muted
+            loop
+            preload="none"
             poster="./assets/posters/showreel-1.webp"
           >
             <source
@@ -168,7 +396,7 @@
 
         <article
           class="reel-card group relative h-[500px] w-[280px] flex-none snap-start overflow-hidden bg-black sm:h-[560px] sm:w-[330px] lg:h-[505px] lg:w-[285px]"
-          data-index="1"
+          data-index="3"
         >
 
           <video
@@ -275,7 +503,7 @@
 
         <article
           class="reel-card group relative h-[500px] w-[280px] flex-none snap-start overflow-hidden bg-black sm:h-[560px] sm:w-[330px] lg:h-[505px] lg:w-[285px]"
-          data-index="2"
+          data-index="4"
         >
 
           <video
@@ -382,7 +610,7 @@
 
         <article
           class="reel-card group relative h-[500px] w-[280px] flex-none snap-start overflow-hidden bg-black sm:h-[560px] sm:w-[330px] lg:h-[505px] lg:w-[285px]"
-          data-index="3"
+          data-index="5"
         >
 
           <video
@@ -489,7 +717,7 @@
 
         <article
           class="reel-card group relative h-[500px] w-[280px] flex-none snap-start overflow-hidden bg-black sm:h-[560px] sm:w-[330px] lg:h-[505px] lg:w-[285px]"
-          data-index="4"
+          data-index="6"
         >
 
           <video
